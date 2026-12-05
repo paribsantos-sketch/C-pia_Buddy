@@ -64,3 +64,8 @@
 ## Link do GitHub Pages
 
 A entrada da raiz carrega o app de `dist/index.html`, sem sair do endereço salvo. Antes de iniciar, o [adaptador do GitHub Pages](../pages-storage.js) coloca os dados locais em um espaço de nomes próprio. O site publicado não importa dados da competição ou da prévia privada. O HTML para estudar fica em `01-codigo/index.html`.
+
+
+## Entrada de teste e contas reais
+
+O Lab mostra as prévias de “Criar conta” e “Entrar”, com e-mail e senha desativados até conectar a autenticação real. “Experimentar sem conta” é temporário para testes. O fluxo ativo não grava credenciais e não simula uma sessão autenticada. A versão final terá cadastro e login, sem o botão de teste.
