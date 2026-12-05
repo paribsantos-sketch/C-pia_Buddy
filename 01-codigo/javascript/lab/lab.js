@@ -263,26 +263,30 @@ if(home){
  setInterval(()=>{if(home.classList.contains('active'))syncHome();},1200);
 }
 const login=$('pbLoginStep');
-function enterDemo(){
- const p={name:'Visitante Lab',email:'lab@example.invalid',pet:'Capivara',emoji:'🦫'};
- window.pbSafeStorage.setItem('pombuddy_profile',JSON.stringify(p));window.pbSafeStorage.setItem('pombuddy_intro_done','true');
+// A rotina usa um identificador local de teste, nunca o e-mail digitado.
+function enterDemo(profile,openRoutine=false){
+ window.pbSafeStorage.setItem('pombuddy_profile',JSON.stringify(profile));window.pbSafeStorage.setItem('pombuddy_intro_done','true');
  window.pbSafeStorage.setItem('pombuddy_survey_done','false');
- if(typeof pbSetProfile==='function')pbSetProfile(p);
+ if(typeof pbSetProfile==='function')pbSetProfile(profile);
  $('pbFlow').hidden=true;go('home');
+ if(openRoutine)window.pbLabOpenRoutine();
 }
 if(login){
- const flow=$('pbFlow'),oldForm=$('pbAuthForm'),message=$('pbAuthMessage');
+ const flow=$('pbFlow'),oldForm=$('pbAuthForm'),message=$('pbAuthMessage'),petStep=$('pbPetStep');
  const form=oldForm.cloneNode(true);
- // Unplug the legacy local-password handler. These fields only preview Auth.
+ // Desconecta o cadastro legado, que gravava senhas no navegador.
  oldForm.replaceWith(form);
  $('pbCreate')?.remove();
  try{window.pbSafeStorage.removeItem('pombuddy_accounts');}catch{}
- form.addEventListener('submit',event=>event.preventDefault());
  form.autocomplete='off';
  const fields=[...form.querySelectorAll('input')];
- for(const field of fields){field.disabled=true;field.required=false;field.autocomplete='off';}
- form.querySelector('#pbEnter')?.remove();
- const nameField=form.querySelector('#pbName');
+ for(const field of fields){field.disabled=false;field.required=false;field.autocomplete='off';field.removeAttribute('name');}
+ const nameField=form.querySelector('#pbName'),emailField=form.querySelector('#pbEmail'),
+       passwordField=form.querySelector('#pbPassword'),submit=form.querySelector('#pbEnter');
+ emailField.placeholder='teste@example.invalid';
+ passwordField.placeholder='Digite uma senha fictícia';
+ passwordField.autocomplete='new-password';
+ passwordField.removeAttribute('minlength');
  const title=get('h1',login);
  const tabs=el('div','lab-entry-auth-tabs');
  tabs.setAttribute('role','group');tabs.setAttribute('aria-label','Opções de acesso');
@@ -290,15 +294,47 @@ if(login){
  const signIn=btn('Entrar',()=>previewAuth('signin'));
  tabs.append(create,signIn);
  form.before(tabs);
+ let authMode, signupName='';
+ const clearCredentials=()=>{emailField.value='';passwordField.value='';};
  function previewAuth(mode){
   const signup=mode==='create';
+  if(mode!==authMode)clearCredentials();
+  authMode=mode;
   create.setAttribute('aria-pressed',String(signup));
   signIn.setAttribute('aria-pressed',String(!signup));
-  if(nameField)nameField.closest('label').hidden=!signup;
+  nameField.closest('label').hidden=!signup;
+  nameField.required=signup;
+  submit.hidden=!signup;
+  submit.disabled=!signup;
+  submit.textContent='Escolher mascote →';
   if(title)title.textContent=signup?'Crie sua conta':'Entre na sua conta';
-  message.textContent='Prévia do formulário. O acesso por e-mail e senha ainda não está conectado.';
+  message.textContent=signup?'Cadastro de teste. Use dados fictícios ou deixe e-mail e senha em branco.':'Só para testar a digitação. Nenhuma conta é autenticada.';
  }
  previewAuth('create');
+ nameField.addEventListener('input',()=>nameField.setCustomValidity(''));
+ form.addEventListener('submit',event=>{
+  event.preventDefault();
+  if(authMode!=='create')return;
+  signupName=nameField.value.trim();
+  if(!signupName){
+   nameField.setCustomValidity('Digite o nome pelo qual quer ser chamado.');
+   nameField.reportValidity();
+   return;
+  }
+  clearCredentials();
+  login.classList.remove('active');
+  petStep.classList.add('active');
+  $('pbStepCount').textContent='02 / 02';
+  $('pbProg2').classList.add('on');
+  $('pbBack').focus();
+ });
+ $('pbContinue').addEventListener('click',()=>{
+  if(!signupName||!petStep.classList.contains('active'))return;
+  const pet=get('.pb-pet.selected',petStep);
+  enterDemo({name:signupName,email:'cadastro.lab@example.invalid',pet:pet.dataset.pet,emoji:pet.dataset.emoji},true);
+  signupName='';
+ });
+ window.addEventListener('pagehide',clearCredentials);
  flow?.classList.add('lab-entry-v2');
  const heading=get('h1',login),desc=get('.pb-desc',login),note=get('.pb-note',login);
  const progress=el('div','lab-entry-step'),track=el('span','lab-entry-track');
@@ -325,9 +361,9 @@ if(login){
  }
  if(desc)desc.textContent='Organize sua rotina no seu ritmo.';
  if(message)form?.after(message);
- const guest=btn('Experimentar sem conta',enterDemo,'lab-entry-guest');
+ const guest=btn('Experimentar sem conta',()=>{clearCredentials();enterDemo({name:'Visitante Lab',email:'lab@example.invalid',pet:'Capivara',emoji:'🦫'});},'lab-entry-guest');
  message?.after(guest);
- if(note){note.textContent='Durante o desenvolvimento, use Experimentar sem conta para testar o aplicativo.';note.id='labEntryLocalNote';form?.setAttribute('aria-describedby',message.id+' '+note.id);}
+ if(note){note.textContent='Você pode experimentar sem conta ou testar o cadastro para montar sua rotina.';note.id='labEntryLocalNote';form?.setAttribute('aria-describedby',message.id+' '+note.id);}
 
 }
 sync();

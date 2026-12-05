@@ -476,5 +476,5 @@ body:has(#pbFlow:not([hidden])) .lab-menu,body:has(#pbInterview:not([hidden])) .
 #pbFlow.lab-entry-v2 .lab-entry-auth-tabs>button{border:1px solid var(--lab-edge);background:var(--lab-paper);color:var(--lab-text);border-radius:9px;min-height:39px;padding:5px 7px;font:inherit;font-weight:750;cursor:pointer}
 #pbFlow.lab-entry-v2 .lab-entry-auth-tabs>button[aria-pressed=true]{background:var(--lab-accent);color:var(--lab-on);border-color:transparent}
 #pbFlow.lab-entry-v2 #pbAuthForm .pb-field[hidden]{display:none!important}
-#pbFlow.lab-entry-v2 #pbAuthForm input:disabled{opacity:.85;cursor:not-allowed}
+#pbFlow.lab-entry-v2 #pbAuthForm #pbEnter[hidden]{display:none!important}
 #pbFlow.lab-entry-v2 #pbAuthMessage{color:var(--lab-text);margin-block:5px;font-size:.82rem}
