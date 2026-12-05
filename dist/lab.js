@@ -127,7 +127,7 @@ contextAt('pomodoro');
 Object.entries(destinations).forEach(([s,k])=>contextAt(s,k));
 const buddy=$('buddy');if(buddy){const old=[...buddy.children];old.forEach(x=>x.hidden=true);buddy.append(build('general',false).root);}
 const home=$('home');
-if(home){const strip=el('div','lab-home');strip.append(el('small','','POMBUDDY LAB • CÓPIA DE TESTE'),btn('Começar sessão',()=>go('pomodoro'),'lab-btn lab-main'),btn('Montar minha rotina',()=>window.pbLabOpenRoutine()),btn('Conversar com a Buddy',()=>go('buddy')));(get('.welcome',home)||home.firstElementChild)?.after(strip);}
+if(home){const strip=el('div','lab-home-actions');strip.setAttribute('role','group');strip.setAttribute('aria-label','Atalhos do início');strip.append(btn('Começar sessão',()=>go('pomodoro'),'lab-btn lab-main'),btn('Montar minha rotina',()=>window.pbLabOpenRoutine()),btn('Conversar com a Buddy',()=>go('buddy')));(get('.welcome',home)||home.firstElementChild)?.after(strip);}
 const dock=el('nav','lab-dock');dock.setAttribute('aria-label','Atalhos principais');
 [['home','Início'],['analytics','Histórico'],['music','Música'],['profile','Perfil']].forEach(([s,name])=>{const b=btn(name,()=>go(s));b.dataset.labScreen=s;dock.append(b);});
 const menu=el('nav','lab-menu');menu.setAttribute('aria-label','Mais telas do PomBuddy');menu.hidden=true;
