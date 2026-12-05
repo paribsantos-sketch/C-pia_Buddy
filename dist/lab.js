@@ -1,0 +1,149 @@
+(()=>{
+'use strict';
+const $=id=>document.getElementById(id), get=(s,p=document)=>p.querySelector(s);
+const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text)n.textContent=text;return n;};
+const btn=(t,fn,cls='lab-btn')=>{const n=el('button',cls,t);n.type='button';n.addEventListener('click',fn);return n;};
+const mode={
+ general:['Buddy IA','Posso ajudar com foco, rotina ou estudos.','Planejar um bloco','Criar uma meta','Começar a estudar'],
+ estudo:['Estudo','Quer montar uma sessão curta com o tempo que você tem?','Estudar por 30 min','Revisar em 15 min','Como começar?'],
+ leitura:['Leitura','Quer definir uma meta de leitura que caiba no seu dia?','Ler por 20 min','Meta de 30 min','Como manter o ritmo?'],
+ trabalho:['Trabalho','Vamos transformar sua prioridade em uma tarefa ou num bloco de foco.','Criar tarefa','Foco por 30 min','Dividir meu trabalho'],
+ jogos:['Jogos','Posso explicar as pausas. Não interrompo sua partida.','Configurar pausas','Por que fazer pausa?','Como descansar?'],
+ agenda:['Agenda','Posso preparar um bloco pra você revisar antes de salvar.','Planejar um bloco','Reservar 30 min','Organizar minha semana'],
+ metas:['Metas','Qual hábito você quer começar hoje?','Criar uma meta','Meta de estudo','Meta de leitura'],
+ historico:['Histórico','Posso resumir as sessões salvas aqui e sugerir um próximo passo.','Ver meu foco','O que posso melhorar?','Planejar próxima sessão']
+};
+const destinations={studies:'estudo',work:'trabalho',games:'jogos',agenda:'agenda',goals:'metas',analytics:'historico',pbRoutineScreen:'agenda'};
+const kind={estudo:'estudar',leitura:'leitura',trabalho:'trabalhar'};
+let lastTrigger=null, panelUI=null;
+function currentMode(){return ({estudar:'estudo',leitura:'leitura',trabalhar:'trabalho',jogos:'jogos'})[typeof pomKind==='undefined'?'estudar':pomKind]||'estudo';}
+function closePanel(restore=true){if(panelUI){panelUI.root.hidden=true;if(restore&&lastTrigger?.isConnected)lastTrigger.focus();}}
+function toast(t){window.notify?.(t);}
+function go(id){closePanel(false);window.show(id);}
+function focusAction(k,m){
+ if(typeof playing!=='undefined'&&playing)return 'Já existe uma sessão de foco em andamento. Pause ou termine essa sessão primeiro.';
+ if(typeof gameRunning!=='undefined'&&gameRunning)return 'Seu cronômetro de jogo está em andamento. Pause ou encerre antes.';
+ const tab=get('#pomodoro .mode-tab[onclick*="\''+kind[k]+'\'"]');
+ if(!tab)return 'O modo solicitado não está disponível.';
+ go('pomodoro');
+ if(currentMode()!==k)tab.click();
+ const intervals=$('pomIntervals');if(!intervals)return 'Não encontrei os controles do timer.';
+ let custom=get('.lab-interval',intervals);
+ if(!custom){custom=el('button','mode lab-interval');custom.type='button';custom.onclick=()=>setPomInterval(custom);intervals.append(custom);}
+ custom.dataset.sec=String(m*60);custom.textContent=m+' min · Buddy';
+ setPomInterval(custom);
+ if(typeof playing!=='undefined'&&!playing)window.toggleTimer();
+ return '';
+}
+function draftText(raw,fallback){const part=raw.match(/[:“"]\s*(.+?)[”"]?$|(?:tarefa|meta)\s+(?:de|para|chamada)\s+(.+)/i);return (part?.[1]||part?.[2]||fallback).trim().slice(0,85);}
+const workKey='pombuddy_lab_work_items';
+function saveWork(){const root=$('workTasks');if(!root)return;const rows=[...root.querySelectorAll('[data-lab-task]')];const items=rows.map(r=>({name:r.textContent.trim(),done:!!get('input',r)?.checked}));window.pbSafeStorage.setItem(workKey,JSON.stringify(items));}
+const tasks=$('workTasks');
+if(tasks){try{for(const item of JSON.parse(window.pbSafeStorage.getItem(workKey)||'[]')){if(typeof item.name!=='string')continue;const row=el('label','task');row.dataset.labTask='true';const box=el('input');box.type='checkbox';box.checked=!!item.done;row.append(box,document.createTextNode(item.name));tasks.append(row);}}catch{}tasks.addEventListener('change',saveWork);}
+function addItem(type,name){
+ const id=type==='meta'?'goalInput':'workInput', input=$(id);
+ if(!input||!input.form)return 'Não encontrei o formulário nesta versão.';
+ go(type==='meta'?'goals':'work');
+ input.value=name;input.dispatchEvent(new Event('input',{bubbles:true}));
+ const before=type==='meta'?null:tasks?.lastElementChild;
+ input.form.requestSubmit();
+ if(type==='tarefa'&&tasks?.lastElementChild&&tasks.lastElementChild!==before){tasks.lastElementChild.dataset.labTask='true';saveWork();}
+ toast(type==='meta'?'Meta criada no PomBuddy Lab.':'Tarefa criada no PomBuddy Lab.');
+ return '';
+}
+function agenda(name,min){
+ const title=$('pbAgTitle');if(!title)return 'Não encontrei os campos da Agenda.';
+ go('agenda');
+ const ag=$('agenda');
+ get('.ag-tabs button',ag)?.click();
+ const open=[...ag.querySelectorAll('.ag-add,.ag-plus')].find(x=>x.getClientRects().length);
+ if(open)open.click();
+ const card=title.closest('.ag-form-card');if(card)card.hidden=false;
+ const view=$('pbAgViewDate');const date=$('pbAgDate');
+ if(view?.value&&date&&!date.value)date.value=view.value;
+ title.value=name;
+ const start=$('pbAgStart'),end=$('pbAgEnd');
+ if(start&&end){
+   const [h,m]=(start.value||'16:00').split(':').map(Number),mins=Math.min(h*60+m,1439-min);
+   const hhmm=n=>String(Math.floor(n/60)).padStart(2,'0')+':'+String(n%60).padStart(2,'0');
+   start.value=hhmm(mins);end.value=hhmm(mins+min);
+ }
+ if($('pbAgType'))$('pbAgType').value='tarefa';
+ title.scrollIntoView({block:'center'});title.focus();toast('Confira o dia e o horário antes de salvar.');
+ return '';
+}
+function getSuggestion(k,input){
+ const q=input.toLowerCase(), n=q.match(/(\d{1,3})\s*(?:min|m\b)/), min=n?Math.min(120,Math.max(5,Number(n[1]))):k==='leitura'?20:30;
+ if(/meta/.test(q)||k==='metas'){
+   const name=draftText(input,/leit/.test(q)?'Ler por 20 minutos':'Estudar por 30 minutos');
+   return {text:'Que tal começar com uma meta simples? Você pode acompanhar o progresso em Metas.',action:['Criar meta: '+name,()=>addItem('meta',name)]};
+ }
+ if(/tarefa|afazer/.test(q)&&k==='trabalho'){
+   const name=draftText(input,'Definir o próximo passo do trabalho');
+   return {text:'Posso transformar isso numa tarefa na tela Trabalho.',action:['Criar tarefa: '+name,()=>addItem('tarefa',name)]};
+ }
+ if(k==='agenda'||/agenda|semana|reservar|planejar um bloco/.test(q)){
+   const name=draftText(input,'Bloco de foco');
+   return {text:'Preparei um bloco de '+min+' min. Na Agenda você pode conferir dia e horário antes de salvar.',action:['Revisar bloco na Agenda',()=>agenda(name,min)]};
+ }
+ if(k==='jogos'){
+   return {text:'Entre partidas, faça uma pausa pra descansar os olhos e beber água. Seu cronômetro continua sob seu controle.',action:['Abrir controles de Jogos',()=>{go('games');return ''} ]};
+ }
+ if(k==='historico'&&!/próxima|proxima/.test(q)){
+   const saved=typeof pbStats==='undefined'?[]:(pbStats?.sessionLog||[]);
+   return {text:saved.length?'Neste navegador há '+saved.length+' sessão(ões) registrada(s). Experimente reservar um bloco curto e repetir no horário que funcionou melhor.':'Ainda não há sessões completas salvas. Comece com um bloco curto e volte aqui depois.',action:['Preparar estudo de '+min+' min',()=>focusAction('estudo',min)]};
+ }
+ const m=kind[k]?k:/\bler\b|leit/.test(q)?'leitura':/trabalh/.test(q)?'trabalho':'estudo';
+ const edge=Math.max(1,Math.min(5,Math.floor(min/5)));
+ const list=m==='leitura'?[edge+' min · Escolher onde começar',(min-edge*2)+' min · Ler com calma',edge+' min · Anotar uma ideia']:[edge+' min · Preparar o material',(min-edge*2)+' min · '+(m==='trabalho'?'Trabalhar na prioridade':'Praticar ou revisar'),edge+' min · Fechar a sessão'];
+ return {text:'Você tem '+min+' min. Minha sugestão:',list,action:['Iniciar sessão de '+min+' min',()=>focusAction(m,min)]};
+}
+function build(k,floating){
+ const cfg=mode[k],root=el('section','lab-shell'), head=el('div','lab-head');
+ root.setAttribute('aria-label',floating?'Buddy em '+cfg[0]:'Chat da Buddy IA');
+ const avatar=el('img');avatar.alt='';avatar.src=({'Coala':'avatar-koala.png','Dinossauro':'avatar-dino.png'})[typeof pbProfile==='undefined'?'':pbProfile?.pet]||'avatar-cap.png';
+ const title=el('div');title.append(el('strong','',floating?'Buddy · '+cfg[0]:'Buddy IA'),el('small','','PomBuddy Lab · demonstração local'));
+ head.append(avatar,title);
+ if(floating)head.append(btn('Fechar',()=>closePanel()));
+ const thread=el('div','lab-thread');thread.setAttribute('role','log');thread.setAttribute('aria-label','Conversa');
+ function msg(text,user,list){const b=el('div','lab-msg'+(user?' user':''));b.append(el('p','',text));if(list){const ul=el('ul');list.forEach(x=>ul.append(el('li','',x)));b.append(ul);}thread.append(b);thread.scrollTop=thread.scrollHeight;}
+ msg(cfg[1]);
+ const chips=el('div','lab-chips'),form=el('form','lab-input'),input=el('input');input.placeholder='Escreva uma mensagem';input.setAttribute('aria-label','Mensagem pra Buddy');input.maxLength=250;
+ function send(query){
+  query=query.trim().slice(0,250);if(!query)return;
+  msg(query,true);
+  const answer=getSuggestion(k,query);msg(answer.text,false,answer.list);
+  if(answer.action){const card=el('div','lab-action');const action=btn(answer.action[0],()=>{const err=answer.action[1]();if(err)msg(err);else action.disabled=true;},'lab-btn lab-main');card.append(el('p','','Só é aplicado quando você tocar.'),action);thread.append(card);}
+  thread.scrollTop=thread.scrollHeight;
+ }
+ cfg.slice(2).forEach(x=>chips.append(btn(x,()=>send(x),'lab-chip')));
+ const submit=el('button','lab-btn lab-main','Enviar');submit.type='submit';form.append(input,submit);form.onsubmit=e=>{e.preventDefault();send(input.value);input.value='';};
+ root.append(head,thread,chips,form,el('p','lab-note','Respostas de demonstração. Não envia mensagens nem dados ao Dify.'));
+ return {root,head,input};
+}
+function open(k,trigger){lastTrigger=trigger;if(panelUI)panelUI.root.remove();panelUI=build(k,true);panelUI.root.id='labPanel';document.body.append(panelUI.root);get('button',panelUI.head)?.focus();}
+function contextAt(id,k){const s=$(id);if(!s)return;const line=el('div','lab-context');const b=btn('✦ Pedir ajuda à Buddy',()=>open(k||currentMode(),b));line.append(b);s.prepend(line);}
+contextAt('pomodoro');
+Object.entries(destinations).forEach(([s,k])=>contextAt(s,k));
+const buddy=$('buddy');if(buddy){const old=[...buddy.children];old.forEach(x=>x.hidden=true);buddy.append(build('general',false).root);}
+const home=$('home');
+if(home){const strip=el('div','lab-home');strip.append(el('small','','POMBUDDY LAB • CÓPIA DE TESTE'),btn('Começar sessão',()=>go('pomodoro'),'lab-btn lab-main'),btn('Montar minha rotina',()=>window.pbLabOpenRoutine()),btn('Conversar com a Buddy',()=>go('buddy')));(get('.welcome',home)||home.firstElementChild)?.after(strip);}
+const dock=el('nav','lab-dock');dock.setAttribute('aria-label','Atalhos principais');
+[['home','Início'],['analytics','Histórico'],['music','Música'],['profile','Perfil']].forEach(([s,name])=>{const b=btn(name,()=>go(s));b.dataset.labScreen=s;dock.append(b);});
+const menu=el('nav','lab-menu');menu.setAttribute('aria-label','Mais telas do PomBuddy');menu.hidden=true;
+[['pomodoro','Pomodoro'],['studies','Estudos'],['work','Trabalho'],['games','Jogos'],['agenda','Agenda'],['goals','Metas'],['friends','Amigos'],['buddy','Buddy IA'],['settings','Configurações']].forEach(([s,name])=>menu.append(btn(name,()=>{menu.hidden=true;more.setAttribute('aria-expanded','false');go(s);})));
+const more=btn('☰',()=>{menu.hidden=!menu.hidden;more.setAttribute('aria-expanded',String(!menu.hidden));},'lab-menu-open');more.setAttribute('aria-label','Mais telas');more.setAttribute('aria-expanded','false');dock.append(more);document.body.append(dock,menu);
+const sync=()=>{let id=get('.screen.active')?.id;for(const b of dock.querySelectorAll('[data-lab-screen]')){if(b.dataset.labScreen===id)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');}};
+const oldShow=window.show;window.show=function(id){closePanel(false);oldShow.call(this,id);sync();};
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closePanel();menu.hidden=true;more.setAttribute('aria-expanded','false');}});
+const login=$('pbLoginStep');
+function enterDemo(){
+ const p={name:'Visitante Lab',email:'lab@example.invalid',pet:'Capivara',emoji:'🦫'};
+ window.pbSafeStorage.setItem('pombuddy_profile',JSON.stringify(p));window.pbSafeStorage.setItem('pombuddy_intro_done','true');
+ window.pbSafeStorage.setItem('pombuddy_survey_done','false');
+ if(typeof pbSetProfile==='function')pbSetProfile(p);
+ $('pbFlow').hidden=true;go('home');
+}
+if(login)login.append(btn('Entrar no Lab sem conta',enterDemo,'lab-btn lab-main'),el('p','lab-note','Use a demonstração sem informar e-mail ou senha. Não use a senha da competição.'));
+sync();
+})();
