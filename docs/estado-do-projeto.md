@@ -68,4 +68,4 @@ A entrada da raiz carrega o app de `dist/index.html`, sem sair do endereço salv
 
 ## Entrada de teste e contas reais
 
-Em “Criar conta”, o nome é necessário; o e-mail e a senha são campos opcionais para experimentar a digitação. “Escolher mascote” leva ao mascote e depois ao questionário da rotina. Só o perfil local de teste (nome e mascote) é salvo; o fluxo ignora e limpa as credenciais digitadas. Em “Entrar”, os campos são editáveis, mas não existe autenticação. “Experimentar sem conta” continua disponível como atalho temporário. A versão final terá cadastro e login reais, sem o botão de teste.
+Em “Criar conta”, nome, e-mail válido no formato e senha são obrigatórios para avançar. Use e-mail e senha fictícios. “Escolher mascote” leva ao mascote e depois ao questionário da rotina. Só o perfil local de teste (nome e mascote) é salvo; o fluxo ignora e limpa as credenciais digitadas. Em “Entrar”, os campos são editáveis, mas não existe autenticação. “Experimentar sem conta” continua disponível como atalho temporário. A versão final terá cadastro e login reais, sem o botão de teste.

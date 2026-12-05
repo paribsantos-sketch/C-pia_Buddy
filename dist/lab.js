@@ -295,7 +295,7 @@ if(login){
  tabs.append(create,signIn);
  form.before(tabs);
  let authMode, signupName='';
- const clearCredentials=()=>{emailField.value='';passwordField.value='';};
+ const clearCredentials=()=>{emailField.value='';passwordField.value='';passwordField.setCustomValidity('');};
  function previewAuth(mode){
   const signup=mode==='create';
   if(mode!==authMode)clearCredentials();
@@ -303,19 +303,25 @@ if(login){
   create.setAttribute('aria-pressed',String(signup));
   signIn.setAttribute('aria-pressed',String(!signup));
   nameField.closest('label').hidden=!signup;
-  nameField.required=signup;
+  for(const field of fields)field.required=signup;
   submit.hidden=!signup;
   submit.disabled=!signup;
   submit.textContent='Escolher mascote →';
   if(title)title.textContent=signup?'Crie sua conta':'Entre na sua conta';
-  message.textContent=signup?'Cadastro de teste. Use dados fictícios ou deixe e-mail e senha em branco.':'Só para testar a digitação. Nenhuma conta é autenticada.';
+  message.textContent=signup?'Preencha nome, e-mail e senha para continuar. Use e-mail e senha fictícios: eles não serão enviados nem salvos.':'Só para testar a digitação. Nenhuma conta é autenticada.';
  }
  previewAuth('create');
  nameField.addEventListener('input',()=>nameField.setCustomValidity(''));
+ passwordField.addEventListener('input',()=>passwordField.setCustomValidity(''));
  form.addEventListener('submit',event=>{
   event.preventDefault();
   if(authMode!=='create')return;
   signupName=nameField.value.trim();
+  if(!passwordField.value.trim()){
+   passwordField.setCustomValidity('Digite uma senha fictícia para continuar.');
+   passwordField.reportValidity();
+   return;
+  }
   if(!signupName){
    nameField.setCustomValidity('Digite o nome pelo qual quer ser chamado.');
    nameField.reportValidity();
