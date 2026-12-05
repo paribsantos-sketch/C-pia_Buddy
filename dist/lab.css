@@ -1,4 +1,5 @@
 @import url("./lab-timer-options.css");
+@import url("./lab-study-checklist.css");
 :root{--lab-paper:#fff8ee;--lab-text:#412819;--lab-edge:#e7c8ab;--lab-soft:#faead9;--lab-accent:#914719;--lab-on:#fff;--lab-shadow:#3f251e35}
 body:is(.dark,.dark-mode,[data-theme="dark"]),html[data-theme="dark"]{--lab-paper:#201a17;--lab-text:#fff1e2;--lab-edge:#754b34;--lab-soft:#30231d;--lab-accent:#ffb075;--lab-on:#23130a}
 .lab-home-actions,.lab-dock,.lab-context,.lab-shell,.lab-menu{font-family:inherit;color:var(--lab-text)}
@@ -405,3 +406,33 @@ body:has(#pbFlow:not([hidden])) .lab-menu,body:has(#pbInterview:not([hidden])) .
 .lab-msg li+li{margin-top:3px}
 .lab-msg code{font-size:.92em;overflow-wrap:anywhere}
 #studies.lab-studies .lesson-card button[hidden]{display:none!important}
+
+/* Short horizontal subject cards. Opening a subject reveals only its lessons. */
+#studies.lab-studies .lesson-card{position:relative}
+#studies.lab-studies .lab-study-carousel-nav{display:flex;justify-content:flex-end;gap:6px;position:absolute;right:12px;top:6px}
+#studies.lab-studies .lab-study-carousel-arrow{
+ height:36px;width:36px;line-height:1;padding:0;border:1px solid var(--lab-edge);border-radius:9px;
+ background:var(--lab-paper);color:var(--lab-text);font:inherit;font-size:21px;font-weight:700;cursor:pointer
+}
+#studies.lab-studies #lessonCarousel{
+ display:flex!important;align-items:stretch;gap:8px;margin:5px 0;padding:4px 2px 8px;max-width:100%;min-width:0;
+ overflow-x:auto;overflow-y:hidden;scroll-snap-type:x proximity;overscroll-behavior-x:contain;scrollbar-width:thin
+}
+#studies.lab-studies #lessonCarousel[hidden]{display:none!important}
+#studies.lab-studies #lessonCarousel .lesson-tile{
+ display:grid!important;align-content:center;justify-content:start;gap:4px;flex:0 0 clamp(109px,34%,147px)!important;
+ min-width:0!important;min-height:71px!important;height:auto!important;max-width:none!important;padding:7px 9px!important;
+ border-radius:11px!important;border:1px solid var(--lab-edge)!important;background:var(--lab-soft)!important;color:var(--lab-text)!important;
+ text-align:left;transform:none!important;box-shadow:none!important;scroll-snap-align:start
+}
+#studies.lab-studies #lessonCarousel .lesson-tile b{font-size:13px;line-height:1.16;overflow-wrap:anywhere}
+#studies.lab-studies #lessonCarousel .lesson-tile .lesson-symbol{font-size:19px;line-height:1;min-height:0;margin:0}
+#studies.lab-studies #lessonCarousel .lesson-tile :is(small,em){display:none!important}
+#studies.lab-studies #lessonCarousel .lesson-tile[aria-pressed=true]{border-color:var(--lab-accent)!important;box-shadow:inset 0 0 0 1px var(--lab-accent)!important}
+#studies.lab-studies .lab-study-library-open #lessonCarousel .lesson-tile{min-height:44px!important;grid-template-columns:auto minmax(0,1fr);align-items:center;width:auto;gap:6px}
+#studies.lab-studies .lab-study-library-open #lessonCarousel .lesson-tile .lesson-symbol{font-size:16px}
+#studies.lab-studies .lab-study-lessons-head{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:14px;margin-bottom:4px}
+#studies.lab-studies .lab-study-lessons-head button{
+ min-height:36px;flex:none;padding:4px 7px;border:1px solid var(--lab-edge);border-radius:8px;background:var(--lab-paper);
+ color:var(--lab-accent);font:inherit;font-weight:700;cursor:pointer
+}

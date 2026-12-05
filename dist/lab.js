@@ -471,12 +471,20 @@ sync();
  const setEdit=(on)=>{tools.classList.toggle('lab-study-editing',on);edit.textContent=on?'Concluir':'Editar';edit.setAttribute('aria-expanded',String(on));};
  edit.addEventListener('click',()=>setEdit(!tools.classList.contains('lab-study-editing')));
  root.addEventListener('keydown',e=>{if(e.key==='Escape'&&tools.classList.contains('lab-study-editing')){setEdit(false);edit.focus();}});
- const field=el('label','lab-study-subject'), select=el('select');
- field.append(el('span','lab-study-sr','Matéria das videoaulas'),select);carousel.before(field);
+ carousel.tabIndex=0;carousel.setAttribute('role','region');carousel.setAttribute('aria-label','Matérias das videoaulas');
+ const nav=el('div','lab-study-carousel-nav');
+ for(const [step,symbol,label] of [[-1,'‹','Rolar para a esquerda'],[1,'›','Rolar para a direita']]){
+  const arrow=el('button','lab-study-carousel-arrow',symbol);arrow.type='button';arrow.setAttribute('aria-label',label);arrow.setAttribute('aria-controls',carousel.id);
+  arrow.addEventListener('click',()=>carousel.scrollBy({left:step*Math.max(115,Math.floor(carousel.clientWidth*.67)),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}));nav.append(arrow);
+ }
+ carousel.before(nav);
+ const lessonsHead=el('div','lab-study-lessons-head'),subjectTitle=el('strong');
+ const closeLessons=el('button','','Fechar aulas');closeLessons.type='button';closeLessons.setAttribute('aria-controls',lessons.id);
+ lessonsHead.append(subjectTitle,closeLessons);lessons.prepend(lessonsHead);
  const title=find('h2',library);if(title)title.textContent='Videoaulas';
  for(const old of library.querySelectorAll('button[aria-label="Matéria anterior"],button[aria-label="Próxima matéria"]'))old.hidden=true;
  const studyTitle=find('.title'),studyHelp=find(':scope>.lab-context');if(studyTitle&&studyHelp)studyTitle.after(studyHelp);
- const libIntro=find('p',library);if(libIntro)libIntro.textContent='Escolha uma matéria para começar.';
+ const libIntro=find('p',library);if(libIntro)libIntro.textContent='Deslize para o lado e toque numa matéria.';
  const detail=section('labStudyProfile','Personalizar videoaulas',profile,'🎓');
  section('labStudyMaterials','Materiais de apoio',materials,'🗂');
  section('labStudyChecklist','Checklist de estudos',checklist,'☑');
@@ -485,15 +493,38 @@ sync();
  library.append(lessons);
  left.append(tools,library);
  right.append(detail,...extras.querySelectorAll(':scope > details'));
- extras.hidden=true;feature.hidden=true;carousel.hidden=true;
+ extras.hidden=true;feature.hidden=true;lessons.hidden=true;
  grid.prepend(left,right);
+ let open=false;
+ const activeTile=()=>carousel.querySelector('.lesson-tile.active');
+ function bringIntoView(tile,focus=false){
+  if(!tile)return;
+  const r=tile.getBoundingClientRect(),box=carousel.getBoundingClientRect();
+  if(r.left<box.left)carousel.scrollLeft+=r.left-box.left-6;
+  else if(r.right>box.right)carousel.scrollLeft+=r.right-box.right+6;
+  if(focus)tile.focus({preventScroll:true});
+ }
  function syncSubjects(){
   const buttons=[...carousel.querySelectorAll('button.lesson-tile')];
-  const opt=buttons.map((b,i)=>new Option(b.querySelector('b')?.textContent||b.textContent,String(i),false,b.classList.contains('active')));
-  select.replaceChildren(...(opt.length?opt:[new Option('Nenhuma matéria selecionada','')]));
-  select.disabled=!opt.length;
+  for(const tile of buttons){tile.setAttribute('aria-pressed',String(open&&tile.classList.contains('active')));tile.setAttribute('aria-controls',lessons.id);}
+  const noSubjects=!buttons.length;
+  nav.hidden=noSubjects;carousel.hidden=noSubjects;
+  let empty=library.querySelector('.lab-study-no-subjects');
+  if(noSubjects&&!empty){empty=el('p','lab-study-no-subjects','Adicione uma matéria em “Personalizar videoaulas”.');carousel.after(empty);}
+  else if(!noSubjects)empty?.remove();
+  lessons.hidden=!open||noSubjects;
+  library.classList.toggle('lab-study-library-open',open&&!noSubjects);
+  subjectTitle.textContent=activeTile()?.querySelector('b')?.textContent||'Aulas';
  }
- select.addEventListener('change',()=>carousel.querySelectorAll('button.lesson-tile')[Number(select.value)]?.click());
+ carousel.addEventListener('click',e=>{
+  if(!e.target.closest('.lesson-tile'))return;
+  open=true;syncSubjects();bringIntoView(activeTile(),true);
+ });
+ closeLessons.addEventListener('click',()=>{open=false;syncSubjects();bringIntoView(activeTile(),true);});
+ carousel.addEventListener('keydown',e=>{
+  if(e.target!==carousel||!['ArrowLeft','ArrowRight'].includes(e.key))return;
+  e.preventDefault();carousel.scrollBy({left:e.key==='ArrowLeft'?-135:135,behavior:'auto'});
+ });
  function syncRows(){
   const rows=[...list.querySelectorAll('.pb-lesson-row')];
   rows.forEach((row,i)=>{
@@ -515,4 +546,11 @@ sync();
  },true);
  syncSubjects();syncRows();
  root.classList.add('lab-studies');
+})();
+
+// Enhance only the Estudos checklist after its disclosure has been created.
+(()=>{
+ const script=document.createElement('script');
+ script.src=new URL('lab-study-checklist.js',document.currentScript.src).href;
+ document.head.append(script);
 })();
