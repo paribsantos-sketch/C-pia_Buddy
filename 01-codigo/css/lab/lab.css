@@ -9,6 +9,9 @@
 @import url("./desktop/pc-wave-agenda.css") (min-width: 801px);
 @import url("./desktop/pc-wave-layout.css") (min-width: 801px);
 @import url("./desktop/pc-wave-theme.css") (min-width: 801px);
+@import url("./desktop/pc-room-art.css") (min-width: 801px);
+@import url("./desktop/pc-room-rework.css") (min-width: 801px);
+@import url("./desktop/pc-study-analytics.css") (min-width: 801px);
 :root{--lab-paper:#fff8ee;--lab-text:#412819;--lab-edge:#e7c8ab;--lab-soft:#faead9;--lab-accent:#914719;--lab-on:#fff;--lab-shadow:#3f251e35}
 body:is(.dark,.dark-mode,[data-theme="dark"]),html[data-theme="dark"]{--lab-paper:#201a17;--lab-text:#fff1e2;--lab-edge:#754b34;--lab-soft:#30231d;--lab-accent:#ffb075;--lab-on:#23130a}
 .lab-home-actions,.lab-dock,.lab-context,.lab-shell,.lab-menu{font-family:inherit;color:var(--lab-text)}

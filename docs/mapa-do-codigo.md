@@ -1,13 +1,13 @@
 # Mapa do código
 
-- A estrutura é o [HTML editável na raiz](../index.html). As fontes de [CSS](../01-codigo/css/), [JavaScript](../01-codigo/javascript/) e [Música](../01-codigo/musica/) estão na primeira pasta.
+- A estrutura é o [HTML editável](../01-codigo/index.html). As fontes de [CSS](../01-codigo/css/), [JavaScript](../01-codigo/javascript/) e [Música](../01-codigo/musica/) estão na primeira pasta.
 - [Recursos](../02-recursos/) separa arquivos de áudio, imagens e materiais. [Montagem](../scripts/build-publicacao.py) atualiza o site a partir do código editável e dos recursos.
 
 ## Organização
 
 | Parte | Arquivos |
 | --- | --- |
-| Estrutura e funções herdadas | [index.html](../index.html), [JavaScript original](../01-codigo/javascript/original/) |
+| Estrutura e funções herdadas | [index.html](../01-codigo/index.html), [JavaScript original](../01-codigo/javascript/original/) |
 | Entrada, Home, navegação, chat local, ligação dos módulos | [lab.js](../01-codigo/javascript/lab/lab.js) |
 | Estilos da cópia, inclusive os do celular | [lab.css](../01-codigo/css/lab/lab.css) |
 | Configurações, sons e preferências existentes | [settings-functional.js](../01-codigo/javascript/lab/settings-functional.js), [settings-functional.css](../01-codigo/css/lab/settings-functional.css) |

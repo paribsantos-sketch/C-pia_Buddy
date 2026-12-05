@@ -1,6 +1,7 @@
 # O índice usa a fonte editável, não as cópias da publicação.
 dist/** linguist-generated=true
 integracao-original/** linguist-vendored=true
-/index.html linguist-language=HTML linguist-detectable=true -linguist-generated -linguist-vendored
+/index.html linguist-generated=true
+01-codigo/index.html linguist-language=HTML linguist-detectable=true -linguist-generated -linguist-vendored
 01-codigo/**/*.css linguist-language=CSS linguist-detectable=true -linguist-generated -linguist-vendored
 01-codigo/**/*.js linguist-language=JavaScript linguist-detectable=true -linguist-generated -linguist-vendored

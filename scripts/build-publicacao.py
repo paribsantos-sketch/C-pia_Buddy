@@ -38,6 +38,10 @@ def main():
     if args.check:
         command.append('--check')
     subprocess.run(command, check=True)
+    scene = [sys.executable, str(ROOT / 'scripts/build-cenarios-pc.py')]
+    if args.check:
+        scene.append('--check')
+    subprocess.run(scene, check=True)
     print(f'{len(items)} arquivos conferidos. {len(changed)} cópias precisaram atualizar.')
 
 if __name__ == '__main__':

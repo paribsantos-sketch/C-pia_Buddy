@@ -1,6 +1,6 @@
 # Código editável
 
-- [Estrutura HTML](../index.html)
+- [Estrutura HTML](index.html)
 - [CSS original](css/original/) e [CSS do Lab](css/lab/)
 - [JavaScript original](javascript/original/) e [JavaScript do Lab](javascript/lab/)
 - [Blocos de Música](musica/)

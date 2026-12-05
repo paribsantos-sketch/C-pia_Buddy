@@ -53,7 +53,12 @@
   pauses.status.textContent = n === 0 ? 'Nenhuma pausa ativa nesta sessão'
    : n === 1 ? '1 pausa ativa nesta sessão' : n + ' pausas ativas nesta sessão';
  };
- const refresh = () => { side.hidden = !desktop.matches; };
+ const relaxTitle=relax?.querySelector('h2'), relaxCopy=relax?.querySelector('p');
+ const refresh = () => {
+  side.hidden = !desktop.matches;
+  if(relaxTitle)relaxTitle.textContent=desktop.matches?'Pausa para água':'Hora de relaxar';
+  if(relaxCopy)relaxCopy.textContent=desktop.matches?'Entre partidas, lembra de beber um pouco.':'Equilibre foco e diversão.';
+ };
  desktop.addEventListener('change',refresh);
  if (breakList) {
   new MutationObserver(updatePauseCount).observe(breakList,{childList:true,subtree:true});

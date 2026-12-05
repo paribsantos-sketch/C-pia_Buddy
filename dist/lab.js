@@ -271,7 +271,43 @@ function enterDemo(){
  $('pbFlow').hidden=true;go('home');
 }
 if(login){
- const flow=$('pbFlow'),form=$('pbAuthForm'),primary=$('pbEnter'),toggle=$('pbCreate'),message=$('pbAuthMessage');
+ const flow=$('pbFlow'),oldForm=$('pbAuthForm'),message=$('pbAuthMessage');
+ const form=oldForm.cloneNode(true);
+ // Do not run the inherited demo auth listener. Disconnect its form and remove
+ // the credential controls before the boot screen is revealed.
+ oldForm.replaceWith(form);
+ $('pbCreate')?.remove();
+ for(const field of form.querySelectorAll('input[type=email],input[type=password]'))field.closest('label')?.remove();
+ try{window.pbSafeStorage.removeItem('pombuddy_accounts');}catch{}
+ const nameField=form.querySelector('#pbName');
+ form.querySelector('#pbEnter').textContent='Escolher mascote';
+ const pets=$('pbPetStep');
+ let displayName='';
+ form.addEventListener('submit',event=>{
+  event.preventDefault();
+  const name=nameField.value.trim();
+  if(!name){message.textContent='Digite como podemos te chamar.';return;}
+  displayName=name;
+  message.textContent='';
+  login.classList.remove('active');pets.classList.add('active');
+  $('pbStepCount').textContent='02 / 02';$('pbProg2')?.classList.add('on');
+  pets.querySelector('.pb-pet.selected, .pb-pet')?.focus();
+ });
+ $('pbContinue')?.addEventListener('click',()=>{
+  if(!displayName)return;
+  const companion=pets.querySelector('.pb-pet.selected');
+  let current={};
+  try{current=JSON.parse(window.pbSafeStorage.getItem('pombuddy_profile')||'{}')||{};}catch{}
+  const profile={...current,name:displayName,pet:companion?.dataset.pet||current.pet||'Capivara',emoji:companion?.dataset.emoji||current.emoji||'🦫'};
+  try{
+   window.pbSafeStorage.setItem('pombuddy_profile',JSON.stringify(profile));
+   window.pbSafeStorage.setItem('pombuddy_intro_done','true');
+  }catch{}
+  if(typeof pbSetProfile==='function')pbSetProfile(profile);
+  flow.hidden=true;
+  go('home');
+  if(typeof window.startBuddyTour==='function')window.startBuddyTour();
+ });
  flow?.classList.add('lab-entry-v2');
  const heading=get('h1',login),desc=get('.pb-desc',login),note=get('.pb-note',login);
  const progress=el('div','lab-entry-step'),track=el('span','lab-entry-track');
@@ -290,28 +326,19 @@ if(login){
  const old=get('.pb-art',login);
  if(old)old.replaceWith(trio);else progress.after(trio);
  trio.after(el('p','lab-entry-name','PomBuddy'));
- const nameInput=$('pbName'),passwordInput=$('pbPassword');
+ const nameInput=$('pbName');
  if(nameInput){
   const text=[...nameInput.parentElement.childNodes].find(n=>n.nodeType===3&&n.textContent.trim());
   if(text)text.textContent='Nome';
   nameInput.placeholder='Como quer ser chamado?';
  }
- if(passwordInput)passwordInput.placeholder='Sua senha';
- if(heading)heading.textContent='Crie sua conta';
- if(desc)desc.textContent='Organize sua rotina no seu ritmo.';
+ if(heading)heading.textContent='Personalize seu PomBuddy';
+ if(desc)desc.textContent='Escolha como o Buddy deve te chamar.';
  if(message)form?.after(message);
  const guest=btn('Experimentar sem conta',enterDemo,'lab-entry-guest');
- toggle?.after(guest);
- if(note){note.textContent='A conta de demonstração fica neste navegador. Não use sua senha real.';note.id='labEntryLocalNote';form?.setAttribute('aria-describedby',note.id);}
- function syncEntry(){
-  const signIn=primary?.textContent.trim()==='Entrar';
-  if(heading)heading.textContent=signIn?'Entre na sua conta':'Crie sua conta';
-  if(desc)desc.textContent=signIn?'Continue de onde parou.':'Organize sua rotina no seu ritmo.';
-  if(toggle)toggle.textContent=signIn?'Quero criar uma conta':'Já tenho conta';
-  if(message?.textContent.trim()==='Escolha seu nome, e-mail e senha para criar sua conta.')message.textContent='';
- }
- toggle?.addEventListener('click',syncEntry);
- syncEntry();
+ message?.after(guest);
+ if(note){note.textContent='Perfil de demonstração neste navegador, sem e-mail ou senha.';note.id='labEntryLocalNote';form?.setAttribute('aria-describedby',note.id);}
+
 }
 sync();
 })();
@@ -564,7 +591,7 @@ sync();
 // The desktop edition is kept apart from shared/mobile UI and loaded in document order.
 (()=>{
  const base=new URL('desktop/',document.currentScript.src);
- for(const name of ['pc-wave-hydration','pc-wave-timers','pc-wave-home','pc-wave-agenda']){
+ for(const name of ['pc-wave-hydration','pc-wave-timers','pc-wave-home','pc-wave-agenda','pc-study-analytics']){
   const script=document.createElement('script');script.async=false;
   script.src=new URL(name+'.js',base).href;document.head.append(script);
  }

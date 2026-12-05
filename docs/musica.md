@@ -2,7 +2,7 @@
 
 | Quero entender… | Onde olhar |
 | --- | --- |
-| Estrutura da tela | [index.html](../index.html), busque `id="music"` |
+| Estrutura da tela | [index.html](../01-codigo/index.html), busque `id="music"` |
 | Player e listas | [JavaScript base](../01-codigo/javascript/original/04-app-core.js), busque `pbAudio`, `currentPlaylist` ou `playlist(` |
 | Abas, cenários e estilos da tela | [Blocos de Música](../01-codigo/musica/) |
 | Preferências e volume | [settings-functional.js](../01-codigo/javascript/lab/settings-functional.js) |

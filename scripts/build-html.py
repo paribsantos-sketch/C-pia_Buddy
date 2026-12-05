@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Edite index.html e 01-codigo/; este script monta ou verifica dist/index.html."""
+"""Edite 01-codigo/index.html e os módulos vizinhos; este script monta ou verifica dist/index.html."""
 import argparse
 import hashlib
 from pathlib import Path
@@ -7,7 +7,7 @@ import re
 
 ROOT = Path(__file__).resolve().parent.parent
 PUBLISHED = ROOT / 'dist/index.html'
-SOURCE = ROOT / 'index.html'
+SOURCE = ROOT / '01-codigo/index.html'
 MARK = re.compile(r'<!-- PB:((?:01-codigo/)[\w/.-]+) -->')
 DATA = re.compile(r'data:image/(?:webp|png);base64,[A-Za-z0-9+/=]+')
 REF = re.compile(r'PB_ASSET_([0-9a-f]{24})(?![0-9a-f])')

@@ -52,4 +52,15 @@
 - **Cronômetros:** o cenário ocupa o quadro, mantém a proporção e fica ancorado no chão. Em Jogos, “Hora de relaxar” é só ilustração e texto; os atalhos de pausa e Hidratação continuam funcionando.
 - **Metas:** progresso, formulário e conquistas têm a mesma largura. Todas as conquistas já disponíveis ficam visíveis, inclusive as bloqueadas.
 - **Hidratação:** a gota enche a partir dos copos registrados e da meta opcional escolhida no PC. Registro, desfazer, lembretes e últimos sete dias usam o navegador. O lembrete não funciona com o PomBuddy fechado. Referências de produto: [WaterMinder](https://blog.waterminder.com/tips/20-features-that-will-make-you-fall-in-love-with-the-waterminder-app/) (preenchimento e histórico) e [HidrateSpark](https://hidratespark.com/pages/app) (progresso separado dos lembretes).
-- **Código:** o HTML legível fica na raiz; CSS, JavaScript e Música agora ficam em `01-codigo/`; imagens, áudio e materiais em `02-recursos/`. `dist/index.html` continua sendo o arquivo montado para publicação. Verifique a montagem com `python3 scripts/build-publicacao.py --check`.
+- **Código:** o HTML legível fica em `01-codigo/index.html`; CSS, JavaScript e Música agora ficam em `01-codigo/`; imagens, áudio e materiais em `02-recursos/`. `dist/index.html` continua sendo o arquivo montado para publicação. Verifique a montagem com `python3 scripts/build-publicacao.py --check`.
+
+## Cenários do PC e preparação para voz
+
+- Medição em navegador de 1.363 × 936: Estudo 1.090 × 729; Trabalho e Leitura 1.090 × 733; Jogos 765 × 729 (pixels CSS). As quatro ilustrações têm composição própria, em SVG. O plano de fundo é responsivo e os objetos preservam a proporção. O mascote continua em uma camada independente.
+- O Play fica no eixo do relógio. Em Jogos, “Pausa para água” é uma ilustração, não outro atalho. Os atalhos reais continuam acima.
+- Estudos ganhou panorama do checklist e gráfico semanal com sessões de Estudo, sem dados simulados. Análises tem cartões, gráficos e textos do tema escuro no PC.
+- O Lab é estático: perfil, agenda, histórico e metas ficam no navegador. O fluxo ativo agora usa apenas nome e mascote, sem coletar senha; remove apenas a chave antiga de credenciais demonstrativas. Supabase e Dify ficam para a rodada de integração. Nada na versão da competição foi alterado.
+
+## Link do GitHub Pages
+
+A entrada do repositório encaminha para `dist/index.html`, onde ficam o HTML montado, o CSS, o JavaScript e as imagens usados pelo app. O HTML para estudar fica em `01-codigo/index.html` e não é a entrada publicada. O link salvo não muda.
