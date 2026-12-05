@@ -296,10 +296,32 @@ body:has(#pbFlow:not([hidden])) .lab-menu,body:has(#pbInterview:not([hidden])) .
 }
 @media(max-width:365px){#home.lab-home-compact .pb-home-quick>div{gap:4px}.app>header .brand{font-size:17px!important}}
 @media(prefers-reduced-motion:no-preference){.lab-dock button,.lab-menu-open{transition:background-color .15s,color .15s}}
+/* Cabeçalho compartilhado do Lab: o visual do Início em todas as telas do celular. */
 .app>header .pb-profile-entry>svg{display:none}
 @media(max-width:800px){
- body:has(#home.active) .app>header .pb-profile-entry>img{display:none!important}
- body:has(#home.active) .app>header .pb-profile-entry>svg{display:block;width:22px;height:22px;color:#5a321b}
+ body:has(#home) .app>header:has(>.lab-menu-open){
+  --lab-mobile-header:linear-gradient(110deg,#63300e,#874b20);
+  background:var(--lab-mobile-header)!important;color:#fff4e6!important;
+  height:62px!important;padding:10px 15px!important;display:flex!important;
+  align-items:center;justify-content:flex-start;gap:clamp(5px,2vw,10px);border:0!important;
+ }
+ body[data-pb-theme="dark"]:has(#home) .app>header:has(>.lab-menu-open){
+  --lab-mobile-header:linear-gradient(110deg,#2c1e17,#442b1d);
+ }
+ body:has(#home) .app>header:has(>.lab-menu-open) .brand{
+  color:inherit!important;font-size:clamp(17px,5vw,20px)!important;white-space:nowrap;
+ }
+ body:has(#home) .app>header:has(>.lab-menu-open) :is(.brand small,.headerbtn){display:none!important}
+ body:has(#home) .app>header:has(>.lab-menu-open) .ref-bell{
+  margin-inline-start:auto;flex:none;width:44px;height:44px;padding:0;color:inherit;
+ }
+ body:has(#home) .app>header:has(>.lab-menu-open) .pb-profile-entry{
+  display:grid!important;place-items:center;flex:none;margin:0!important;
+  width:42px;height:42px;padding:0;background:#fff8ee;border:1px solid #ecd7c2;
+ }
+ .app>header .pb-profile-entry>img{display:none!important}
+ .app>header .pb-profile-entry>svg{display:block;width:22px;height:22px;color:#5a321b}
+ .app>header :is(.ref-bell,.pb-profile-entry):focus-visible{outline:2px solid #fff4e6;outline-offset:2px}
 }
 
 /* Keep the original focus rooms; scale the timer and mascot inside the same viewport. */
@@ -327,7 +349,6 @@ body:has(#pbFlow:not([hidden])) .lab-menu,body:has(#pbInterview:not([hidden])) .
  align-self:end!important;justify-self:center!important;transform:none!important;translate:none!important;
 }
 @media(max-width:800px){
- body:has(:is(#pomodoro,#games).active) .app>header .headerbtn{display:none!important}
  body:has(:is(#pomodoro,#games).active) main{padding:0!important;margin:0!important}
  :is(#pomodoro,#games)>.pb-room.lab-focus-fit{
   width:100%!important;border-radius:0!important;margin:0!important;padding:6px 10px 0!important;
@@ -465,7 +486,6 @@ body:has(#pbFlow:not([hidden])) .lab-menu,body:has(#pbInterview:not([hidden])) .
  #studies.lab-studies #lessonCarousel{max-width:100%;width:100%;box-sizing:border-box}
  #studies.lab-studies .title h1{font-size:clamp(23px,2.4vw,33px)}
  #studies.lab-studies>.lab-context{margin:0 0 9px}
- body:has(#studies.lab-studies.active) .app>header .headerbtn{display:none!important}
 }
 @media(min-width:801px) and (max-width:1040px){
  #studies.lab-studies .pb-study-grid{grid-template-columns:minmax(0,1fr);gap:12px}
