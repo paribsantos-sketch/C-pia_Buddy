@@ -153,19 +153,40 @@ sync();
  const interview=document.getElementById('pbInterview'),body=document.getElementById('pbChatBody'),foot=document.getElementById('pbChatFoot');
  if(!interview||!body||!foot)return;
  const shell=body.parentElement;
+ const prompts=["Como é sua vida atualmente?","A que horas você costuma acordar?","A que horas costuma dormir?","Conte como é sua semana, com seus horários reais. O que faz de segunda a domingo? Pode escrever em texto corrido, com aulas, trabalho, faculdade, refeições, deslocamentos e descansos. Vou transformar o que conseguir identificar em blocos na agenda.","Qual é sua principal prioridade agora?","Além do que você já contou, o que gostaria de encaixar nos horários livres? Não precisa repetir os compromissos anteriores.","Em que período você costuma se concentrar melhor?","O que mais dificulta seguir sua programação?","Qual duração de foco parece viável para começar?","Como você prefere receber lembretes?","Se um compromisso atrasar, o que o Buddy deve fazer?"];
+ const compact=matchMedia('(max-width:849px)');
+ const help=document.createElement('p');help.className='lab-desk-help';help.hidden=true;foot.before(help);
  const question=document.createElement('section');
  question.className='lab-question-panel';
- const eyebrow=document.createElement('span');
- eyebrow.className='lab-question-kicker';
- eyebrow.textContent='SUA ROTINA';
  const dialogue=document.createElement('div');
  dialogue.className='lab-question-text';
  dialogue.setAttribute('role','heading');dialogue.setAttribute('aria-level','2');
- question.append(eyebrow,dialogue);question.hidden=true;foot.before(question);
+ question.append(dialogue);question.hidden=true;
  const progress=document.getElementById('pbChatProgress');
  const meter=document.createElement('div');meter.className='lab-question-meter';meter.setAttribute('aria-hidden','true');
  meter.appendChild(document.createElement('i'));shell.querySelector('.pb-chat-head')?.append(meter);
  const selected=()=>foot.querySelectorAll('[data-lab-selected]');
+ let settleEdit=0;
+ const inputFocused=active=>foot.contains(active)&&active?.matches('textarea,input:not([type=checkbox]):not([type=radio])');
+ const holdEditor=()=>{if(!interview.hasAttribute('data-lab-editing'))return;settleEdit=performance.now()+500;setTimeout(keepDeskVisible,520);};
+ foot.addEventListener('pointerdown',e=>{if(e.target.closest('.pb-answer-area .pb-primary'))holdEditor();},true);
+ function keepDeskVisible(){
+  const active=document.activeElement;
+  const editing=!interview.hidden&&compact.matches&&shell.dataset.labLayout==='scene'&&(inputFocused(active)||(performance.now()<settleEdit&&Boolean(foot.querySelector('#pbFreeAnswer'))));
+  interview.toggleAttribute('data-lab-editing',Boolean(editing));
+  if(!editing){interview.style.removeProperty('--lab-view-height');interview.style.removeProperty('--lab-view-top');return;}
+  const vv=window.visualViewport, height=Math.round(vv?.height||window.innerHeight);
+  interview.style.setProperty('--lab-view-height',height+'px');
+  interview.style.setProperty('--lab-view-top',Math.max(0,Math.round(vv?.offsetTop||0))+'px');
+  interview.toggleAttribute('data-lab-tight',height<330);
+  if(shell.scrollTop) shell.scrollTop=0;
+ }
+ foot.addEventListener('focusin',keepDeskVisible);
+ foot.addEventListener('focusout',()=>requestAnimationFrame(keepDeskVisible));
+ window.addEventListener('resize',keepDeskVisible,{passive:true});
+ window.visualViewport?.addEventListener('resize',keepDeskVisible,{passive:true});
+ window.visualViewport?.addEventListener('scroll',keepDeskVisible,{passive:true});
+
  const reduce=matchMedia('(prefers-reduced-motion: reduce)'),phone=matchMedia('(max-width:700px)');
  const sprites={
   capivara:['avatar-cap.png','home-cap-buddy.png','room-mobile-capivara-estudar.webp'],
@@ -178,7 +199,7 @@ sync();
  function wire(){
   const stage=body.querySelector('.pb-character-stage');
   if(!stage){
-   if(scene&&!scene.isConnected){scene=null;dialogue.replaceChildren();question.hidden=true;delete shell.dataset.labLayout;clearReply();}
+   if(scene&&!scene.isConnected){scene=null;dialogue.replaceChildren();question.hidden=true;help.hidden=true;delete shell.dataset.labLayout;clearReply();keepDeskVisible();}
    return;
   }
   if(stage===scene)return;
@@ -191,33 +212,34 @@ sync();
   stage.dataset.labStage=key in sprites?key:'capivara';
   stage.style.setProperty('--lab-study-bg','url("'+room+'")');
   const n=progress?.textContent.match(/(\d+)\s+de\s+(\d+)/);
-  if(n){eyebrow.textContent='SUA ROTINA  /  '+n[1]+' DE '+n[2];meter.style.setProperty('--lab-progress',Math.min(100,100*Number(n[1])/Number(n[2]))+'%');}
-  bubble.className='lab-question-copy';
-  bubble.removeAttribute('aria-live');dialogue.setAttribute('aria-live','polite');
-  dialogue.replaceChildren(bubble);question.hidden=false;shell.dataset.labLayout='scene';
-  body.scrollTop=0;foot.scrollTop=0;
+  if(n)meter.style.setProperty('--lab-progress',Math.min(100,100*Number(n[1])/Number(n[2]))+'%');
+  const whole=prompts[Number(n?.[1])-1]||bubble.textContent.trim();
+  const detail=whole.indexOf('? ');
+  const full=detail<0?whole:whole.slice(0,detail+1);
+  help.textContent=detail<0?'':whole.slice(detail+2);help.hidden=detail<0;
+  const copy=document.createElement('span');copy.className='lab-question-copy';
+  const visible=document.createElement('span');visible.setAttribute('aria-hidden','true');
+  const label=document.createElement('span');label.className='lab-survey-a11y';label.textContent=full;
+  const words=full.match(/\S+\s*/g)||[];
+  const pause=words.length?Math.min(43,840/words.length):0;
+  words.forEach((word,i)=>{const w=document.createElement('span');w.className='lab-survey-word';w.textContent=word;w.style.animationDelay=(i*pause)+'ms';visible.append(w);});
+  copy.append(label,visible);
+  dialogue.replaceChildren(copy);question.hidden=false;
+  bubble.remove();stage.append(question);shell.dataset.labLayout='scene';
+  settleEdit=0;body.scrollTop=0;foot.scrollTop=0;keepDeskVisible();
   const pet=document.createElement('div');pet.className='lab-survey-pet';pet.setAttribute('aria-hidden','true');
   const face=new Image();face.src=avatar;face.alt='';face.className='lab-survey-face';
   const desk=new Image();desk.src=laptop;desk.alt='';desk.className='lab-survey-desk';
   const mouth=document.createElement('i');mouth.className='lab-survey-mouth';
   const keys=document.createElement('span');keys.className='lab-survey-keys';keys.textContent='⌨';
   if(stage.dataset.labStage==='capivara'){
-   const pose=document.createElement('div');pose.className='lab-survey-fullbody';pet.append(pose);
+   const pose=document.createElement('div');pose.className='lab-desk-art';pose.setAttribute('aria-hidden','true');stage.prepend(pose);
   }else pet.append(face,desk,mouth,keys);
   const caption=document.createElement('span');caption.className='lab-survey-status';caption.setAttribute('role','status');caption.textContent='Anotando sua resposta…';
-  old.hidden=true;stage.append(pet,caption);stage.dataset.labPose='waiting';
-  if(!phone.matches&&bubble.textContent){
-   const full=bubble.textContent,words=full.match(/\S+\s*/g)||[];
-   const visible=document.createElement('span');visible.setAttribute('aria-hidden','true');
-   const label=document.createElement('span');label.className='lab-survey-a11y';label.textContent=full;
-   const pause=words.length?Math.min(34,1050/words.length):0;
-   words.forEach((word,i)=>{const w=document.createElement('span');w.className='lab-survey-word';w.textContent=word;w.style.animationDelay=(i*pause)+'ms';visible.append(w);});
-   bubble.replaceChildren(label,visible);speakFor(words.length*pause+170);
-  }else if(phone.matches){
-   // O protótipo já digita a fala no celular. Sincronize a boca com esse texto.
-   new MutationObserver(()=>{if(scene===stage&&bubble.textContent&&!interview.dataset.labReply)speakFor(190);}).observe(bubble,{childList:true,characterData:true,subtree:true});
-   if(bubble.textContent)speakFor(630);
-  }
+  old.hidden=true;
+  if(stage.dataset.labStage!=='capivara')stage.append(pet);
+  stage.append(caption);stage.dataset.labPose='waiting';
+  speakFor(words.length*pause+260);
  }
  new MutationObserver(wire).observe(body,{childList:true});
  new MutationObserver(()=>{if(interview.dataset.labReply&&foot.querySelector('.pb-ad-select')&&!foot.contains(bypass)){clearReply();if(scene)scene.dataset.labPose='waiting';}}).observe(foot,{childList:true,subtree:true});
@@ -237,6 +259,9 @@ sync();
   interview.dataset.labReply='busy'; if(b.matches('.pb-option'))b.dataset.labSelected='true'; step.dataset.labPose='typing';
   setTimeout(()=>{
    if(interview.hidden||scene!==step||!b.isConnected){clearReply();return;}
+   settleEdit=0;
+   if(input&&document.activeElement===input)input.blur();
+   keepDeskVisible();
    bypass=b;b.click();bypass=null;
    if(!b.isConnected&&scene===step){clearReply();step.dataset.labPose='waiting';}
   },phone.matches&&!nextIsEducation?160:570);

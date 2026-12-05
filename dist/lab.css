@@ -146,3 +146,63 @@ html:has(#pbInterview:not([hidden]) .pb-chat-shell[data-lab-layout=scene]),body:
  #pbInterview#pbInterview .pb-chat-shell[data-lab-layout=scene] .pb-options{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important}
  #pbInterview .pb-chat-shell[data-lab-layout=scene] .pb-option{font-size:.82rem!important;padding-inline:9px!important}
 }
+
+/* Cenário da referência: balão acima da personagem, mesa faz parte da própria arte. */
+#pbInterview#pbInterview .pb-chat-shell[data-lab-layout=scene] .pb-character-stage[data-lab-stage]{position:relative;justify-content:flex-end!important;border-color:#b97846;padding:10px 13px 0!important}
+#pbInterview .lab-question-panel{position:absolute;z-index:3;top:clamp(13px,4%,26px);left:50%;transform:translateX(-50%);width:min(87%,490px);box-sizing:border-box;margin:0!important;padding:10px 16px;background:#fff7e7;color:#542710;border:1px solid #a46435;border-radius:clamp(16px,4vw,29px);box-shadow:0 4px 0 #693c2729;text-align:center}
+#pbInterview .lab-question-panel::after{content:"";position:absolute;z-index:-1;bottom:-8px;left:calc(50% - 8px);width:15px;height:15px;background:#fff7e7;border-right:1px solid #a46435;border-bottom:1px solid #a46435;transform:rotate(45deg)}
+#pbInterview .lab-question-text{font-size:clamp(.93rem,2.5vw,1.22rem);font-weight:850;line-height:1.23}
+#pbInterview .lab-question-copy{text-align:center!important}
+#pbInterview .lab-desk-help{color:#724221;line-height:1.42;margin:0;padding:0;font-size:.91rem}
+#pbInterview .lab-desk-help[hidden]{display:none!important}
+#pbInterview#pbInterview .pb-character-stage[data-lab-stage=capivara]{background:#f4c893}
+#pbInterview .lab-desk-art{position:absolute;inset:0;z-index:-1;background-image:url("./buddy-mesa-cenarios.webp");background-repeat:no-repeat;background-size:300% auto;background-position:50% 50%;pointer-events:none}
+#pbInterview [data-lab-pose=speaking] .lab-desk-art{animation:lab-desk-speak .44s steps(1,end) infinite}
+#pbInterview [data-lab-pose=typing] .lab-desk-art{background-position:100% 50%}
+@keyframes lab-desk-speak{0%,100%{background-position:0% 50%}50%{background-position:50% 50%}}
+#pbInterview [data-lab-pose=typing] .lab-question-text{visibility:hidden}
+#pbInterview [data-lab-pose=typing] .lab-question-panel::before{content:"Anotando sua resposta…";position:absolute;inset:0;display:grid;place-items:center;padding:5px 12px;line-height:1.16;font-size:clamp(.88rem,2.5vw,1.14rem);font-weight:800}
+#pbInterview .pb-chat-shell[data-lab-layout=scene] .lab-survey-status{position:absolute;width:1px;height:1px;clip-path:inset(50%);padding:0;margin:0;overflow:hidden}
+@media(min-width:850px) and (min-height:500px){
+ #pbInterview .pb-chat-shell[data-lab-layout=scene]{grid-template-rows:auto auto minmax(0,1fr);row-gap:10px}
+ #pbInterview .pb-chat-shell[data-lab-layout=scene] .pb-chat-body{height:auto;min-height:0;aspect-ratio:var(--desk-ratio,1.06)}
+ #pbInterview .pb-chat-shell[data-lab-layout=scene] .pb-character-stage[data-lab-stage]{min-height:100%!important}
+ #pbInterview .pb-chat-shell[data-lab-layout=scene] .lab-desk-help{grid-area:2/2/3/3;margin-top:32px}
+ #pbInterview .pb-chat-shell[data-lab-layout=scene] .pb-chat-foot{grid-area:3/2/4/3;padding-top:18px!important}
+ #pbInterview .pb-chat-shell[data-lab-layout=scene]:has(.lab-desk-help[hidden]) .pb-chat-foot{padding-top:38px!important}
+}
+@media(max-width:849px),(max-height:499px){
+ #pbInterview .pb-chat-shell[data-lab-layout=scene] .lab-desk-help{margin:0 15px}
+ #pbInterview .pb-chat-shell[data-lab-layout=scene] .pb-chat-body{height:auto;aspect-ratio:var(--desk-ratio,1.06);max-height:none}
+ #pbInterview .pb-chat-shell[data-lab-layout=scene] .pb-character-stage[data-lab-stage]{position:absolute!important;inset:0}
+}
+@media(max-width:849px){
+ #pbInterview#pbInterview[data-lab-editing]{top:var(--lab-view-top,0px);bottom:auto;height:var(--lab-view-height,100dvh);padding:0!important;overflow:hidden!important}
+ #pbInterview#pbInterview[data-lab-editing]>.pb-chat-shell[data-lab-layout=scene]{height:100%!important;max-height:100%!important;gap:5px;padding-bottom:6px!important;overflow:hidden!important}
+ #pbInterview[data-lab-editing] .pb-chat-shell .pb-chat-head{padding:4px 12px 5px!important;position:relative;gap:6px}
+ #pbInterview[data-lab-editing] .pb-chat-head .pb-chat-avatar{width:29px;height:29px;font-size:1rem}
+ #pbInterview[data-lab-editing] .pb-chat-head small{display:none}
+ #pbInterview[data-lab-editing] .pb-chat-shell[data-lab-layout=scene] .pb-chat-body{height:clamp(105px,44%,205px);aspect-ratio:auto;margin-inline:auto;width:min(calc(100% - 24px),430px)}
+ #pbInterview[data-lab-editing] .pb-chat-shell[data-lab-layout=scene] .lab-desk-art{background-size:300% 100%}
+ #pbInterview[data-lab-editing] .lab-question-panel{top:6px;padding:4px 8px;border-radius:12px}
+ #pbInterview[data-lab-editing] .lab-question-panel::after{width:9px;height:9px;bottom:-5px;left:calc(50% - 5px)}
+ #pbInterview[data-lab-editing] .lab-question-text{font-size:.78rem;line-height:1.14}
+ #pbInterview[data-lab-editing] .lab-desk-help{display:none!important}
+ #pbInterview[data-lab-editing] .pb-chat-shell[data-lab-layout=scene] .pb-chat-foot{min-height:0;flex:1 1 auto;overflow:auto;overscroll-behavior:contain}
+ #pbInterview[data-lab-editing] .pb-chat-foot .pb-answer-label{display:none}
+ #pbInterview[data-lab-editing] .pb-chat-foot .pb-answer-area{gap:5px!important}
+ #pbInterview[data-lab-editing] .pb-chat-foot .pb-answer-area textarea{min-height:46px!important;height:clamp(46px,17vh,84px)!important;max-height:none!important;resize:none;padding:6px 9px!important;font-size:16px!important}
+ #pbInterview[data-lab-editing] .pb-chat-foot .pb-answer-area button{min-height:36px!important;padding:4px 10px!important}
+ #pbInterview[data-lab-editing][data-lab-tight] .pb-chat-shell[data-lab-layout=scene] .pb-chat-body{height:clamp(75px,42%,132px)}
+ #pbInterview[data-lab-editing][data-lab-tight] .pb-chat-foot .pb-answer-area textarea{height:48px!important}
+}
+@media(prefers-reduced-motion:reduce){#pbInterview .lab-desk-art{animation:none!important}}
+
+/* Cada pose mostra a mesa inteira. O recorte é vertical, nunca nas laterais. */
+#pbInterview .lab-desk-art{background-position:50% 60%}
+#pbInterview [data-lab-pose=typing] .lab-desk-art{background-position:100% 60%}
+@keyframes lab-desk-speak{0%,100%{background-position:0% 60%}50%{background-position:50% 60%}}
+@media(max-width:849px){
+ #pbInterview[data-lab-editing] .pb-chat-shell[data-lab-layout=scene] .lab-desk-art{inset:0 auto 0 50%;height:100%;width:auto;aspect-ratio:1.06;transform:translateX(-50%);background-size:300% auto;border-radius:8px}
+ #pbInterview[data-lab-editing] [data-lab-stage=capivara]{background:linear-gradient(#f9d29e,#e9a562)}
+}
