@@ -1,0 +1,39 @@
+/* Desktop only: preserve the compact cards and let conversations scroll inside the chat. */
+@media (min-width:801px) {
+  #home.lab-home-compact.active {
+    grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)!important;
+  }
+  #home.lab-home-compact .pb-home-quick button,
+  #home.lab-home-compact .pb-home-quick button span,
+  #home.lab-home-compact .lab-home-metric > div {
+    min-width:0;
+    overflow-wrap:anywhere;
+  }
+  #home.lab-home-compact #pbDesktopAgendaList {
+    min-width:0;
+    overflow-wrap:anywhere;
+  }
+  #buddy.screen > .lab-shell {
+    min-height:min(450px, max(0px, calc(100dvh - 161px)));
+    height:min(760px, max(0px, calc(100dvh - 161px)));
+  }
+  :is(#buddy > .lab-shell,#labPanel) > .lab-thread {
+    flex:1 1 auto;
+    min-height:0;
+    max-height:none;
+    overscroll-behavior-y:contain;
+  }
+  :is(#buddy > .lab-shell,#labPanel) > :is(.lab-head,.lab-input,.lab-note) {
+    flex:none;
+  }
+  :is(#buddy > .lab-shell,#labPanel) > .lab-chips {
+    flex:none;
+    max-height:22dvh;
+    overflow:auto;
+  }
+  :is(#buddy > .lab-shell,#labPanel) .lab-action button {
+    max-width:100%;
+    white-space:normal;
+    overflow-wrap:anywhere;
+  }
+}

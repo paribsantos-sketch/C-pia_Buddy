@@ -1,6 +1,9 @@
 @import url("./lab-timer-options.css");
 @import url("./lab-study-checklist.css");
 @import url("./lab-study-materials.css");
+@import url("./lab-desktop-entry.css") (min-width: 801px);
+@import url("./lab-desktop-timer.css") (min-width: 801px);
+@import url("./lab-desktop-home-chat.css") (min-width: 801px);
 :root{--lab-paper:#fff8ee;--lab-text:#412819;--lab-edge:#e7c8ab;--lab-soft:#faead9;--lab-accent:#914719;--lab-on:#fff;--lab-shadow:#3f251e35}
 body:is(.dark,.dark-mode,[data-theme="dark"]),html[data-theme="dark"]{--lab-paper:#201a17;--lab-text:#fff1e2;--lab-edge:#754b34;--lab-soft:#30231d;--lab-accent:#ffb075;--lab-on:#23130a}
 .lab-home-actions,.lab-dock,.lab-context,.lab-shell,.lab-menu{font-family:inherit;color:var(--lab-text)}
@@ -436,4 +439,26 @@ body:has(#pbFlow:not([hidden])) .lab-menu,body:has(#pbInterview:not([hidden])) .
 #studies.lab-studies .lab-study-lessons-head button{
  min-height:36px;flex:none;padding:4px 7px;border:1px solid var(--lab-edge);border-radius:8px;background:var(--lab-paper);
  color:var(--lab-accent);font:inherit;font-weight:700;cursor:pointer
+}
+
+/* Estudos desktop: nested tracks must be allowed to shrink with their column. */
+@media(min-width:801px){
+ #studies.lab-studies .pb-study-grid{grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:16px}
+ #studies.lab-studies .pb-study-grid>:is(.lab-study-primary,.lab-study-secondary){grid-template-columns:minmax(0,1fr);gap:12px}
+ #studies.lab-studies :is(.lab-study-primary,.lab-study-secondary)>*{width:100%;max-width:100%;min-width:0;box-sizing:border-box}
+ #studies.lab-studies .lab-study-primary>.card{padding:16px!important}
+ #studies.lab-studies .lab-study-carousel-nav{top:10px;right:16px}
+ #studies.lab-studies .quick-links{grid-template-columns:repeat(auto-fit,minmax(min(100%,128px),1fr))}
+ #studies.lab-studies .quick-links a{min-height:48px}
+ #studies.lab-studies .lab-study-fold>summary{min-height:47px;padding-inline:14px}
+ #studies.lab-studies .lab-study-fold :is(.pb-edu-field select,.pb-edu-field input){width:100%;max-width:100%;min-width:0}
+ #studies.lab-studies #pbEduProfile .pb-edu-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,142px),1fr))}
+ #studies.lab-studies #pbEduSubjects label{max-width:100%;overflow-wrap:anywhere}
+ #studies.lab-studies #lessonCarousel{max-width:100%;width:100%;box-sizing:border-box}
+ #studies.lab-studies .title h1{font-size:clamp(23px,2.4vw,33px)}
+ #studies.lab-studies>.lab-context{margin:0 0 9px}
+ body:has(#studies.lab-studies.active) .app>header .headerbtn{display:none!important}
+}
+@media(min-width:801px) and (max-width:1040px){
+ #studies.lab-studies .pb-study-grid{grid-template-columns:minmax(0,1fr);gap:12px}
 }
