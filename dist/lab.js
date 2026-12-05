@@ -554,3 +554,9 @@ sync();
  script.src=new URL('lab-study-checklist.js',document.currentScript.src).href;
  document.head.append(script);
 })();
+
+(()=>{
+ const script=document.createElement('script');
+ script.src=new URL('lab-study-materials.js',document.currentScript.src).href;
+ document.head.append(script);
+})();

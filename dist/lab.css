@@ -1,5 +1,6 @@
 @import url("./lab-timer-options.css");
 @import url("./lab-study-checklist.css");
+@import url("./lab-study-materials.css");
 :root{--lab-paper:#fff8ee;--lab-text:#412819;--lab-edge:#e7c8ab;--lab-soft:#faead9;--lab-accent:#914719;--lab-on:#fff;--lab-shadow:#3f251e35}
 body:is(.dark,.dark-mode,[data-theme="dark"]),html[data-theme="dark"]{--lab-paper:#201a17;--lab-text:#fff1e2;--lab-edge:#754b34;--lab-soft:#30231d;--lab-accent:#ffb075;--lab-on:#23130a}
 .lab-home-actions,.lab-dock,.lab-context,.lab-shell,.lab-menu{font-family:inherit;color:var(--lab-text)}

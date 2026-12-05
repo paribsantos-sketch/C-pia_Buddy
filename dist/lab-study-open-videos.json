@@ -1,0 +1,164 @@
+[
+  {
+    "subjects": [
+      "Matemática"
+    ],
+    "title": "Frações: aulas do Portal da OBMEP",
+    "author": "Portal da OBMEP · IMPA",
+    "language": "Português · fundamental",
+    "platform": "Portal oficial",
+    "license": "CC BY 3.0 Brasil (recursos do portal)",
+    "url": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=28&tipo=1",
+    "proof": "https://portaldaobmep.impa.br/index.php/site/usar"
+  },
+  {
+    "subjects": [
+      "Matemática"
+    ],
+    "title": "Função afim: aulas do Portal da OBMEP",
+    "author": "Portal da OBMEP · IMPA",
+    "language": "Português · ensino médio",
+    "platform": "Portal oficial",
+    "license": "CC BY 3.0 Brasil (recursos do portal)",
+    "url": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=35",
+    "proof": "https://portaldaobmep.impa.br/index.php/site/usar"
+  },
+  {
+    "subjects": [
+      "Ciências",
+      "Biologia",
+      "Geografia",
+      "Sustentabilidade"
+    ],
+    "title": "Como é o trabalho de uma ecóloga de áreas úmidas?",
+    "author": "U.S. Geological Survey (USGS)",
+    "language": "Inglês · introdução",
+    "platform": "Vídeo do USGS",
+    "license": "Domínio público (indicado na fonte)",
+    "url": "https://www.usgs.gov/media/videos/i-am-awetland-ecologist",
+    "youtube": "https://www.youtube.com/watch?v=3Sd6ayDAHqk",
+    "proof": "https://www.usgs.gov/media/videos/i-am-awetland-ecologist"
+  },
+  {
+    "subjects": [
+      "Ciências",
+      "Geografia"
+    ],
+    "title": "O trabalho de um vulcanólogo",
+    "author": "U.S. Geological Survey (USGS)",
+    "language": "Inglês · introdução",
+    "platform": "Vídeo do USGS",
+    "license": "Domínio público (indicado na fonte)",
+    "url": "https://www.usgs.gov/media/videos/i-am-avolcanologist",
+    "youtube": "https://www.youtube.com/watch?v=Nbewm94IKfg",
+    "proof": "https://www.usgs.gov/media/videos/i-am-avolcanologist"
+  },
+  {
+    "subjects": [
+      "Banco de Dados"
+    ],
+    "title": "Introduction to Databases: série de videoaulas",
+    "author": "Sherly Abraham, Madhushri Banerjee e Lissa Pollacia · Georgia Gwinnett College",
+    "language": "Inglês · graduação",
+    "platform": "YouTube",
+    "license": "CC BY 4.0 (projeto institucional)",
+    "url": "https://www.youtube.com/playlist?list=PL-5fYilqxgnMy1rvtoTB1S-Vj-aCMxsDs",
+    "proof": "https://alg.manifoldapp.org/projects/introduction-to-databases-ggc"
+  },
+  {
+    "subjects": [
+      "Banco de Dados"
+    ],
+    "title": "Visão geral de bancos de dados e armazenamento",
+    "author": "UC Davis DataLab · University of California",
+    "language": "Inglês · graduação",
+    "platform": "Vídeo da universidade",
+    "license": "CC BY 4.0",
+    "url": "https://video.ucdavis.edu/media/Overview%2Bof%2BDatabases%2Band%2BData%2BStorage%2B-%2B2024-04-11%2B/1_bh2vs8q1/25823362",
+    "proof": "https://video.ucdavis.edu/media/Overview%2Bof%2BDatabases%2Band%2BData%2BStorage%2B-%2B2024-04-11%2B/1_bh2vs8q1/25823362"
+  },
+  {
+    "subjects": [
+      "Física",
+      "Física Geral",
+      "Ciências"
+    ],
+    "title": "Ciências Físicas II: aulas narradas e atividades",
+    "author": "Qing Shao e Zengjun Chen · Georgia Gwinnett College",
+    "language": "Inglês · graduação introdutória",
+    "platform": "Repositório institucional",
+    "license": "CC BY 4.0",
+    "url": "https://oer.galileo.usg.edu/physics-ancillary/27/",
+    "proof": "https://oer.galileo.usg.edu/physics-ancillary/27/"
+  },
+  {
+    "subjects": [
+      "Matemática Discreta",
+      "Matemática"
+    ],
+    "title": "Princípio de indução matemática",
+    "author": "Fabio Henrique Teixeira de Souza",
+    "language": "Português · graduação introdutória",
+    "platform": "Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Indu%C3%A7%C3%A3o_Matem%C3%A1tica_-_Aula_1_-_Princ%C3%ADpio_de_Indu%C3%A7%C3%A3o_Matem%C3%A1tica.webm",
+    "proof": "https://commons.wikimedia.org/wiki/File:Indu%C3%A7%C3%A3o_Matem%C3%A1tica_-_Aula_1_-_Princ%C3%ADpio_de_Indu%C3%A7%C3%A3o_Matem%C3%A1tica.webm"
+  },
+  {
+    "subjects": [
+      "Redes de Computadores",
+      "Redes"
+    ],
+    "title": "Data Communication and Networking in IT",
+    "author": "Meng Han, Xin Tian e Donald Privitera · Kennesaw State University",
+    "language": "Inglês · graduação",
+    "platform": "Texto e slides",
+    "kind": "reading",
+    "license": "CC BY 4.0",
+    "url": "https://alg.manifoldapp.org/projects/data-communication-and-networking-in-it",
+    "proof": "https://alg.manifoldapp.org/projects/data-communication-and-networking-in-it"
+  },
+  {
+    "subjects": [
+      "Redes de Computadores",
+      "Redes",
+      "Fundamentos de Informática"
+    ],
+    "title": "Fundamentos em Sistemas de Computação",
+    "author": "Gracyeli Santos Souza Guarienti · UFMT",
+    "language": "Português · graduação",
+    "platform": "Texto no eduCAPES",
+    "kind": "reading",
+    "license": "CC BY 3.0 Brasil",
+    "url": "https://educapes.capes.gov.br/handle/capes/553325?mode=full",
+    "proof": "https://educapes.capes.gov.br/handle/capes/553325?mode=full"
+  },
+  {
+    "subjects": [
+      "Engenharia de Software",
+      "Programação Web"
+    ],
+    "title": "Verificação e Validação de Sistemas",
+    "author": "RPM Hub · disciplina de Sistemas para Internet do IFRS Porto Alegre",
+    "language": "Português · graduação",
+    "platform": "Material da disciplina",
+    "kind": "reading",
+    "license": "CC BY 4.0 (material original)",
+    "url": "https://vvs.rpmhub.dev/",
+    "proof": "https://vvs.rpmhub.dev/"
+  },
+  {
+    "subjects": [
+      "Reportagem",
+      "Jornalismo Digital",
+      "Redação Jornalística"
+    ],
+    "title": "Pesquisa e desenvolvimento no Brasil e no mundo",
+    "author": "Daniel Dieb e Giulia Ebohon · NeuroMat",
+    "language": "Português · exemplo de divulgação científica",
+    "platform": "Wikimedia Commons",
+    "license": "CC BY-SA 1.0",
+    "url": "https://commons.wikimedia.org/wiki/File:PDBrasilMundo.webm",
+    "proof": "https://commons.wikimedia.org/wiki/File:PDBrasilMundo.webm"
+  }
+]

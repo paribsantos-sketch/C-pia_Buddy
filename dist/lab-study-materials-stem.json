@@ -1,0 +1,2058 @@
+{
+  "Cálculo": {
+    "summary": [
+      "Limites descrevem tendências.",
+      "derivadas medem taxas instantâneas.",
+      "integrais acumulam variações."
+    ],
+    "exercises": [
+      [
+        "Derivada de x²?",
+        "2x, pela regra da potência."
+      ],
+      [
+        "Limite de 2x+1 em x=3?",
+        "7, por continuidade."
+      ],
+      [
+        "Integral de 2 entre 0 e 3?",
+        "6, área de um retângulo."
+      ]
+    ],
+    "review": [
+      "Esboce x².",
+      "Compare inclinações em x=0 e x=2.",
+      "Interprete a área sob um gráfico de velocidade."
+    ]
+  },
+  "Mecânica dos Sólidos": {
+    "summary": [
+      "Tensão normal média é força axial dividida pela área.",
+      "Deformação relativa mede variação de comprimento sobre comprimento inicial.",
+      "No regime elástico linear, tensão e deformação são proporcionais."
+    ],
+    "exercises": [
+      [
+        "200 N em 20 mm² geram qual tensão?",
+        "10 MPa, pois 200 N ÷ 20 mm² = 10 N/mm²."
+      ],
+      [
+        "De 100 para 101 mm, qual a deformação?",
+        "1%, porque o alongamento de 1 mm é dividido pelo comprimento inicial de 100 mm."
+      ],
+      [
+        "Por que mesma força pode gerar tensões diferentes?",
+        "Porque a área da seção pode mudar."
+      ]
+    ],
+    "review": [
+      "Desenhe uma barra em tração.",
+      "Calcule tensões para duas áreas.",
+      "Identifique a região linear de um gráfico tensão-deformação."
+    ]
+  },
+  "Materiais de Construção": {
+    "summary": [
+      "Argamassa costuma combinar aglomerante, água e agregado miúdo.",
+      "Concreto comum inclui também agregado graúdo.",
+      "Porosidade e cura influenciam durabilidade."
+    ],
+    "exercises": [
+      [
+        "Cimento é concreto?",
+        "Não; cimento é um aglomerante."
+      ],
+      [
+        "Brita é qual tipo de agregado?",
+        "Agregado graúdo: seus grãos são maiores que os da areia usada na mistura."
+      ],
+      [
+        "Mais poros conectados facilitam o quê?",
+        "Transporte de água para o interior."
+      ]
+    ],
+    "review": [
+      "Compare concreto, argamassa e cimento.",
+      "Associe porosidade a absorção.",
+      "Identifique a função de três materiais em uma edificação."
+    ]
+  },
+  "Topografia": {
+    "summary": [
+      "Planimetria descreve posições horizontais.",
+      "Altimetria trabalha com cotas e desníveis.",
+      "Curvas de nível conectam pontos de mesma altitude."
+    ],
+    "exercises": [
+      [
+        "Entre cotas 120 e 132 m, qual o desnível?",
+        "12 m, pela diferença de 132 m − 120 m."
+      ],
+      [
+        "Curvas próximas indicam o quê?",
+        "Em equidistância vertical constante, maior declive."
+      ],
+      [
+        "Escala 1:1000 significa o quê?",
+        "Cada unidade no desenho equivale a mil no terreno."
+      ]
+    ],
+    "review": [
+      "Desenhe quatro curvas de nível de uma colina.",
+      "Converta uma distância no mapa.",
+      "Compare desníveis em duas rotas."
+    ]
+  },
+  "Estruturas": {
+    "summary": [
+      "O peso próprio é uma carga permanente.",
+      "Ocupação pode gerar cargas variáveis.",
+      "O caminho das cargas termina nos apoios e fundações."
+    ],
+    "exercises": [
+      [
+        "Uma viga simplesmente apoiada recebe 10 kN no centro. Quais reações verticais?",
+        "5 kN em cada apoio, por equilíbrio e simetria."
+      ],
+      [
+        "Móveis deslocáveis entram em qual grupo?",
+        "Cargas variáveis."
+      ],
+      [
+        "Qual caminho típico das cargas de uma laje apoiada em vigas?",
+        "Laje, vigas, pilares, fundações."
+      ]
+    ],
+    "review": [
+      "Esboce o caminho de cargas de um pavimento.",
+      "Classifique três ações em permanentes ou variáveis.",
+      "Compare um balanço e uma viga apoiada sem dimensionar."
+    ]
+  },
+  "Desenho Arquitetônico": {
+    "summary": [
+      "A planta baixa representa um corte horizontal convencional.",
+      "O corte vertical mostra alturas.",
+      "A fachada é uma projeção externa."
+    ],
+    "exercises": [
+      [
+        "Onde conferir pé-direito?",
+        "No corte, quando cotado."
+      ],
+      [
+        "Em 1:50, quanto representam 2 cm?",
+        "1 m, pois 2 cm × 50 = 100 cm."
+      ],
+      [
+        "Qual a função da cota?",
+        "Registrar uma dimensão ou nível explicitamente."
+      ]
+    ],
+    "review": [
+      "Esboce a planta de uma sala.",
+      "Indique uma linha de corte pela janela.",
+      "Acrescente escala, alturas e cotas."
+    ]
+  },
+  "Projeto Arquitetônico": {
+    "summary": [
+      "Programa de necessidades enumera usos e requisitos.",
+      "Zoneamento aproxima funções compatíveis.",
+      "A circulação liga ambientes com percursos legíveis."
+    ],
+    "exercises": [
+      [
+        "O que vem antes das primeiras plantas?",
+        "Entender necessidades, contexto e restrições."
+      ],
+      [
+        "O diagrama de relações tem escala obrigatória?",
+        "Não; seu foco é a relação entre espaços."
+      ],
+      [
+        "Por que separar circulação calma e serviço?",
+        "Para reduzir conflitos de fluxo, ruído e ocupação."
+      ]
+    ],
+    "review": [
+      "Liste usos de uma biblioteca fictícia.",
+      "Desenhe um diagrama de relações.",
+      "Compare duas rotas de acesso levando em conta acessibilidade."
+    ]
+  },
+  "Conforto Ambiental": {
+    "summary": [
+      "Temperatura, radiação e movimento do ar afetam conforto térmico.",
+      "A orientação das aberturas modifica luz e ganhos solares.",
+      "Absorção sonora não equivale a isolamento."
+    ],
+    "exercises": [
+      [
+        "Por que sombreamento externo ajuda no calor?",
+        "Reduz a radiação solar incidente."
+      ],
+      [
+        "Espuma interna impede todo ruído externo?",
+        "Não; absorção interna não elimina a transmissão sonora."
+      ],
+      [
+        "Qual vantagem da luz difusa?",
+        "Ajuda a reduzir contrastes intensos e ofuscamento."
+      ]
+    ],
+    "review": [
+      "Compare duas orientações de janela.",
+      "Liste fontes e caminhos de ruído.",
+      "Observe e descreva a luz do mesmo ambiente em dois horários."
+    ]
+  },
+  "Desenho Técnico": {
+    "summary": [
+      "Projeções ortogonais representam vistas da peça.",
+      "Arestas encobertas podem usar linhas tracejadas.",
+      "Cotas registram dimensões explícitas."
+    ],
+    "exercises": [
+      [
+        "Qual vista mostra a peça de cima?",
+        "Vista superior."
+      ],
+      [
+        "Aresta oculta aparece como quê?",
+        "Normalmente linha tracejada."
+      ],
+      [
+        "Por que não medir pela tela?",
+        "Ela pode estar com escala de exibição alterada."
+      ]
+    ],
+    "review": [
+      "Desenhe três vistas de uma peça em L.",
+      "Marque suas arestas ocultas.",
+      "Compare cotas e alinhamento das vistas."
+    ]
+  },
+  "Metrologia": {
+    "summary": [
+      "Precisão trata de repetibilidade.",
+      "exatidão, da proximidade à referência.",
+      "Resolução é o menor incremento distinguível.",
+      "Calibração compara indicações a referências."
+    ],
+    "exercises": [
+      [
+        "Leituras 10,1; 10,1; 10,2 com referência 12 são exatas?",
+        "Não, embora sejam repetíveis."
+      ],
+      [
+        "Calibração é ajuste?",
+        "Não; ajustar modifica o instrumento."
+      ],
+      [
+        "Um desvio constante sugere o quê?",
+        "Erro sistemático."
+      ]
+    ],
+    "review": [
+      "Compare duas séries de medições.",
+      "Liste possíveis causas de um desvio.",
+      "Anote unidade, resolução e referência."
+    ]
+  },
+  "Materiais Mecânicos": {
+    "summary": [
+      "Ductilidade é capacidade de deformar plasticamente antes de romper.",
+      "Tenacidade envolve energia até a ruptura.",
+      "Dureza é resistência ao risco ou indentação, conforme o ensaio."
+    ],
+    "exercises": [
+      [
+        "Um material duro precisa ser tenaz?",
+        "Não; pode romper com pouca deformação."
+      ],
+      [
+        "Que propriedade favorece trefilação?",
+        "Ductilidade."
+      ],
+      [
+        "O que o escoamento sinaliza?",
+        "Início de deformação plástica relevante."
+      ]
+    ],
+    "review": [
+      "Compare metal dúctil e cerâmica.",
+      "Relacione dureza e desgaste.",
+      "Interprete a área sob a curva tensão-deformação."
+    ]
+  },
+  "Processos de Fabricação": {
+    "summary": [
+      "Fundição usa material fluido e molde.",
+      "Conformação muda a forma por deformação plástica.",
+      "Usinagem remove material."
+    ],
+    "exercises": [
+      [
+        "Qual processo produz cavacos?",
+        "Usinagem."
+      ],
+      [
+        "Laminação é qual categoria?",
+        "Conformação."
+      ],
+      [
+        "Por que aproximar a peça bruta da forma final?",
+        "Para economizar etapas e material no acabamento."
+      ]
+    ],
+    "review": [
+      "Estime processos possíveis para três objetos.",
+      "Compare volume, geometria e acabamento.",
+      "Esboce uma sequência conceitual de produção."
+    ]
+  },
+  "Manutenção Mecânica": {
+    "summary": [
+      "Corretiva responde à falha.",
+      "Preventiva segue intervalos planejados.",
+      "Preditiva acompanha tendências de degradação."
+    ],
+    "exercises": [
+      [
+        "Inspeção mensal programada é qual?",
+        "Preventiva."
+      ],
+      [
+        "Analisar tendência de vibração encaixa em quê?",
+        "Preditiva."
+      ],
+      [
+        "Para que guardar histórico de falhas?",
+        "Para investigar causas, priorizar e planejar."
+      ]
+    ],
+    "review": [
+      "Classifique três cenários fictícios.",
+      "Faça uma ficha conceitual de registro.",
+      "Compare custo de parada planejada e não planejada."
+    ]
+  },
+  "Máquinas e Equipamentos": {
+    "summary": [
+      "Engrenagens transmitem movimento por dentes.",
+      "Eixos podem transmitir torque.",
+      "Rolamentos sustentam e guiam movimento relativo."
+    ],
+    "exercises": [
+      [
+        "O que ocorre se uma engrenagem pequena aciona uma maior?",
+        "A maior gira mais devagar."
+      ],
+      [
+        "Qual a função de um rolamento?",
+        "Sustentar movimento com atrito reduzido."
+      ],
+      [
+        "Torque é igual a potência?",
+        "Não; potência de rotação é torque vezes velocidade angular."
+      ]
+    ],
+    "review": [
+      "Identifique eixos e engrenagens num diagrama.",
+      "Compare correias e engrenagens.",
+      "Descreva o caminho da potência em uma máquina fictícia."
+    ]
+  },
+  "Eletricidade Básica": {
+    "summary": [
+      "Tensão é diferença de potencial.",
+      "Corrente é fluxo de carga por tempo.",
+      "Resistência relaciona tensão e corrente em um elemento ôhmico."
+    ],
+    "exercises": [
+      [
+        "6 V em 3 Ω geram qual corrente ideal?",
+        "2 A, pela lei de Ohm."
+      ],
+      [
+        "Qual a unidade de potência?",
+        "Watt (W), unidade equivalente a um joule por segundo."
+      ],
+      [
+        "6 V e 2 A correspondem a quanto?",
+        "12 W, pois a potência elétrica nesse caso é 6 V × 2 A."
+      ]
+    ],
+    "review": [
+      "Liste grandezas e unidades.",
+      "Resolva V=RI e P=VI no papel.",
+      "Compare dois resistores sob a mesma tensão teórica."
+    ]
+  },
+  "Circuitos Elétricos": {
+    "summary": [
+      "Em série, a corrente é a mesma no ramo.",
+      "Em paralelo, ramos têm a mesma tensão.",
+      "Em um nó, a soma das correntes que chegam é igual à das que saem."
+    ],
+    "exercises": [
+      [
+        "Dois resistores de 3 Ω em série?",
+        "6 Ω, pois resistências em série se somam."
+      ],
+      [
+        "Dois resistores de 6 Ω em paralelo?",
+        "3 Ω: duas resistências iguais em paralelo têm metade da resistência de uma delas."
+      ],
+      [
+        "Se chegam 5 A e saem 2 A por um ramo, quanto sai pelo outro?",
+        "3 A. A soma das correntes que saem deve igualar os 5 A que entram no nó."
+      ]
+    ],
+    "review": [
+      "Marque os nós de um esquema fictício.",
+      "Calcule equivalentes série e paralelo.",
+      "Confira a conservação de corrente no papel."
+    ]
+  },
+  "Instalações Elétricas": {
+    "summary": [
+      "Diagramas unifilares simplificam a representação.",
+      "Sobrecorrente e fugas são riscos diferentes.",
+      "Aterramento integra as medidas de proteção."
+    ],
+    "exercises": [
+      [
+        "Para que serve um unifilar?",
+        "Mostrar circuitos e proteções sem representar cada condutor."
+      ],
+      [
+        "Disjuntor de sobrecorrente e DR têm mesma função?",
+        "Não. O DR detecta diferença indicativa de fuga."
+      ],
+      [
+        "Quem deve verificar uma instalação real?",
+        "Profissional habilitado, conforme as normas aplicáveis."
+      ]
+    ],
+    "review": [
+      "Leia legendas de um diagrama fictício.",
+      "Classifique símbolos de proteção.",
+      "Registre dúvidas teóricas, sem abrir quadros ou tocar componentes."
+    ]
+  },
+  "Máquinas Elétricas": {
+    "summary": [
+      "Transformadores transferem energia por acoplamento magnético com fluxo variável.",
+      "Motores convertem energia elétrica em mecânica.",
+      "Geradores fazem a conversão inversa."
+    ],
+    "exercises": [
+      [
+        "Que conversão ocorre em motor?",
+        "Elétrica para mecânica."
+      ],
+      [
+        "Transformador ideal 2:1 com entrada de 12 V, em condição adequada?",
+        "6 V na saída."
+      ],
+      [
+        "Por que a potência real de saída costuma ser menor?",
+        "Há perdas, inclusive térmicas e mecânicas."
+      ]
+    ],
+    "review": [
+      "Monte tabela de entradas e saídas.",
+      "Compare relações de espiras no papel.",
+      "Classifique possíveis perdas."
+    ]
+  },
+  "Comandos Elétricos": {
+    "summary": [
+      "Comando controla estados.",
+      "potência alimenta a carga.",
+      "Contatos NA ou NF indicam a posição em repouso.",
+      "Intertravamento evita estados incompatíveis."
+    ],
+    "exercises": [
+      [
+        "O que significa NA?",
+        "Normalmente aberto."
+      ],
+      [
+        "Um botão de comando deve alimentar diretamente toda carga?",
+        "Não; pode controlar outro elemento."
+      ],
+      [
+        "Por que intertravar comandos?",
+        "Para evitar combinações incompatíveis."
+      ]
+    ],
+    "review": [
+      "Separe comando de potência em um diagrama didático.",
+      "Faça uma tabela verdade.",
+      "Identifique o repouso sem montar circuito real."
+    ]
+  },
+  "Eletrônica": {
+    "summary": [
+      "O diodo ideal conduz em um sentido.",
+      "O capacitor armazena energia em campo elétrico.",
+      "Transistores podem chavear ou amplificar dependendo do circuito."
+    ],
+    "exercises": [
+      [
+        "Qual unidade da capacitância?",
+        "Farad (F), equivalente a um coulomb por volt."
+      ],
+      [
+        "Corrente contínua permanente passa por capacitor ideal em regime estacionário?",
+        "Não, pois a tensão está constante."
+      ],
+      [
+        "O que um transistor pode controlar?",
+        "A condução ou corrente no ramo, a depender da aplicação."
+      ]
+    ],
+    "review": [
+      "Faça fichas com símbolo e função.",
+      "Compare chave ideal e transistor.",
+      "Localize componentes em um diagrama didático."
+    ]
+  },
+  "Controladores Lógicos Programáveis": {
+    "summary": [
+      "Um CLP tipicamente lê entradas, executa lógica e atualiza saídas.",
+      "AND requer todas as condições verdadeiras.",
+      "Estados seguros devem fazer parte dos requisitos."
+    ],
+    "exercises": [
+      [
+        "A verdadeiro e B falso resultam em A AND B igual a quê?",
+        "Falso, pois a operação AND só é verdadeira quando ambas as entradas são verdadeiras."
+      ],
+      [
+        "O que é entrada de CLP?",
+        "Um sinal recebido pela lógica, como o estado de um sensor."
+      ],
+      [
+        "Por que testar estados-limite?",
+        "Para avaliar transições e valores incomuns."
+      ]
+    ],
+    "review": [
+      "Desenhe o ciclo de varredura.",
+      "Monte tabelas AND e OR.",
+      "Simule em papel uma lâmpada fictícia."
+    ]
+  },
+  "Sensores e Atuadores": {
+    "summary": [
+      "Sensores convertem grandezas observadas em sinais.",
+      "Atuadores convertem comandos em ações físicas.",
+      "Faixa e resolução descrevem propriedades distintas."
+    ],
+    "exercises": [
+      [
+        "Motor comandado é o quê?",
+        "Atuador: o motor transforma um comando elétrico em movimento."
+      ],
+      [
+        "Sensor de temperatura mede qual entrada?",
+        "Uma grandeza térmica."
+      ],
+      [
+        "Faixa e resolução são iguais?",
+        "Não; faixa são limites, resolução é menor incremento distinguível."
+      ]
+    ],
+    "review": [
+      "Classifique entradas e saídas de um sistema fictício.",
+      "Compare sinais discretos e analógicos.",
+      "Desenhe a cadeia sensor-controlador-atuador."
+    ]
+  },
+  "Instrumentação": {
+    "summary": [
+      "A cadeia de medição inclui sensor, condicionamento e indicação.",
+      "Desvios sistemáticos tendem a deslocar as leituras.",
+      "Calibração compara o instrumento com uma referência."
+    ],
+    "exercises": [
+      [
+        "Para que condicionar um sinal?",
+        "Adequá-lo ao estágio seguinte."
+      ],
+      [
+        "Balança sempre indica 0,2 kg a mais. O que sugere?",
+        "Um deslocamento sistemático."
+      ],
+      [
+        "Por que registrar unidade?",
+        "Para interpretar e comparar valores."
+      ]
+    ],
+    "review": [
+      "Esboce uma cadeia de medição.",
+      "Compare repetibilidade e erro de referência.",
+      "Nomeie eixos de uma curva de calibração fictícia."
+    ]
+  },
+  "Sistemas de Controle": {
+    "summary": [
+      "Na malha fechada, a saída medida influencia o comando.",
+      "O erro é a diferença entre referência e medição.",
+      "Rapidez e estabilidade são critérios diferentes."
+    ],
+    "exercises": [
+      [
+        "Um termostato com sensor opera em qual malha?",
+        "Malha fechada: o sensor devolve ao controlador informação sobre a temperatura atual."
+      ],
+      [
+        "Referência 22 e medida 19 dão qual erro?",
+        "3, se erro é referência menos medição."
+      ],
+      [
+        "Uma resposta rápida é necessariamente estável?",
+        "Não; pode divergir ou oscilar."
+      ]
+    ],
+    "review": [
+      "Desenhe os blocos da malha.",
+      "Identifique a realimentação em exemplos.",
+      "Compare dois gráficos fictícios de resposta."
+    ]
+  },
+  "Redes Industriais": {
+    "summary": [
+      "Dispositivos trocam dados de medição, comando e diagnóstico.",
+      "Latência é tempo de entrega.",
+      "Segmentação organiza tráfego e limita efeitos de falhas."
+    ],
+    "exercises": [
+      [
+        "Latência é o mesmo que vazão?",
+        "Não; uma mede tempo e a outra volume por tempo."
+      ],
+      [
+        "Por que prazo previsível importa?",
+        "Decisões dependem de dados que chegam a tempo."
+      ],
+      [
+        "O que uma mensagem de diagnóstico pode informar?",
+        "Estado de dispositivo ou falha detectada."
+      ]
+    ],
+    "review": [
+      "Desenhe uma rede industrial fictícia.",
+      "Classifique mensagens por urgência.",
+      "Aponte um ponto único de falha no desenho."
+    ]
+  },
+  "Química Analítica": {
+    "summary": [
+      "Análise qualitativa identifica componentes.",
+      "A quantitativa estima o quanto de cada componente está presente.",
+      "Uma curva de calibração relaciona resposta instrumental e concentração conhecida."
+    ],
+    "exercises": [
+      [
+        "Identificar se há determinado íon é qual análise?",
+        "Qualitativa."
+      ],
+      [
+        "Estimar 8 mg/L de um soluto é qual análise?",
+        "Quantitativa."
+      ],
+      [
+        "Por que comparar com padrões?",
+        "Para relacionar a resposta observada a quantidades conhecidas."
+      ]
+    ],
+    "review": [
+      "Relacione três exemplos a análises qualitativas ou quantitativas.",
+      "Interprete uma curva fictícia.",
+      "Indique as unidades da concentração."
+    ]
+  },
+  "Química Orgânica": {
+    "summary": [
+      "Hidrocarbonetos contêm apenas carbono e hidrogênio.",
+      "Grupos funcionais orientam classificação e comportamento.",
+      "Isômeros têm a mesma fórmula molecular, mas diferem na organização dos átomos."
+    ],
+    "exercises": [
+      [
+        "Etanol é hidrocarboneto?",
+        "Não; também contém oxigênio."
+      ],
+      [
+        "Em um álcool, qual grupo funcional caracteriza a classe?",
+        "A hidroxila ligada a carbono saturado, no caso usual."
+      ],
+      [
+        "Mesmo número de átomos implica mesma estrutura?",
+        "Não, pode haver isômeros."
+      ]
+    ],
+    "review": [
+      "Identifique grupos funcionais em diagramas de papel.",
+      "Compare dois isômeros simples.",
+      "Crie fichas de fórmula, estrutura e classe."
+    ]
+  },
+  "Operações de Laboratório": {
+    "summary": [
+      "A filtração separa fases com base na retenção de partículas.",
+      "A centrifugação acelera a separação sob efeito da rotação.",
+      "O controle de qualidade depende de documentação e rastreabilidade."
+    ],
+    "exercises": [
+      [
+        "Qual princípio distingue filtração de decantação?",
+        "Retenção em barreira versus separação por sedimentação."
+      ],
+      [
+        "Por que registrar lote e unidade em um laudo fictício?",
+        "Para permitir rastrear a medição e interpretá-la."
+      ],
+      [
+        "Separar partículas não dissolvidas é o mesmo que remover soluto dissolvido?",
+        "Não; o estado e o tamanho da espécie importam."
+      ]
+    ],
+    "review": [
+      "Classifique separações em um esquema teórico.",
+      "Identifique registros que permitem rastreio.",
+      "Use apenas modelos e exercícios escritos, sem manipular substâncias."
+    ]
+  },
+  "Análises Químicas": {
+    "summary": [
+      "Uma amostra deve representar o material de interesse.",
+      "Um branco ajuda a observar o sinal de fundo.",
+      "Resultados devem informar unidade e, quando pertinente, incerteza."
+    ],
+    "exercises": [
+      [
+        "Por que não colher só de um ponto heterogêneo?",
+        "Ele pode não representar o conjunto."
+      ],
+      [
+        "O branco mede necessariamente o analito?",
+        "Não; ajuda a estimar a resposta que não vem do analito."
+      ],
+      [
+        "O que falta em escrever apenas resultado 12?",
+        "Unidade, contexto e informação sobre o que se mediu."
+      ]
+    ],
+    "review": [
+      "Desenhe o fluxo amostra-medida-relato.",
+      "Compare dois resultados com unidades diferentes.",
+      "Identifique um viés em uma coleta fictícia."
+    ]
+  },
+  "Controle de Qualidade": {
+    "summary": [
+      "Especificação define requisitos de aceitação.",
+      "Amostragem avalia parte do conjunto e carrega incerteza.",
+      "Monitorar tendência é distinto de apenas verificar aprovação final."
+    ],
+    "exercises": [
+      [
+        "Uma unidade conforme garante o lote inteiro?",
+        "Não; a representatividade e a variabilidade importam."
+      ],
+      [
+        "Qual a diferença entre limite de especificação e de controle?",
+        "Um define o requisito; o outro reflete o comportamento observado de um processo estável."
+      ],
+      [
+        "Para que registrar itens fora de especificação?",
+        "Para rastrear causas e orientar ação corretiva."
+      ]
+    ],
+    "review": [
+      "Monte uma tabela de dados fictícios.",
+      "Identifique uma tendência sem concluir causa.",
+      "Distinga registro de inspeção e análise de processo."
+    ]
+  },
+  "Segurança em Laboratório": {
+    "summary": [
+      "Risco depende do perigo e da situação de exposição.",
+      "A Ficha com Dados de Segurança reúne informações sobre perigos e medidas de prevenção.",
+      "Procedimentos práticos exigem orientação institucional e supervisão."
+    ],
+    "exercises": [
+      [
+        "Perigo e risco são iguais?",
+        "Não; risco considera a exposição e consequências possíveis."
+      ],
+      [
+        "Para que servem rótulos e fichas de segurança?",
+        "Para comunicar perigos e orientar medidas formais."
+      ],
+      [
+        "O que fazer ao encontrar recipiente sem identificação?",
+        "Não manusear; comunicar ao responsável do local."
+      ]
+    ],
+    "review": [
+      "Leia um exemplo de legenda de segurança institucional.",
+      "Classifique riscos em situações hipotéticas.",
+      "Liste informações a comunicar ao responsável, sem realizar procedimentos."
+    ]
+  },
+  "Produção Vegetal": {
+    "summary": [
+      "Luz, água e nutrientes influenciam o crescimento.",
+      "Diferentes espécies têm ciclos e necessidades distintos.",
+      "Rotação de culturas altera o histórico de uso do solo."
+    ],
+    "exercises": [
+      [
+        "Qual a função da luz na maioria das plantas cultivadas?",
+        "Fornecer energia para a fotossíntese."
+      ],
+      [
+        "Por que cultura e época importam juntas?",
+        "As condições ambientais variam ao longo do ciclo."
+      ],
+      [
+        "Rotação é repetição da mesma cultura?",
+        "Não; é alternância planejada."
+      ]
+    ],
+    "review": [
+      "Compare os ciclos de duas culturas.",
+      "Construa tabela de variáveis ambientais.",
+      "Esquematize uma rotação fictícia sem doses ou insumos."
+    ]
+  },
+  "Produção Animal": {
+    "summary": [
+      "Bem-estar envolve condições físicas e possibilidade de comportamentos adequados.",
+      "Desempenho pode ser afetado por ambiente, genética, nutrição e manejo.",
+      "Registros ajudam a comparar tendências sem presumir causalidade."
+    ],
+    "exercises": [
+      [
+        "Um indicador isolado basta para avaliar bem-estar?",
+        "Não, observe múltiplos indicadores e contexto."
+      ],
+      [
+        "Por que comparar lotes semelhantes?",
+        "Para reduzir fatores de confusão."
+      ],
+      [
+        "Observação de queda de desempenho confirma a causa?",
+        "Não; exige investigação responsável."
+      ]
+    ],
+    "review": [
+      "Classifique fatores ambientais e biológicos.",
+      "Organize dados fictícios de dois grupos.",
+      "Discuta limites de uma comparação observacional."
+    ]
+  },
+  "Solos": {
+    "summary": [
+      "Textura descreve proporções de areia, silte e argila.",
+      "Estrutura descreve o arranjo de agregados.",
+      "Matéria orgânica influencia propriedades físicas e químicas."
+    ],
+    "exercises": [
+      [
+        "Qual fração tem partículas menores, areia ou argila?",
+        "Argila: essa fração tem partículas menores que as da areia."
+      ],
+      [
+        "Textura e estrutura são iguais?",
+        "Não; proporção de partículas difere de arranjo dos agregados."
+      ],
+      [
+        "O que cobertura do solo pode reduzir?",
+        "O impacto direto da chuva e a exposição à erosão."
+      ]
+    ],
+    "review": [
+      "Desenhe três classes texturais aproximadas.",
+      "Compare um solo estruturado e um compactado.",
+      "Indique causas possíveis de erosão em um mapa fictício."
+    ]
+  },
+  "Mecanização Agrícola": {
+    "summary": [
+      "Máquinas podem reduzir esforço e ampliar capacidade de trabalho.",
+      "Capacidade teórica depende de largura e velocidade.",
+      "Capacidade efetiva inclui perdas de tempo operacional."
+    ],
+    "exercises": [
+      [
+        "Qual capacidade teórica de 2 m × 5 km/h?",
+        "1 ha/h, pois 2×5÷10=1."
+      ],
+      [
+        "Paradas reduzem qual capacidade?",
+        "A efetiva."
+      ],
+      [
+        "Por que analisar terreno e serviço antes da seleção?",
+        "Porque adequação e segurança variam com o contexto."
+      ]
+    ],
+    "review": [
+      "Calcule capacidades em exercícios hipotéticos.",
+      "Compare fatores que reduzem produtividade.",
+      "Liste informações que um operador treinado precisaria verificar."
+    ]
+  },
+  "Gestão Rural": {
+    "summary": [
+      "Receita resulta da venda da produção.",
+      "Custo inclui recursos consumidos e encargos pertinentes.",
+      "Planejamento de caixa considera datas de entrada e saída, não apenas o resultado final."
+    ],
+    "exercises": [
+      [
+        "Receita de R$1000 e custos de R$700 dão qual resultado simplificado?",
+        "R$ 300 no cálculo simplificado: R$ 1.000 menos R$ 700."
+      ],
+      [
+        "Por que resultado positivo não garante caixa imediato?",
+        "Recebimentos e pagamentos podem ocorrer em datas diferentes."
+      ],
+      [
+        "Qual utilidade de separar custos fixos e variáveis?",
+        "Entender como o custo reage ao volume produzido."
+      ]
+    ],
+    "review": [
+      "Construa fluxo de caixa fictício.",
+      "Separe custos fixos e variáveis.",
+      "Compare dois cenários de preço e volume."
+    ]
+  },
+  "Sustentabilidade": {
+    "summary": [
+      "Decisões sustentáveis envolvem dimensões ambientais, sociais e econômicas.",
+      "Indicadores permitem comparar tendências ao longo do tempo.",
+      "Análise de ciclo de vida considera efeitos além do local de uso."
+    ],
+    "exercises": [
+      [
+        "Reduzir consumo em uma etapa garante menor impacto global?",
+        "Não; o impacto pode migrar para outra etapa."
+      ],
+      [
+        "O que torna um indicador comparável?",
+        "Definição, unidade e método consistentes."
+      ],
+      [
+        "Qual a vantagem de avaliar ciclo de vida?",
+        "Revela impactos na extração, produção, uso e descarte."
+      ]
+    ],
+    "review": [
+      "Mapeie o ciclo de vida de um objeto.",
+      "Escolha três indicadores com unidade.",
+      "Identifique uma compensação entre impacto e custo."
+    ]
+  },
+  "Anatomia": {
+    "summary": [
+      "O plano sagital separa porções direita e esquerda.",
+      "O plano frontal separa anterior e posterior.",
+      "O plano transversal separa superior e inferior."
+    ],
+    "exercises": [
+      [
+        "Qual plano separa frente e costas?",
+        "Plano frontal, ou coronal: separa porções anterior e posterior."
+      ],
+      [
+        "Que termo descreve posição mais próxima da origem de um membro?",
+        "Proximal."
+      ],
+      [
+        "Qual plano divide partes superiores e inferiores?",
+        "Transversal."
+      ]
+    ],
+    "review": [
+      "Desenhe três planos numa figura esquemática.",
+      "Descreva o cotovelo em relação ao punho.",
+      "Crie fichas com pares de termos direcionais."
+    ]
+  },
+  "Fisiologia": {
+    "summary": [
+      "Homeostase é manutenção dinâmica de condições internas.",
+      "A retroalimentação negativa reduz desvios em relação a referência.",
+      "Cada sistema ajuda a sustentar o funcionamento de outros sistemas."
+    ],
+    "exercises": [
+      [
+        "Temperatura interna estável significa nenhuma variação?",
+        "Não, a homeostase admite flutuações integradas."
+      ],
+      [
+        "Qual efeito do feedback negativo sobre um desvio?",
+        "Tende a reduzi-lo."
+      ],
+      [
+        "Por que respiração e circulação se complementam?",
+        "Uma possibilita trocas gasosas; a outra transporta gases."
+      ]
+    ],
+    "review": [
+      "Esboce sensor, centro integrador e resposta.",
+      "Compare dois exemplos de feedback.",
+      "Ligue troca gasosa, sangue e tecidos num esquema."
+    ]
+  },
+  "Anatomia e Fisiologia": {
+    "summary": [
+      "Anatomia descreve estruturas.",
+      "Fisiologia investiga funções.",
+      "Estrutura e função se relacionam, como nos alvéolos com ampla superfície de troca."
+    ],
+    "exercises": [
+      [
+        "Qual disciplina descreve a posição de um órgão?",
+        "Anatomia."
+      ],
+      [
+        "Qual investiga o funcionamento das trocas gasosas?",
+        "Fisiologia."
+      ],
+      [
+        "Por que paredes alveolares finas favorecem trocas?",
+        "Diminuem a distância de difusão."
+      ]
+    ],
+    "review": [
+      "Monte uma tabela órgão, estrutura e função.",
+      "Desenhe os planos anatômicos básicos.",
+      "Explique uma adaptação estrutural em um parágrafo."
+    ]
+  },
+  "Bioquímica": {
+    "summary": [
+      "Enzimas aceleram reações sem alterar o equilíbrio químico.",
+      "ATP participa da transferência de energia entre reações celulares.",
+      "Proteínas são cadeias de aminoácidos que podem adotar conformações funcionais."
+    ],
+    "exercises": [
+      [
+        "A enzima é consumida como reagente?",
+        "Em geral não; ela participa do mecanismo catalítico e é regenerada."
+      ],
+      [
+        "Qual tipo de molécula forma proteínas?",
+        "Aminoácidos."
+      ],
+      [
+        "ATP é um estoque energético de longo prazo?",
+        "Não; é usado principalmente na transferência de energia de curto prazo."
+      ]
+    ],
+    "review": [
+      "Identifique substrato, produto e enzima num esquema.",
+      "Compare proteínas e carboidratos.",
+      "Represente a ligação entre duas etapas hipotéticas com ATP."
+    ]
+  },
+  "Histologia": {
+    "summary": [
+      "Epitélios revestem superfícies e cavidades.",
+      "Tecidos conjuntivos têm matriz extracelular importante.",
+      "Tecidos musculares realizam contração."
+    ],
+    "exercises": [
+      [
+        "Qual tecido costuma revestir superfícies?",
+        "Epitelial."
+      ],
+      [
+        "Em qual tecido a matriz extracelular é característica marcante?",
+        "Conjuntivo."
+      ],
+      [
+        "Qual função diferencia músculo de epitélio?",
+        "Contração para gerar força e movimento."
+      ]
+    ],
+    "review": [
+      "Monte quadro de tipos de tecido.",
+      "Compare organização das células em ilustrações.",
+      "Relacione uma propriedade estrutural a uma função."
+    ]
+  },
+  "Biologia Celular": {
+    "summary": [
+      "A membrana plasmática regula trocas com o meio.",
+      "Ribossomos sintetizam polipeptídeos.",
+      "Mitocôndrias participam da produção de ATP na respiração celular aeróbia."
+    ],
+    "exercises": [
+      [
+        "Que estrutura realiza tradução?",
+        "Ribossomo."
+      ],
+      [
+        "A membrana é uma barreira totalmente impermeável?",
+        "Não; é seletivamente permeável."
+      ],
+      [
+        "Qual associação entre mitocôndria e respiração?",
+        "Ela abriga etapas centrais da respiração aeróbia em eucariotos."
+      ]
+    ],
+    "review": [
+      "Desenhe célula animal e vegetal esquemáticas.",
+      "Rotule membrana, ribossomos e mitocôndrias.",
+      "Diferencie difusão de transporte dependente de energia."
+    ]
+  },
+  "Fisiologia do Exercício": {
+    "summary": [
+      "A demanda de ATP aumenta com o trabalho muscular.",
+      "Frequência cardíaca e ventilação se ajustam à intensidade.",
+      "Respostas agudas durante exercício diferem de adaptações após prática regular."
+    ],
+    "exercises": [
+      [
+        "Uma elevação temporária de frequência cardíaca é adaptação crônica?",
+        "Não, é resposta aguda."
+      ],
+      [
+        "Por que ventilação pode aumentar durante esforço?",
+        "Para atender trocas de gases e ajudar a equilibrar o meio interno."
+      ],
+      [
+        "Qual papel do ATP na contração?",
+        "Participa do ciclo das proteínas contráteis, entre outras funções."
+      ]
+    ],
+    "review": [
+      "Compare repouso e movimento num diagrama.",
+      "Classifique mudanças agudas e crônicas.",
+      "Avalie os limites de um gráfico fictício."
+    ]
+  },
+  "Biomecânica": {
+    "summary": [
+      "Torque depende da força e de seu braço de momento.",
+      "A base de suporte influencia a estabilidade.",
+      "Movimento pode ser descrito em planos e eixos."
+    ],
+    "exercises": [
+      [
+        "Aumentar o braço mantendo força afeta como o torque?",
+        "Aumenta seu módulo para força perpendicular."
+      ],
+      [
+        "Qual plano descreve predominantemente flexão do cotovelo?",
+        "Sagital no modelo anatômico convencional."
+      ],
+      [
+        "Qual efeito usual de base de suporte mais ampla?",
+        "Pode aumentar a margem para manter estabilidade, dependendo do contexto."
+      ]
+    ],
+    "review": [
+      "Esboce uma alavanca do corpo.",
+      "Compare braços de momento no papel.",
+      "Diferencie posição, velocidade e aceleração num gráfico."
+    ]
+  },
+  "Saúde Coletiva": {
+    "summary": [
+      "Condições de moradia, renda e educação influenciam a saúde.",
+      "Incidência conta casos novos num intervalo.",
+      "Prevalência observa quantas pessoas apresentam uma condição num recorte de tempo."
+    ],
+    "exercises": [
+      [
+        "Qual medida trabalha com casos novos?",
+        "Incidência."
+      ],
+      [
+        "Por que estudar condições de moradia?",
+        "Elas afetam exposições, acesso e riscos de saúde."
+      ],
+      [
+        "Duas regiões com o mesmo total de casos têm necessariamente o mesmo risco?",
+        "Não; tamanho da população e contexto podem diferir."
+      ]
+    ],
+    "review": [
+      "Compare dois indicadores fictícios.",
+      "Liste determinantes de saúde de uma comunidade imaginária.",
+      "Diferencie prevenção individual, ações coletivas e vigilância."
+    ]
+  },
+  "Saúde Pública": {
+    "summary": [
+      "Vigilância acompanha eventos em populações.",
+      "Promoção da saúde atua sobre condições que favorecem bem-estar.",
+      "Indicadores precisam sempre de denominador e recorte explícitos para comparações justas."
+    ],
+    "exercises": [
+      [
+        "Qual diferença entre contagem e taxa?",
+        "Taxa relaciona eventos à população e à dimensão de tempo pertinente."
+      ],
+      [
+        "Intervenção pública se limita a atendimento individual?",
+        "Não, pode incluir ações ambientais, educativas e preventivas."
+      ],
+      [
+        "Por que idade pode distorcer comparação entre populações?",
+        "A estrutura etária muda o risco médio observado."
+      ]
+    ],
+    "review": [
+      "Confira numerador, denominador e período num dado fictício.",
+      "Compare duas políticas preventivas conceituais.",
+      "Procure possíveis vieses numa comparação hipotética."
+    ]
+  },
+  "Fundamentos de Enfermagem": {
+    "summary": [
+      "Cuidado organizado envolve avaliação, planejamento e registro.",
+      "Privacidade e respeito à autonomia orientam a comunicação.",
+      "Registros objetivos diferenciam observação de interpretação."
+    ],
+    "exercises": [
+      [
+        "Por que registrar horário e contexto?",
+        "Para favorecer rastreabilidade e continuidade do cuidado."
+      ],
+      [
+        "O relato do paciente equivale a conclusão clínica confirmada?",
+        "Não; é uma fonte de informação que precisa ser contextualizada."
+      ],
+      [
+        "Quem pode acessar registros?",
+        "Apenas pessoas autorizadas e dentro da finalidade, conforme regras aplicáveis."
+      ]
+    ],
+    "review": [
+      "Separe relato, observação e inferência em casos fictícios.",
+      "Revise princípios de escuta e privacidade.",
+      "Escreva um registro fictício sem dados pessoais."
+    ]
+  },
+  "Semiologia": {
+    "summary": [
+      "Sinal é uma informação observável ou mensurável.",
+      "Sintoma é a experiência relatada pela pessoa.",
+      "Entrevistas em saúde precisam respeitar contexto e privacidade."
+    ],
+    "exercises": [
+      [
+        "Dor relatada é sinal ou sintoma?",
+        "Sintoma, por ser uma experiência relatada. Um sinal é observável ou mensurável."
+      ],
+      [
+        "Temperatura registrada é qual tipo?",
+        "Sinal mensurável."
+      ],
+      [
+        "Uma informação isolada basta para concluir diagnóstico?",
+        "Não; em geral é necessário combinar evidências e avaliação profissional."
+      ]
+    ],
+    "review": [
+      "Classifique relatos e medidas fictícias.",
+      "Transforme perguntas tendenciosas em perguntas abertas.",
+      "Diferencie observação de hipótese em uma ficha simulada."
+    ]
+  },
+  "Biossegurança": {
+    "summary": [
+      "Biossegurança reúne medidas para prevenir exposição e danos.",
+      "Perigo é uma fonte de dano; risco considera condições e probabilidade da exposição.",
+      "Incidentes exigem comunicação a responsáveis e protocolos institucionais."
+    ],
+    "exercises": [
+      [
+        "Um perigo fora do alcance tem o mesmo risco que um contato direto?",
+        "Não, o contexto de exposição importa."
+      ],
+      [
+        "Por que manter rastreabilidade?",
+        "Para apoiar investigação e ações preventivas."
+      ],
+      [
+        "Por que controles coletivos são importantes?",
+        "Podem reduzir exposição sem depender só de decisões individuais."
+      ]
+    ],
+    "review": [
+      "Identifique perigos em um cenário ilustrado.",
+      "Compare controles administrativos e coletivos em teoria.",
+      "Liste informações a comunicar sem executar procedimentos."
+    ]
+  },
+  "Farmacologia": {
+    "summary": [
+      "Farmacocinética estuda o percurso do fármaco no organismo.",
+      "Farmacodinâmica estuda efeitos e mecanismos do fármaco.",
+      "Interações podem alterar exposição ou efeito."
+    ],
+    "exercises": [
+      [
+        "Absorção pertence a qual campo?",
+        "Farmacocinética."
+      ],
+      [
+        "Interação com um receptor pertence a qual?",
+        "Farmacodinâmica."
+      ],
+      [
+        "Concentração e dose são iguais?",
+        "Não; a dose é quantidade administrada, e a concentração depende da distribuição, do tempo e de outros fatores."
+      ]
+    ],
+    "review": [
+      "Monte diagrama de absorção, distribuição, metabolismo e eliminação.",
+      "Separe perguntas de cinética e dinâmica.",
+      "Compare curvas teóricas sem orientar uso ou dose."
+    ]
+  },
+  "Farmacologia Básica": {
+    "summary": [
+      "Um fármaco pode agir em alvos como receptores.",
+      "Absorção e eliminação influenciam a concentração ao longo do tempo.",
+      "Efeito terapêutico e efeito adverso são resultados diferentes."
+    ],
+    "exercises": [
+      [
+        "Qual a função de um receptor?",
+        "Participar do reconhecimento de sinais e da geração de respostas."
+      ],
+      [
+        "Por que a concentração pode cair com o tempo?",
+        "Pela eliminação e por outros processos cinéticos."
+      ],
+      [
+        "Efeito adverso é o efeito desejado?",
+        "Não; é um efeito indesejado relacionado ao uso."
+      ]
+    ],
+    "review": [
+      "Faça glossário de fármaco, alvo e efeito.",
+      "Compare duas curvas teóricas de concentração.",
+      "Classifique exemplos fictícios sem recomendar medicamentos."
+    ]
+  },
+  "Nutrição Humana": {
+    "summary": [
+      "Macronutrientes incluem carboidratos, lipídios e proteínas.",
+      "Micronutrientes incluem vitaminas e minerais.",
+      "Necessidades variam com fase de vida e outros fatores."
+    ],
+    "exercises": [
+      [
+        "Uma vitamina é macronutriente?",
+        "Não; é micronutriente."
+      ],
+      [
+        "Proteínas servem só como fonte de energia?",
+        "Não; cumprem funções estruturais, catalíticas e outras."
+      ],
+      [
+        "Por que distinguir quantidade absoluta e porção?",
+        "A interpretação de rótulos depende da base usada."
+      ]
+    ],
+    "review": [
+      "Classifique exemplos de nutrientes.",
+      "Compare interpretações por porção e por 100 g.",
+      "Separe educação em saúde de prescrição individual."
+    ]
+  },
+  "Nutrição Básica": {
+    "summary": [
+      "Carboidratos, proteínas e lipídios são macronutrientes.",
+      "Alimentos geralmente oferecem combinações de nutrientes.",
+      "O rótulo declara valores segundo porções ou base de referência."
+    ],
+    "exercises": [
+      [
+        "Um alimento precisa pertencer a um único grupo de nutrientes?",
+        "Não; pode conter vários em proporções distintas."
+      ],
+      [
+        "Por que usar base comparável entre rótulos?",
+        "Para evitar confundir tamanho de porção com concentração."
+      ],
+      [
+        "Minerais são macronutrientes?",
+        "Não; o termo nutricional usual é micronutrientes."
+      ]
+    ],
+    "review": [
+      "Compare rótulos fictícios na mesma base.",
+      "Relacione nutrientes a funções gerais.",
+      "Identifique dados faltantes antes de interpretar um rótulo."
+    ]
+  },
+  "Dietética": {
+    "summary": [
+      "Dietética estuda como organizar escolhas alimentares em contextos concretos.",
+      "Cultura, acesso, custo e rotina influenciam escolhas.",
+      "Prescrição individual precisa de profissional habilitado e avaliação adequada."
+    ],
+    "exercises": [
+      [
+        "Por que custo é relevante no planejamento?",
+        "Ele afeta viabilidade das escolhas."
+      ],
+      [
+        "Dois cardápios com energia parecida são idênticos?",
+        "Não, podem variar em composição, aceitação e contexto."
+      ],
+      [
+        "Um exemplo didático equivale a dieta prescrita?",
+        "Não, não avalia necessidades individuais."
+      ]
+    ],
+    "review": [
+      "Compare dois cardápios fictícios sem prescrever.",
+      "Liste barreiras culturais e de acesso.",
+      "Discuta como comunicar escolhas sem juízo moral."
+    ]
+  },
+  "Avaliação Nutricional": {
+    "summary": [
+      "Uma avaliação pode combinar histórico, indicadores e contexto.",
+      "Um indicador isolado não descreve adequadamente o estado nutricional.",
+      "Comparações dependem de método e referência compatíveis."
+    ],
+    "exercises": [
+      [
+        "Por que usar múltiplas fontes?",
+        "Elas capturam aspectos diferentes e ajudam a identificar inconsistências."
+      ],
+      [
+        "Uma série de medidas é igual a um diagnóstico?",
+        "Não; dados precisam de interpretação clínica responsável."
+      ],
+      [
+        "Por que registrar o método?",
+        "Para permitir comparações e avaliar limitações."
+      ]
+    ],
+    "review": [
+      "Classifique fontes de dados fictícias.",
+      "Critique uma conclusão baseada em dado único.",
+      "Liste variáveis de contexto faltantes em um exemplo."
+    ]
+  },
+  "Higiene dos Alimentos": {
+    "summary": [
+      "Contaminação pode ser biológica, química ou física.",
+      "Contaminação cruzada é a transferência de contaminantes entre pessoas, superfícies ou alimentos.",
+      "Boas práticas exigem rotinas e registros apropriados."
+    ],
+    "exercises": [
+      [
+        "Um fragmento de embalagem no alimento é qual tipo de perigo?",
+        "Perigo físico: o fragmento é um corpo estranho, não um agente químico ou biológico."
+      ],
+      [
+        "Qual o sentido de separar fluxos?",
+        "Reduzir oportunidades de contaminação cruzada."
+      ],
+      [
+        "Por que aparência boa não prova segurança?",
+        "Nem todos os perigos são visíveis."
+      ]
+    ],
+    "review": [
+      "Classifique perigos em cenários fictícios.",
+      "Desenhe fluxos conceituais sem cruzamento.",
+      "Associe cada registro ao risco que ajuda a monitorar."
+    ]
+  },
+  "Segurança Alimentar": {
+    "summary": [
+      "Segurança alimentar e nutricional inclui acesso regular e adequado a alimentos.",
+      "A segurança dos alimentos trata da prevenção de perigos no consumo.",
+      "Disponibilidade, acesso, utilização e estabilidade são dimensões complementares."
+    ],
+    "exercises": [
+      [
+        "Ter oferta num mercado garante acesso?",
+        "Não, custo, transporte e outros fatores influenciam."
+      ],
+      [
+        "Controle de perigo físico em um alimento envolve qual conceito?",
+        "Segurança dos alimentos."
+      ],
+      [
+        "Instabilidade de renda pode afetar qual dimensão?",
+        "O acesso regular, entre outras."
+      ]
+    ],
+    "review": [
+      "Compare dois bairros fictícios.",
+      "Separe disponibilidade de acesso econômico.",
+      "Classifique medidas de prevenção e de acesso em uma tabela."
+    ]
+  },
+  "Educação Nutricional": {
+    "summary": [
+      "Atividades educativas podem fortalecer escolhas informadas.",
+      "A comunicação deve considerar cultura, renda e contexto.",
+      "O objetivo pedagógico pode ser avaliado por uma ação observável, sem julgar hábitos pessoais."
+    ],
+    "exercises": [
+      [
+        "Informar basta para mudar hábitos?",
+        "Não, barreiras materiais e sociais também importam."
+      ],
+      [
+        "Qual exemplo de objetivo observável?",
+        "Comparar dois rótulos fictícios na mesma base."
+      ],
+      [
+        "Por que evitar tom moralizador?",
+        "Para respeitar diversidade e favorecer participação."
+      ]
+    ],
+    "review": [
+      "Defina público e uma ação observável.",
+      "Escreva uma atividade que compare rótulos fictícios.",
+      "Crie perguntas de avaliação sem solicitar dados de saúde."
+    ]
+  },
+  "Planejamento de Cardápios": {
+    "summary": [
+      "Planejamento combina público, orçamento e disponibilidade.",
+      "Sazonalidade pode mudar oferta e custo.",
+      "Variedade e logística precisam ser avaliadas junto do objetivo do serviço."
+    ],
+    "exercises": [
+      [
+        "Por que considerar sazonalidade?",
+        "Ela influencia preço e oferta."
+      ],
+      [
+        "Cardápio escolar e hospitalar podem ter os mesmos requisitos?",
+        "Não; contexto e necessidades diferem."
+      ],
+      [
+        "O que uma lista de compra depende de saber?",
+        "Cardápio escolhido, número de porções e critérios operacionais."
+      ]
+    ],
+    "review": [
+      "Monte um calendário fictício, não uma prescrição individual.",
+      "Classifique opções por custo e disponibilidade.",
+      "Reveja diversidade e logística em uma tabela."
+    ]
+  },
+  "Técnica Dietética": {
+    "summary": [
+      "Pré-preparo e preparo são etapas diferentes do fluxo.",
+      "Rendimento relaciona quantidade final e inicial.",
+      "Transformações de textura ou massa podem ocorrer em diferentes processos culinários."
+    ],
+    "exercises": [
+      [
+        "Um alimento passa de 1 kg para 800 g. Qual rendimento em massa?",
+        "80%, calculado como massa final dividida pela inicial."
+      ],
+      [
+        "Para que padronizar fichas técnicas?",
+        "Para melhorar repetibilidade, estimar custos e registrar processos."
+      ],
+      [
+        "Por que massa final e inicial podem diferir?",
+        "Por ganhos ou perdas de água ou remoção de partes."
+      ]
+    ],
+    "review": [
+      "Calcule rendimento de três dados fictícios.",
+      "Diferencie etapas de pré-preparo e preparo em um esquema.",
+      "Compare duas fichas técnicas fictícias quanto a clareza."
+    ]
+  },
+  "Neurociência": {
+    "summary": [
+      "Neurônios comunicam sinais por mecanismos elétricos e químicos.",
+      "Sinapses especializam a comunicação entre células.",
+      "Plasticidade é mudança funcional ou estrutural que depende do contexto e da atividade."
+    ],
+    "exercises": [
+      [
+        "Qual função geral de uma sinapse?",
+        "Transferir informação de uma célula a outra."
+      ],
+      [
+        "Plasticidade significa que toda lesão pode ser revertida?",
+        "Não; a capacidade de adaptação tem limites."
+      ],
+      [
+        "Sistema nervoso central inclui quais estruturas principais?",
+        "Encéfalo e medula espinal."
+      ]
+    ],
+    "review": [
+      "Desenhe um neurônio e rotule suas regiões.",
+      "Compare sinal elétrico e transmissão química esquematicamente.",
+      "Explique um exemplo não clínico de plasticidade."
+    ]
+  },
+  "Patologia": {
+    "summary": [
+      "Etiologia estuda as causas.",
+      "Patogênese investiga a sequência de alterações.",
+      "Alterações observadas podem ter mais de uma explicação, por isso evidências precisam ser interpretadas em contexto."
+    ],
+    "exercises": [
+      [
+        "Causa e mecanismo são idênticos?",
+        "Não. A causa inicia ou contribui; o mecanismo descreve como a alteração ocorre."
+      ],
+      [
+        "O que significa achado inespecífico?",
+        "Pode estar associado a várias condições."
+      ],
+      [
+        "Inflamação é sempre causada por microrganismos?",
+        "Não, também pode ocorrer após dano não infeccioso."
+      ]
+    ],
+    "review": [
+      "Separe causa, mecanismo e achado em cenários didáticos.",
+      "Defina alterações reversíveis e irreversíveis em teoria.",
+      "Liste informações que faltam em um relato fictício."
+    ]
+  },
+  "Imunologia": {
+    "summary": [
+      "A resposta inata reconhece padrões e reage de forma geral.",
+      "A adaptativa envolve reconhecimento mais específico.",
+      "Memória imunológica pode tornar uma resposta posterior mais eficiente."
+    ],
+    "exercises": [
+      [
+        "Qual braço costuma responder de imediato?",
+        "A imunidade inata."
+      ],
+      [
+        "Qual braço está mais associado a memória específica?",
+        "A imunidade adaptativa."
+      ],
+      [
+        "Antígeno e anticorpo são o mesmo?",
+        "Não; antígeno é reconhecido, anticorpo é uma proteína que pode ligá-lo."
+      ]
+    ],
+    "review": [
+      "Desenhe um mapa inata-adaptativa.",
+      "Classifique funções em reconhecimento e resposta.",
+      "Explique a ideia de memória sem falar de intervenções clínicas."
+    ]
+  },
+  "Análises Clínicas": {
+    "summary": [
+      "Resultados laboratoriais dependem da amostra, do método e da interpretação em contexto.",
+      "Intervalos de referência descrevem uma população e não substituem avaliação individual.",
+      "A rastreabilidade permite auditar o caminho de um resultado."
+    ],
+    "exercises": [
+      [
+        "Um resultado fora de intervalo basta para diagnosticar?",
+        "Não; pode ter diversas explicações e requer avaliação profissional."
+      ],
+      [
+        "Que etapa inclui identificação da amostra?",
+        "Pré-analítica."
+      ],
+      [
+        "Por que comparar unidades e método?",
+        "O mesmo número pode significar grandezas ou processos diferentes."
+      ]
+    ],
+    "review": [
+      "Separe etapas pré-analítica, analítica e pós-analítica em uma tabela.",
+      "Confira unidade e intervalo em laudos fictícios.",
+      "Discuta os limites de uma conclusão isolada."
+    ]
+  },
+  "Ergonomia": {
+    "summary": [
+      "Ergonomia adapta tarefas e sistemas a capacidades humanas.",
+      "Aspectos físicos, cognitivos e organizacionais podem interagir.",
+      "A variabilidade entre trabalhadores precisa ser considerada no desenho."
+    ],
+    "exercises": [
+      [
+        "Ergonomia se limita à postura?",
+        "Não, inclui por exemplo carga mental e organização do trabalho."
+      ],
+      [
+        "Por que considerar variabilidade humana?",
+        "Um único arranjo pode não atender todas as pessoas."
+      ],
+      [
+        "Um assento melhor resolve toda tarefa mal desenhada?",
+        "Não; fluxo, ferramenta e ritmo também importam."
+      ]
+    ],
+    "review": [
+      "Descreva uma tarefa em passos.",
+      "Classifique demandas físicas, cognitivas e organizacionais.",
+      "Proponha uma melhoria conceitual e diga como avaliá-la."
+    ]
+  },
+  "Genética": {
+    "summary": [
+      "Alelos são variantes de um gene.",
+      "Genótipo descreve a constituição genética; fenótipo é o conjunto de características observáveis, influenciado também pelo contexto.",
+      "A segregação explica a separação de alelos na formação dos gametas, no modelo mendeliano."
+    ],
+    "exercises": [
+      [
+        "Em Aa × aa, qual proporção genotípica esperada?",
+        "Metade Aa e metade aa, no modelo mendeliano simples."
+      ],
+      [
+        "Dominante significa mais frequente?",
+        "Não; dominância descreve expressão, não frequência populacional."
+      ],
+      [
+        "Por que parentes podem ter fenótipos distintos?",
+        "Por diferenças genéticas, ambientais ou suas interações."
+      ]
+    ],
+    "review": [
+      "Monte um quadro de Punnett simples.",
+      "Compare dois padrões de herança.",
+      "Identifique casos nos quais o modelo de um gene não explica bem o fenótipo."
+    ]
+  },
+  "Gestão de Riscos": {
+    "summary": [
+      "Identificar perigos é distinto de estimar riscos.",
+      "Probabilidade e gravidade ajudam a priorizar cenários.",
+      "Risco residual é o que permanece após medidas de controle."
+    ],
+    "exercises": [
+      [
+        "Eliminar o perigo é diferente de reduzir exposição?",
+        "Sim; eliminar remove a fonte, enquanto reduzir exposição mantém a fonte."
+      ],
+      [
+        "Risco residual significa risco zero?",
+        "Não, é o risco que sobrou após os controles."
+      ],
+      [
+        "Por que registrar responsáveis e prazos?",
+        "Para acompanhar a implementação e reavaliar os riscos."
+      ]
+    ],
+    "review": [
+      "Faça uma matriz fictícia de probabilidade e gravidade.",
+      "Compare dois controles conceituais.",
+      "Defina um indicador para acompanhar risco residual."
+    ]
+  },
+  "Higiene Ocupacional": {
+    "summary": [
+      "A área reconhece, avalia e controla exposições ocupacionais.",
+      "Agentes físicos, químicos e biológicos são classes distintas.",
+      "A exposição depende da intensidade, duração e circunstâncias de contato."
+    ],
+    "exercises": [
+      [
+        "Ruído é agente de qual classe?",
+        "Agente físico: o ruído é uma exposição a ondas sonoras."
+      ],
+      [
+        "Por que considerar o tempo junto à intensidade?",
+        "Ambos influenciam a exposição."
+      ],
+      [
+        "Uma leitura pontual representa sempre o turno inteiro?",
+        "Não; pode não capturar variações."
+      ]
+    ],
+    "review": [
+      "Classifique agentes de três cenários fictícios.",
+      "Registre fatores que alterariam a exposição.",
+      "Compare controles na fonte, na trajetória e na pessoa."
+    ]
+  },
+  "Legislação de Segurança": {
+    "summary": [
+      "Normas criam deveres e organizam responsabilidades.",
+      "A aplicação depende da atividade e das condições concretas.",
+      "É importante consultar textos oficiais atualizados, e casos reais exigem análise especializada."
+    ],
+    "exercises": [
+      [
+        "Um resumo introdutório substitui norma oficial?",
+        "Não, é apenas apoio pedagógico."
+      ],
+      [
+        "Por que registrar versão e data?",
+        "O conteúdo pode mudar ou ter períodos de vigência distintos."
+      ],
+      [
+        "O mesmo requisito vale sem condições para toda situação?",
+        "Não; é necessário ler o escopo e as definições."
+      ]
+    ],
+    "review": [
+      "Distinga norma, procedimento interno e registro.",
+      "Identifique o escopo em um excerto didático.",
+      "Liste perguntas para validar com o responsável competente."
+    ]
+  },
+  "Microbiologia": {
+    "summary": [
+      "Microrganismos têm diversidade estrutural e ecológica.",
+      "Muitas comunidades microbianas cumprem funções ambientais úteis.",
+      "Bactérias e fungos têm tipos de organização celular distintos."
+    ],
+    "exercises": [
+      [
+        "Bactéria tem núcleo membranoso?",
+        "Não; é procariota."
+      ],
+      [
+        "Todo microrganismo causa doença?",
+        "Não; muitos têm funções ecológicas benéficas ou neutras."
+      ],
+      [
+        "Fungos e bactérias pertencem ao mesmo tipo celular?",
+        "Não. Fungos são eucariotos e bactérias são procariotas."
+      ]
+    ],
+    "review": [
+      "Compare estruturas em diagramas de livros.",
+      "Liste papéis ecológicos em um mapa conceitual.",
+      "Diferencie célula procariótica e eucariótica sem práticas de cultivo."
+    ]
+  },
+  "Orçamento de Obras": {
+    "summary": [
+      "Quantitativos estimam quantidades de serviços.",
+      "Custos unitários descrevem valores por unidade.",
+      "Encargos, perdas e premissas devem ser explicitados no orçamento."
+    ],
+    "exercises": [
+      [
+        "12 m² a R$30 por m² totalizam quanto?",
+        "R$360 de custo direto nesse item."
+      ],
+      [
+        "Por que conferir a unidade?",
+        "Um preço por metro não pode ser aplicado diretamente a área."
+      ],
+      [
+        "Orçamento estimado é valor final garantido?",
+        "Não; depende de premissas, medições e alterações de escopo."
+      ]
+    ],
+    "review": [
+      "Monte uma planilha simples para um cenário fictício.",
+      "Confira unidades e quantidades.",
+      "Separe custos diretos e premissas."
+    ]
+  },
+  "Prevenção de Acidentes": {
+    "summary": [
+      "Um quase acidente alerta para falhas mesmo sem lesão.",
+      "Controles podem eliminar a fonte ou reduzir a exposição.",
+      "Uma investigação busca causas organizacionais, técnicas e contextuais, não apenas culpados."
+    ],
+    "exercises": [
+      [
+        "Por que relatar um quase acidente?",
+        "Para corrigir condições antes que ocorra um dano."
+      ],
+      [
+        "Treinamento substitui eliminar um perigo viável?",
+        "Não; eliminar a fonte costuma ser mais robusto."
+      ],
+      [
+        "Investigação se encerra ao identificar erro humano?",
+        "Não; precisam ser avaliadas as condições que permitiram o erro."
+      ]
+    ],
+    "review": [
+      "Analise um cenário fictício sem expor pessoas reais.",
+      "Faça uma lista de barreiras existentes e ausentes.",
+      "Compare medidas corretivas e preventivas."
+    ]
+  },
+  "Primeiros Socorros": {
+    "summary": [
+      "Primeiros socorros são apoio inicial, não substituição de atendimento especializado.",
+      "Segurança da cena protege a pessoa e quem ajuda.",
+      "Comunicação ao serviço de emergência deve priorizar informações observáveis e a localização."
+    ],
+    "exercises": [
+      [
+        "Por que avaliar segurança antes de se aproximar?",
+        "Para não criar novas vítimas."
+      ],
+      [
+        "Um curso teórico substitui treino supervisionado?",
+        "Não; situações reais exigem orientação qualificada."
+      ],
+      [
+        "Qual informação ajuda a equipe a localizar o evento?",
+        "Endereço, acesso e ponto de referência, quando conhecidos."
+      ]
+    ],
+    "review": [
+      "Diferencie informação observada de suposição.",
+      "Revise como identificar um serviço de emergência local em fonte oficial.",
+      "Simule uma descrição verbal de um cenário fictício, sem praticar procedimentos."
+    ]
+  },
+  "Projetos de Edificações": {
+    "summary": [
+      "Um projeto reúne documentos de diferentes disciplinas.",
+      "Compatibilização identifica interferências entre soluções.",
+      "A revisão controla versões e ajuda a evitar o uso de desenhos desatualizados."
+    ],
+    "exercises": [
+      [
+        "Por que sobrepor desenhos de arquitetura e instalações?",
+        "Para localizar conflitos antes da execução."
+      ],
+      [
+        "Planta e memorial cumprem a mesma função?",
+        "Não; a planta representa graficamente e o memorial descreve soluções e requisitos."
+      ],
+      [
+        "Qual o risco de não identificar versões?",
+        "Executar uma solução desatualizada."
+      ]
+    ],
+    "review": [
+      "Liste os documentos de uma edificação fictícia.",
+      "Marque um conflito num esquema didático.",
+      "Organize uma tabela de revisões."
+    ]
+  },
+  "Psicopatologia": {
+    "summary": [
+      "A área estuda padrões de sofrimento, cognição e comportamento em contexto.",
+      "Sintomas isolados não definem diagnóstico.",
+      "Duração, intensidade, prejuízo funcional e contexto são elementos distintos."
+    ],
+    "exercises": [
+      [
+        "Um comportamento incomum basta para diagnosticar?",
+        "Não; é preciso avaliar contexto e outros critérios com profissional qualificado."
+      ],
+      [
+        "Sintoma e prejuízo funcional são iguais?",
+        "Não; um descreve experiência ou manifestação e o outro o impacto nas atividades."
+      ],
+      [
+        "Por que considerar cultura?",
+        "Ela influencia sentidos, experiências e expectativas."
+      ]
+    ],
+    "review": [
+      "Separe descrição observável e inferência em um caso fictício.",
+      "Compare duração e intensidade em exemplos não clínicos.",
+      "Identifique expressões que evitam estigmatizar."
+    ]
+  },
+  "Segurança do Trabalho": {
+    "summary": [
+      "Prevenção identifica perigos e estabelece controles.",
+      "Medidas coletivas protegem grupos.",
+      "Equipamento de proteção individual é parte de um sistema e não elimina a fonte do perigo."
+    ],
+    "exercises": [
+      [
+        "Qual é exemplo conceitual de medida coletiva?",
+        "Uma barreira que impede acesso generalizado a uma área de risco."
+      ],
+      [
+        "Proteção individual elimina a fonte?",
+        "Não; ela reduz certas exposições para quem a usa."
+      ],
+      [
+        "Por que indagar causas de incidentes?",
+        "Para corrigir falhas e prevenir recorrência."
+      ]
+    ],
+    "review": [
+      "Classifique controles em cenário hipotético.",
+      "Distinga perigo, evento e consequência.",
+      "Escreva uma nota conceitual de prevenção sem instrução de campo."
+    ]
+  },
+  "Segurança na Construção": {
+    "summary": [
+      "Canteiros mudam com as fases da obra.",
+      "Isolamento de áreas e planejamento de circulação são controles coletivos relevantes.",
+      "A análise deve ser atualizada quando mudam processos ou condições."
+    ],
+    "exercises": [
+      [
+        "Por que rever riscos ao mudar a fase da obra?",
+        "Novas atividades criam exposições diferentes."
+      ],
+      [
+        "Por que separar rotas de pessoas e máquinas?",
+        "Para reduzir interações perigosas."
+      ],
+      [
+        "Sinalização temporária equivale à eliminação do risco?",
+        "Não; informa ou orienta, mas não remove necessariamente a fonte."
+      ]
+    ],
+    "review": [
+      "Esboce um canteiro fictício com zonas de circulação.",
+      "Classifique riscos por fase de obra.",
+      "Proponha medidas teóricas para discutir com um profissional."
+    ]
+  },
+  "Treinamento Esportivo": {
+    "summary": [
+      "Especificidade relaciona adaptações ao tipo de estímulo.",
+      "Sobrecarga é a ideia de demanda suficiente para adaptação.",
+      "Recuperação faz parte do planejamento e respostas individuais variam."
+    ],
+    "exercises": [
+      [
+        "Treinar força e resistência produz adaptações idênticas?",
+        "Não; o tipo de estímulo orienta as adaptações."
+      ],
+      [
+        "Por que recuperar conta como parte do treinamento?",
+        "A adaptação depende também da recuperação e da organização do estímulo."
+      ],
+      [
+        "Mais volume garante sempre melhor resultado?",
+        "Não; intensidade, recuperação e resposta individual importam."
+      ]
+    ],
+    "review": [
+      "Compare estímulos de força e resistência numa tabela.",
+      "Identifique conceitos de estímulo e recuperação em um gráfico genérico.",
+      "Discuta limites de copiar um plano sem avaliação."
+    ]
+  }
+}
