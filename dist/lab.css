@@ -342,3 +342,66 @@ body:has(#pbFlow:not([hidden])) .lab-menu,body:has(#pbInterview:not([hidden])) .
  display:grid;place-content:center;min-width:0;width:81%;height:81%;
  border-radius:50%;background:#fff0d8d9!important;padding:0;
 }
+
+/* Estudos: the same content, with the library visible and secondary sections on demand. */
+#studies.lab-studies .title{min-height:82px;margin:1px 0 4px}
+#studies.lab-studies .title .pb-page-pet{width:26%;max-height:90px;object-fit:contain}
+#studies.lab-studies>.lab-context{float:none;justify-content:flex-start;margin:4px 0}
+#studies.lab-studies>.lab-context button{padding:5px 11px;min-height:34px;font-size:13px;border-radius:30px;box-shadow:none}
+#studies.lab-studies .pb-study-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(270px,1fr);gap:12px;align-items:start}
+#studies.lab-studies .pb-study-grid>:is(.lab-study-primary,.lab-study-secondary){grid-column:auto;display:grid;gap:10px;min-width:0}
+#studies.lab-studies .lab-study-primary>.card{padding:12px!important;margin:0!important}
+#studies.lab-studies .quickbar-card>div:first-child{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 6px}
+#studies.lab-studies .quickbar-card .eyebrow,#studies.lab-studies .quick-links a small,
+#studies.lab-studies .pb-study-grid [hidden]{display:none!important}
+#studies.lab-studies .lab-study-edit{color:var(--lab-accent);border:0;background:none;font-weight:750;padding:5px 4px;min-height:36px;cursor:pointer;text-decoration:underline}
+#studies.lab-studies .quick-links{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+#studies.lab-studies .quick-links .pb-shortcut-item{position:relative;min-width:0}
+#studies.lab-studies .quick-links a{display:flex;gap:7px;align-items:center;min-width:0;min-height:45px;height:100%;padding:5px 8px;border-radius:11px;line-height:1.2}
+#studies.lab-studies .quick-links a>span{height:28px;width:29px;min-width:29px;font-size:16px;border-radius:8px}
+#studies.lab-studies .quick-links a b{font-size:13px;overflow-wrap:anywhere}
+#studies.lab-studies .quickbar-card:not(.lab-study-editing) :is(.pb-shortcut-remove,.pb-shortcut-add){display:none!important}
+#studies.lab-studies .lab-study-editing .pb-shortcut-item a{padding-right:37px}
+#studies.lab-studies .lab-study-editing .pb-shortcut-remove{width:30px;min-height:32px;right:4px;top:5px}
+#studies.lab-studies .lab-study-editing .pb-shortcut-add{min-height:44px;padding:4px 8px;font-size:13px;display:flex;gap:7px;align-items:center;justify-content:center}
+#studies.lab-studies .lesson-card{border:1px solid var(--lab-edge);border-radius:17px;background:var(--lab-paper);padding:12px!important}
+#studies.lab-studies .lesson-card :is(.eyebrow,.lesson-controls,.carousel-controls,.lesson-arrows){display:none!important}
+#studies.lab-studies .lesson-card h2,#studies.lab-studies .quickbar-card h2{font-size:17px;margin:0;color:var(--lab-text)}
+#studies.lab-studies .lesson-card p{margin:4px 0 8px;font-size:13px}
+.lab-study-subject{display:block;margin:7px 0}
+.lab-study-subject select{max-width:100%;min-height:44px;padding:6px 10px;border:1px solid var(--lab-edge);border-radius:10px;font:inherit;font-weight:700;background:var(--lab-paper);color:var(--lab-text)}
+.lab-study-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#studies.lab-studies #pbLessons{margin:5px 0 0!important;padding:0!important;border:none;box-shadow:none;background:none}
+#studies.lab-studies #pbLessons>h3,#studies.lab-studies #pbLessons>p{display:none}
+#studies.lab-studies .pb-lesson-row{
+ display:grid;grid-template-columns:22px minmax(0,1fr) auto;align-items:center;gap:4px 6px;
+ padding:4px 0;min-height:41px;font-size:14px;color:var(--lab-text)
+}
+#studies.lab-studies .pb-lesson-row>input{grid-column:1;grid-row:1/3;width:17px;height:17px;accent-color:var(--lab-accent)}
+#studies.lab-studies .pb-lesson-row>span{grid-column:2;min-width:0;line-height:1.22;overflow-wrap:anywhere}
+#studies.lab-studies .pb-lesson-row>a{grid-column:3;grid-row:1/3;display:grid;align-items:center;min-height:34px;padding:3px 1px;color:var(--lab-accent);font-weight:750;white-space:nowrap}
+#studies.lab-studies .lab-study-feature-label{grid-column:2;grid-row:2;justify-self:start;color:var(--lab-accent);background:var(--lab-soft);border-radius:10px;padding:2px 6px;font-size:10px;line-height:1}
+#studies.lab-studies .lab-study-fold{min-width:0;border:1px solid var(--lab-edge);background:var(--lab-paper);color:var(--lab-text);border-radius:13px;padding:0}
+#studies.lab-studies .lab-study-fold>summary{min-height:44px;display:flex;list-style:none;align-items:center;gap:8px;padding:7px 12px;cursor:pointer;font-weight:750}
+#studies.lab-studies .lab-study-fold>summary::-webkit-details-marker{display:none}
+#studies.lab-studies .lab-study-fold>summary::after{content:"";width:7px;height:7px;margin-left:auto;margin-right:2px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}
+#studies.lab-studies .lab-study-fold[open]>summary::after{transform:rotate(225deg)}
+#studies.lab-studies .lab-study-fold>:is(.card,.pb-edu-profile){margin:0!important;border:0!important;border-top:1px solid var(--lab-edge)!important;border-radius:0 0 12px 12px;background:transparent!important;box-shadow:none!important;padding:10px 12px!important}
+#studies.lab-studies #pbEduProfile>h3{display:none}
+#studies.lab-studies .lab-study-fold input[type=checkbox]{accent-color:var(--lab-accent)}
+@media(max-width:800px){
+ #studies.lab-studies .pb-study-grid{grid-template-columns:minmax(0,1fr);gap:9px}
+ #studies.lab-studies>.lab-context{margin-bottom:2px}
+ body:has(#studies.lab-studies.active) main{padding-bottom:calc(74px + env(safe-area-inset-bottom))!important}
+}
+
+/* The legacy composer does not belong to the Lab conversation. */
+#buddy>:not(.lab-shell){display:none!important}
+.lab-msg{border-radius:20px 20px 20px 12px;padding:11px 14px}
+.lab-msg.user{border-radius:20px 20px 12px 20px}
+.lab-msg>*:last-child{margin-bottom:0}
+.lab-msg p+p{margin-top:7px}
+.lab-msg ol{margin:5px 0;padding-left:22px}
+.lab-msg li+li{margin-top:3px}
+.lab-msg code{font-size:.92em;overflow-wrap:anywhere}
+#studies.lab-studies .lesson-card button[hidden]{display:none!important}

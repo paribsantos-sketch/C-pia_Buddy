@@ -98,6 +98,32 @@ function getSuggestion(k,input){
  const list=m==='leitura'?[edge+' min · Escolher onde começar',(min-edge*2)+' min · Ler com calma',edge+' min · Anotar uma ideia']:[edge+' min · Preparar o material',(min-edge*2)+' min · '+(m==='trabalho'?'Trabalhar na prioridade':'Praticar ou revisar'),edge+' min · Fechar a sessão'];
  return {text:'Você tem '+min+' min. Minha sugestão:',list,action:['Iniciar sessão de '+min+' min',()=>focusAction(m,min)]};
 }
+// Interpret common chat formatting as safe DOM nodes, never as injected HTML.
+function renderBuddyText(target,text){
+ const inline=(parent,line)=>{
+  const parts=String(line).split(/(\*\*[^*\n]+\*\*|__[^_\n]+__|\x60[^\x60\n]+\x60|\*[^*\n]+\*)/g);
+  for(const part of parts){
+   if(!part)continue;
+   const bold=/^(?:\*\*[^*\n]+\*\*|__[^_\n]+__)$/.test(part),code=/^\x60[^\x60\n]+\x60$/.test(part),italic=/^\*[^*\n]+\*$/.test(part);
+   if(bold||code||italic)parent.append(el(bold?'strong':code?'code':'em','',part.slice(bold?2:1,bold?-2:-1)));
+   else parent.append(document.createTextNode(part));
+  }
+ };
+ let current=null;
+ for(const raw of String(text).split(/\r?\n/)){
+  const line=raw.trim();if(!line){current=null;continue;}
+  const bullet=line.match(/^(?:[-*•]\s+|\d+[.)]\s+)(.+)$/);
+  if(bullet){
+   const tag=/^\d/.test(line)?'ol':'ul';
+   if(current?.localName!==tag){current=el(tag);target.append(current);}
+   const row=el('li');inline(row,bullet[1]);current.append(row);
+  }else{
+   current=null;const header=line.match(/^#{1,6}\s+(.+)$/),p=el('p');
+   if(header){const bold=el('strong');inline(bold,header[1]);p.append(bold);}else inline(p,line);
+   target.append(p);
+  }
+ }
+}
 function build(k,floating){
  const cfg=mode[k],root=el('section','lab-shell'), head=el('div','lab-head');
  root.setAttribute('aria-label',floating?'Buddy em '+cfg[0]:'Chat da Buddy IA');
@@ -106,13 +132,17 @@ function build(k,floating){
  head.append(avatar,title);
  if(floating)head.append(btn('Fechar',()=>closePanel()));
  const thread=el('div','lab-thread');thread.setAttribute('role','log');thread.setAttribute('aria-label','Conversa');
- function msg(text,user,list){const b=el('div','lab-msg'+(user?' user':''));b.append(el('p','',text));if(list){const ul=el('ul');list.forEach(x=>ul.append(el('li','',x)));b.append(ul);}thread.append(b);thread.scrollTop=thread.scrollHeight;}
+ function msg(text,user,list){const b=el('div','lab-msg'+(user?' user':''));if(user)b.append(el('p','',text));else renderBuddyText(b,text);if(list){const ul=el('ul');list.forEach(x=>ul.append(el('li','',x)));b.append(ul);}thread.append(b);thread.scrollTop=thread.scrollHeight;}
  msg(cfg[1]);
  const chips=el('div','lab-chips'),form=el('form','lab-input'),input=el('input');input.placeholder='Escreva uma mensagem';input.setAttribute('aria-label','Mensagem pra Buddy');input.maxLength=250;
  function send(query){
   query=query.trim().slice(0,250);if(!query)return;
   msg(query,true);
-  const answer=getSuggestion(k,query);msg(answer.text,false,answer.list);
+  const isShortcut=cfg.slice(2).includes(query);
+  const task=/^(?:(?:quero|pode|me ajuda a)\s+)?(?:criar (?:uma )?meta|criar (?:uma )?tarefa|planejar (?:um )?bloco|preparar (?:uma )?sessão|começar a estudar)\b/i.test(query);
+  // This build has no authorized live Dify endpoint; do not pretend arbitrary chat is answered by the model.
+  const answer=isShortcut||task?getSuggestion(k,query):{text:/^(oi|olá|ola|bom dia|boa tarde|boa noite)[!. ]*$/i.test(query)?'Oi! Neste Lab, a conversa com o Dify ainda não está conectada. Por enquanto, você pode usar os **atalhos abaixo** para testar as ações.':'A conversa com o Dify ainda não está conectada neste Lab, então não consigo responder a perguntas abertas. Os **atalhos abaixo** funcionam no modo de demonstração.'};
+  msg(answer.text,false,answer.list);
   if(answer.action){const card=el('div','lab-action');const action=btn(answer.action[0],()=>{const err=answer.action[1]();if(err)msg(err);else action.disabled=true;},'lab-btn lab-main');card.append(el('p','','Só é aplicado quando você tocar.'),action);thread.append(card);}
   thread.scrollTop=thread.scrollHeight;
  }
@@ -412,4 +442,77 @@ sync();
  const script=document.createElement('script');
  script.src=new URL('lab-timer-options.js',document.currentScript.src).href;
  document.head.append(script);
+})();
+
+// Compact Estudos layout: reuse the existing library, profile, and shortcut handlers.
+(()=>{
+ const root=document.getElementById('studies');
+ const find=(s,within=root)=>within?.querySelector(s);
+ const grid=find('.pb-study-grid'),tools=find('.quickbar-card'),carousel=find('#lessonCarousel'),
+       lessons=find('#pbLessons'),list=find('#pbLessonList'),feature=find('#lessonFeature'),
+       profile=find('#pbEduProfile'),extras=find('.study-bottom'),materials=extras?.firstElementChild,
+       checklist=extras?.lastElementChild;
+ const toolGrid=find('.quick-links',tools),toolHead=find('h2',tools);
+ if(![grid,tools,carousel,lessons,list,feature,profile,extras,materials,checklist,toolGrid,toolHead].every(Boolean))return;
+ const library=carousel.closest('.lesson-card');
+ if(!library)return;
+ function el(tag,cls,txt){const n=document.createElement(tag);if(cls)n.className=cls;if(txt)n.textContent=txt;return n;}
+ const section=(id,label,node,icon)=>{
+  const item=el('details','lab-study-fold'),head=el('summary');
+  item.id=id;head.append(el('span','lab-study-fold-icon',icon),el('span','',label));
+  head.firstElementChild.setAttribute('aria-hidden','true');
+  node.before(item);item.append(head,node);return item;
+ };
+ toolHead.textContent='Ferramentas';
+ const edit=el('button','lab-study-edit','Editar');edit.type='button';edit.setAttribute('aria-expanded','false');
+ toolGrid.id='labStudyTools';
+ edit.setAttribute('aria-controls',toolGrid.id);
+ toolHead.after(edit);
+ const setEdit=(on)=>{tools.classList.toggle('lab-study-editing',on);edit.textContent=on?'Concluir':'Editar';edit.setAttribute('aria-expanded',String(on));};
+ edit.addEventListener('click',()=>setEdit(!tools.classList.contains('lab-study-editing')));
+ root.addEventListener('keydown',e=>{if(e.key==='Escape'&&tools.classList.contains('lab-study-editing')){setEdit(false);edit.focus();}});
+ const field=el('label','lab-study-subject'), select=el('select');
+ field.append(el('span','lab-study-sr','Matéria das videoaulas'),select);carousel.before(field);
+ const title=find('h2',library);if(title)title.textContent='Videoaulas';
+ for(const old of library.querySelectorAll('button[aria-label="Matéria anterior"],button[aria-label="Próxima matéria"]'))old.hidden=true;
+ const studyTitle=find('.title'),studyHelp=find(':scope>.lab-context');if(studyTitle&&studyHelp)studyTitle.after(studyHelp);
+ const libIntro=find('p',library);if(libIntro)libIntro.textContent='Escolha uma matéria para começar.';
+ const detail=section('labStudyProfile','Personalizar videoaulas',profile,'🎓');
+ section('labStudyMaterials','Materiais de apoio',materials,'🗂');
+ section('labStudyChecklist','Checklist de estudos',checklist,'☑');
+ const profileHint=find('.pb-edu-hint',profile);if(profileHint)profileHint.textContent='Escolha o nível, o ano e as matérias da sua biblioteca. No técnico e na faculdade, você também pode selecionar o curso.';
+ const right=el('div','lab-study-secondary'), left=el('div','lab-study-primary');
+ library.append(lessons);
+ left.append(tools,library);
+ right.append(detail,...extras.querySelectorAll(':scope > details'));
+ extras.hidden=true;feature.hidden=true;carousel.hidden=true;
+ grid.prepend(left,right);
+ function syncSubjects(){
+  const buttons=[...carousel.querySelectorAll('button.lesson-tile')];
+  const opt=buttons.map((b,i)=>new Option(b.querySelector('b')?.textContent||b.textContent,String(i),false,b.classList.contains('active')));
+  select.replaceChildren(...(opt.length?opt:[new Option('Nenhuma matéria selecionada','')]));
+  select.disabled=!opt.length;
+ }
+ select.addEventListener('change',()=>carousel.querySelectorAll('button.lesson-tile')[Number(select.value)]?.click());
+ function syncRows(){
+  const rows=[...list.querySelectorAll('.pb-lesson-row')];
+  rows.forEach((row,i)=>{
+   const topic=row.querySelector('span'),link=row.querySelector('a'),check=row.querySelector('input');
+   if(check&&topic)check.setAttribute('aria-label','Concluir: '+topic.textContent);
+   if(link&&topic){link.setAttribute('aria-label','Buscar videoaula: '+topic.textContent);link.textContent='Ver aula';}
+   if(i===0&&topic&&!row.querySelector('.lab-study-feature-label'))topic.after(el('small','lab-study-feature-label','Em destaque'));
+  });
+  if(!rows.length&&!list.querySelector('.lab-study-empty')){
+   const p=el('p','lab-study-empty','Adicione uma matéria em “Personalizar videoaulas”.');
+   list.append(p);
+  }
+ }
+ new MutationObserver(syncSubjects).observe(carousel,{childList:true});
+ new MutationObserver(syncRows).observe(list,{childList:true});
+ document.addEventListener('click',e=>{
+  const action=e.target.closest('#pbAdaptiveSettings button');
+  if(action?.textContent.trim()==='Configurar perfil educacional')detail.open=true;
+ },true);
+ syncSubjects();syncRows();
+ root.classList.add('lab-studies');
 })();
