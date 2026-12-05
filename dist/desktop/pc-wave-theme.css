@@ -1,0 +1,327 @@
+/* PC: the real theme buttons retain their selection and accessible pressed state. */
+@media (min-width: 801px) {
+  #settings .pb-settings-grid .cfg-themes {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    width: min(100%, 410px);
+    margin: 0 0 8px;
+  }
+
+  #settings .pb-settings-grid .cfg-themes > button {
+    --theme-preview-top: #ffc982;
+    --theme-preview-middle: #f6a75f;
+    --theme-preview-land: #eb8b54;
+    --theme-preview-light: #fff6cb;
+    --theme-preview-label-bg: #fff1da;
+    --theme-preview-label-ink: #513321;
+    position: relative;
+    isolation: isolate;
+    min-height: 98px;
+    padding: 0;
+    border: 1px solid #aa7a55;
+    border-radius: 14px;
+    overflow: hidden;
+    background:
+      radial-gradient(circle at 24% 27%, var(--theme-preview-light) 0 8px, transparent 9px),
+      radial-gradient(ellipse at 32% 100%, var(--theme-preview-middle) 0 50%, transparent 51%) 0 0 / 105% 74% no-repeat,
+      radial-gradient(ellipse at 80% 111%, var(--theme-preview-land) 0 56%, transparent 57%) 0 0 / 100% 74% no-repeat,
+      var(--theme-preview-top);
+  }
+  #settings .pb-settings-grid .cfg-themes > button:nth-child(2) {
+    --theme-preview-top: #281c19;
+    --theme-preview-middle: #624a3e;
+    --theme-preview-land: #4a382f;
+    --theme-preview-light: #ffe0aa;
+    --theme-preview-label-bg: #372720;
+    --theme-preview-label-ink: #fff0df;
+  }
+
+  /* Keep the image alt as the button name, without its baked-in check mark. */
+  #settings .pb-settings-grid .cfg-themes > button > img {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    clip-path: inset(50%);
+    overflow: hidden;
+  }
+  #settings .pb-settings-grid .cfg-themes > button > .pb-theme-check {
+    display: none !important;
+  }
+  #settings .pb-settings-grid .cfg-themes > button::before {
+    content: "Padrão";
+    content: "Padrão" / "";
+    position: absolute;
+    inset: auto 0 0;
+    display: grid;
+    place-items: center;
+    min-height: 27px;
+    padding: 3px 5px;
+    background: var(--theme-preview-label-bg);
+    color: var(--theme-preview-label-ink);
+    font-size: 13px;
+    font-weight: 750;
+    line-height: 1.2;
+  }
+  #settings .pb-settings-grid .cfg-themes > button:nth-child(2)::before {
+    content: "Escuro";
+    content: "Escuro" / "";
+  }
+  #settings .pb-settings-grid .cfg-themes > button[aria-pressed="true"] {
+    border-color: #d27935;
+    outline: 2px solid #d27935 !important;
+    outline-offset: 1px;
+  }
+  #settings .pb-settings-grid .cfg-themes > button[aria-pressed="true"]::after {
+    content: "Ativo";
+    content: "Ativo" / "";
+    position: absolute;
+    inset: 6px 6px auto auto;
+    padding: 2px 7px;
+    border: 1px solid #dcac82;
+    border-radius: 999px;
+    background: #482918;
+    color: #fff0dc;
+    font-size: 11px;
+    font-weight: 750;
+    line-height: 1.35;
+  }
+  #settings .pb-settings-grid .cfg-themes > button:focus-visible,
+  #settings .pb-settings-grid .cfg-themes > button[aria-pressed="true"]:focus-visible {
+    outline: 3px solid #92471e !important;
+    outline-offset: 3px;
+  }
+
+  /* Match the theme switch's actual data attribute and keep all artwork intact. */
+  body[data-pb-theme="dark"] {
+    --pc-wave-bg: #211712;
+    --pc-wave-surface: #2d201a;
+    --pc-wave-raised: #38271f;
+    --pc-wave-ink: #f9eadb;
+    --pc-wave-muted: #dfbaa1;
+    --pc-wave-border: #ad7959;
+    --pc-wave-rule: #74533c;
+    --pc-wave-accent: #ffb879;
+    --pc-wave-on-accent: #25150c;
+    --lab-paper: var(--pc-wave-surface);
+    --lab-soft: var(--pc-wave-raised);
+    --lab-text: var(--pc-wave-ink);
+    --lab-edge: var(--pc-wave-rule);
+    --lab-accent: var(--pc-wave-accent);
+    --lab-on: var(--pc-wave-on-accent);
+    --lab-shadow: #120a07aa;
+    --ref-paper: var(--pc-wave-bg);
+    --ref-card: var(--pc-wave-surface);
+    --ref-ink: var(--pc-wave-ink);
+    --ref-line: var(--pc-wave-rule);
+    --ref-orange: var(--pc-wave-accent);
+    --bg: var(--pc-wave-bg);
+    --surface: var(--pc-wave-surface);
+    --peach: var(--pc-wave-raised);
+    --brown: var(--pc-wave-ink);
+    --dark: var(--pc-wave-ink);
+    --muted: var(--pc-wave-muted);
+    --line: var(--pc-wave-rule);
+    --orange: var(--pc-wave-accent);
+    --page-accent: var(--pc-wave-accent);
+    color-scheme: dark;
+  }
+
+  body[data-pb-theme="dark"] :is(.app, .app > .layout, .app main, .app main .screen.active) {
+    background-color: var(--pc-wave-bg) !important;
+    color: var(--pc-wave-ink);
+  }
+  body[data-pb-theme="dark"] :is(.app > header, .app > .layout > aside) {
+    background: var(--pc-wave-surface) !important;
+    border-color: var(--pc-wave-rule) !important;
+    color: var(--pc-wave-ink) !important;
+  }
+  body[data-pb-theme="dark"] .app :is(.brand, .pb-home-brand) {
+    color: var(--pc-wave-ink) !important;
+  }
+  body[data-pb-theme="dark"] .app :is(.brand, .pb-home-brand) small {
+    color: var(--pc-wave-muted) !important;
+  }
+
+  body[data-pb-theme="dark"] #settings .pb-settings-grid .pb-setting {
+    background: var(--pc-wave-surface) !important;
+    border-color: var(--pc-wave-rule) !important;
+    color: var(--pc-wave-ink) !important;
+    box-shadow: none;
+  }
+  body[data-pb-theme="dark"] #settings .pb-settings-grid .pb-setting > summary :is(b, strong) {
+    color: var(--pc-wave-ink) !important;
+  }
+  body[data-pb-theme="dark"] #settings .pb-settings-grid .pb-setting :is(small, #pbSettingsEmail, #pbSettingsPet) {
+    color: var(--pc-wave-muted) !important;
+  }
+  body[data-pb-theme="dark"] #settings .pb-settings-grid :is(.cfg-icon, .cfg-chevron, .clean-icon) {
+    color: var(--pc-wave-accent) !important;
+  }
+  body[data-pb-theme="dark"] #settings .pb-settings-grid :is(.cfg-identity, .cfg-identity > div) {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  body[data-pb-theme="dark"] #settings .pb-settings-grid #pbSettingsName {
+    color: var(--pc-wave-ink) !important;
+  }
+  body[data-pb-theme="dark"] #settings .pb-settings-grid :is(.cfg-row, .pb-demo-row) {
+    border-color: var(--pc-wave-rule) !important;
+  }
+  body[data-pb-theme="dark"] #settings .pb-settings-grid
+    :is(.cfg-actions button, .pb-setting button.btn, .pb-setting .cfg-preview, select) {
+    background: var(--pc-wave-raised) !important;
+    color: var(--pc-wave-ink) !important;
+    border-color: var(--pc-wave-border) !important;
+  }
+  body[data-pb-theme="dark"] #settings .pb-settings-grid .cfg-switch {
+    background: #765647 !important;
+    border: 1px solid var(--pc-wave-border) !important;
+  }
+  body[data-pb-theme="dark"] #settings .pb-settings-grid .cfg-switch:checked {
+    background: #ae582e !important;
+  }
+  body[data-pb-theme="dark"] #settings .pb-settings-grid .cfg-themes > button[aria-pressed="true"] {
+    border-color: var(--pc-wave-accent);
+    outline-color: var(--pc-wave-accent) !important;
+  }
+  body[data-pb-theme="dark"] #settings .pb-settings-grid :is(button, select, input, summary):focus-visible {
+    outline: 3px solid var(--pc-wave-accent) !important;
+    outline-offset: 3px;
+  }
+
+  body[data-pb-theme="dark"] #home.lab-home-compact :is(.welcome, .home-summary, .pb-desktop-agenda) {
+    background: var(--pc-wave-surface) !important;
+    border-color: var(--pc-wave-rule) !important;
+  }
+  body[data-pb-theme="dark"] #home.lab-home-compact :is(.welcome h1, .pb-da-top h2, .home-summary h2) {
+    color: var(--pc-wave-ink) !important;
+  }
+  body[data-pb-theme="dark"] #home.lab-home-compact :is(.welcome p, .pb-da-list, .pb-da-time) {
+    color: var(--pc-wave-muted) !important;
+  }
+  body[data-pb-theme="dark"] #home.lab-home-compact :is(.pb-da-add, .pb-da-foot button) {
+    background: var(--pc-wave-raised) !important;
+    border-color: var(--pc-wave-border) !important;
+    color: var(--pc-wave-ink) !important;
+  }
+  body[data-pb-theme="dark"] #home.lab-home-compact .pb-da-item {
+    border-color: var(--pc-wave-rule) !important;
+  }
+
+  body[data-pb-theme="dark"] #studies.lab-studies :is(.lesson-card, #pbLessons) {
+    color: var(--pc-wave-ink);
+    border-color: var(--pc-wave-rule);
+  }
+  body[data-pb-theme="dark"] #studies.lab-studies :is(.lesson-card > p, .material-note) {
+    color: var(--pc-wave-muted) !important;
+  }
+  body[data-pb-theme="dark"] #studies.lab-studies .pb-lesson-row {
+    border-color: var(--pc-wave-rule) !important;
+  }
+  body[data-pb-theme="dark"] #studies.lab-studies :is(.pb-edu-checks label, #pbEduSubjects label) {
+    background: var(--pc-wave-raised) !important;
+    color: var(--pc-wave-ink) !important;
+    border-color: var(--pc-wave-rule) !important;
+  }
+
+  body[data-pb-theme="dark"] :is(#buddy .lab-shell, #labPanel) .lab-head small {
+    color: var(--pc-wave-muted) !important;
+  }
+  body[data-pb-theme="dark"] :is(#buddy .lab-shell, #labPanel) .lab-msg.user,
+  body[data-pb-theme="dark"] :is(#buddy .lab-shell, #labPanel) .lab-main {
+    background: var(--pc-wave-accent) !important;
+    color: var(--pc-wave-on-accent) !important;
+  }
+
+  body[data-pb-theme="dark"] :is(#pbRoutineScreen .pb-rt-day, .pb-rt-open, #pbRoutineScreen .pb-rt-toolbar button) {
+    background: var(--pc-wave-surface) !important;
+    color: var(--pc-wave-ink) !important;
+    border-color: var(--pc-wave-border) !important;
+  }
+  body[data-pb-theme="dark"] #pbRoutineScreen :is(.pb-rt-day h3, .pb-rt-time) {
+    color: var(--pc-wave-accent) !important;
+  }
+  body[data-pb-theme="dark"] #pbRoutineScreen :is(.pb-rt-empty, .pb-rt-status, .pb-rt-line) {
+    color: var(--pc-wave-muted) !important;
+    border-color: var(--pc-wave-rule) !important;
+  }
+  body[data-pb-theme="dark"] #pbRoutineScreen .pb-rt-fixed {
+    background: var(--pc-wave-raised);
+  }
+  body[data-pb-theme="dark"] #pbRoutineScreen .pb-rt-agenda {
+    color: #b9dbbe;
+  }
+  body[data-pb-theme="dark"] #pbInterview .pb-final-plan :is(.pb-day, .pb-plan-warning) {
+    background: var(--pc-wave-surface) !important;
+    border-color: var(--pc-wave-rule) !important;
+    color: var(--pc-wave-ink) !important;
+  }
+  body[data-pb-theme="dark"] #pbInterview .pb-final-plan :is(summary, .pb-day-row b) {
+    color: var(--pc-wave-accent) !important;
+  }
+  body[data-pb-theme="dark"] #pbInterview .pb-final-plan .pb-day-row {
+    border-color: var(--pc-wave-rule);
+    color: var(--pc-wave-ink);
+  }
+}
+
+/* Contrast pass across the remaining desktop screens (and real settings overlays). */
+@media (min-width:801px) {
+ html body[data-pb-theme=dark] :is(#home .pb-da-list p,#studies .pb-edu-hint,#pbRoutineScreen .pb-rt-line,#agenda .ag-legend){
+  color:var(--pc-wave-muted)!important;
+ }
+ html body[data-pb-theme=dark] :is(#studies .pb-edu-field,#analytics .title h1,#analytics .title p,#friends .fr-hero p,#friends .title p,#profile .pr-more){
+  color:var(--pc-wave-ink)!important;
+ }
+ html body[data-pb-theme=dark] :is(#work .email-row,#work .inbox-count,#work .pb-shortcut-add,#work .pb-shortcut-item>a,#studies .pb-shortcut-add,#studies .pb-shortcut-item>a,#games .pb-shortcut-add,#profile #pbProfilePlan,#goals .pb-medal,#agenda .ag-add){
+  background:var(--pc-wave-raised)!important;color:var(--pc-wave-ink)!important;border-color:var(--pc-wave-rule)!important;
+ }
+ html body[data-pb-theme=dark] :is(#goals,#profile) .pb-medal.locked{opacity:1}
+ html body[data-pb-theme=dark] :is(#goals,#profile) .pb-medal.locked img{opacity:.72}
+ html body[data-pb-theme=dark] :is(#friends .fr-primary,#agenda .ag-focus .btn,.pc-hydro-intervals button[aria-pressed=true]){
+  background:var(--pc-wave-accent)!important;color:var(--pc-wave-on-accent)!important;border-color:var(--pc-wave-accent)!important;
+ }
+ html body[data-pb-theme=dark] :is(#profile .pr-more,#analytics .an-title p,#work .email-main small) {color:var(--pc-wave-muted)!important}
+ html body[data-pb-theme=dark] :is(#settings,#profile,#agenda,#goals,#studies,#work,#music) :is(input:not([type=checkbox]):not([type=range]),textarea,select){
+  background:var(--pc-wave-surface)!important;color:var(--pc-wave-ink)!important;border-color:var(--pc-wave-border)!important;
+ }
+ html body[data-pb-theme=dark] dialog.lab-timer-options{
+  --opt-surface:var(--pc-wave-surface);--opt-paper:var(--pc-wave-raised);--opt-text:var(--pc-wave-ink);
+  --opt-muted:var(--pc-wave-muted);--opt-border:var(--pc-wave-border);--opt-accent:var(--pc-wave-accent);--opt-on:var(--pc-wave-on-accent);
+ }
+ html body[data-pb-theme=dark] .lab-material-dialog{border-color:var(--pc-wave-border)}
+ html body[data-pb-theme=dark] #pbInterview .pb-chat-shell[data-lab-layout=scene]{
+  --lab-q-ink:var(--pc-wave-ink);--lab-q-rule:var(--pc-wave-border);--lab-q-paper:var(--pc-wave-surface);
+  background:var(--pc-wave-bg)!important;
+ }
+ html body[data-pb-theme=dark] #pbInterview .pb-chat-shell[data-lab-layout=scene] :is(.pb-option,.pb-free-answer,textarea,.pb-ad-select){
+  background:var(--pc-wave-surface)!important;color:var(--pc-wave-ink)!important;border-color:var(--pc-wave-border)!important;
+ }
+ html body[data-pb-theme=dark] #pbInterview .pb-chat-shell[data-lab-layout=scene] :is(.pb-answer-label,.lab-question-panel h2,.lab-question-panel p){
+  color:var(--pc-wave-ink)!important;
+ }
+}
+@media (min-width:801px) {
+ html body[data-pb-theme=dark] :is(#analytics h1,#analytics h1+p,#friends h1+p,#agenda .pb-ag-day>summary){
+  color:var(--pc-wave-ink)!important;
+ }
+ html body[data-pb-theme=dark] #work .buddy-note{
+  background:var(--pc-wave-raised)!important;color:var(--pc-wave-ink)!important;border-color:var(--pc-wave-rule)!important;
+ }
+ html body[data-pb-theme=dark] #pbFlow.lab-entry-v2:has(#pbLoginStep.active){
+  --entry-paper:var(--pc-wave-surface);--entry-ink:var(--pc-wave-ink);--entry-muted:var(--pc-wave-muted);--entry-line:var(--pc-wave-border);
+  --entry-accent:#aa5326;
+  background:var(--pc-wave-bg)!important;
+ }
+ html body[data-pb-theme=dark] #pbFlow.lab-entry-v2:has(#pbLoginStep.active) .pb-shell{border-color:var(--pc-wave-rule)!important}
+ html body[data-pb-theme=dark] #pbFlow.lab-entry-v2 #pbAuthForm .pb-field input{background:var(--pc-wave-raised)!important;color:var(--pc-wave-ink)!important}
+ html body[data-pb-theme=dark] #pbFlow.lab-entry-v2 #pbAuthForm .pb-field input::placeholder{color:var(--pc-wave-muted)!important}
+ html body[data-pb-theme=dark] #pbFlow.lab-entry-v2 #pbPetStep :is(button.pb-pet,.pb-secondary,.pb-primary){
+  background:var(--pc-wave-raised)!important;color:var(--pc-wave-ink)!important;border-color:var(--pc-wave-border)!important;
+ }
+ html body[data-pb-theme=dark] #pbFlow.lab-entry-v2 #pbPetStep :is(button.pb-pet.selected,.pb-primary){
+  background:var(--pc-wave-accent)!important;color:var(--pc-wave-on-accent)!important;
+ }
+ html body[data-pb-theme=dark] #pbFlow.lab-entry-v2 #pbPetStep :is(h1,p,.pb-pet small){color:var(--pc-wave-ink)!important}
+}

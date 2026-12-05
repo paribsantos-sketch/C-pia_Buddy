@@ -1,11 +1,23 @@
 # PomBuddy Lab
 
-Cópia experimental independente da versão da competição, baseada no commit 622d9d1. O repositório e o site originais não são destinos deste projeto.
+Cópia privada de trabalho do PomBuddy. O protótipo original da competição não é alterado por este repositório.
 
-## Teste
-1. Abra o site privado e escolha **Entrar no Lab sem conta**.
-2. Em Início, escolha **Começar sessão**; abra **Pedir ajuda à Buddy** no Pomodoro e escolha **Estudar por 30 min**. O cronômetro só inicia após confirmar.
-3. Teste Trabalho (tarefas), Leitura (timer), Agenda (rascunho de bloco), Jogos (pausas), Metas e Histórico.
-4. O painel aparece ao lado no PC e sobe de baixo no celular. A tela completa da Buddy fica no menu.
+**[Abrir o Lab](https://pombuddy-lab-pedro.taupejay5.chatgpt.site)** · **[O que foi feito e onde paramos](docs/estado-do-projeto.md)** · **[Mapa dos arquivos](docs/mapa-do-codigo.md)**
 
-O protótipo foi copiado com mascotes, sons e funcionalidades existentes. Os dados são locais e separados pela origem. A Buddy contextual do Lab é um motor local de demonstração, não o modelo Dify; o Worker da competição não é carregado nem recebe dados, e não se reutilizam suas credenciais. A integração Dify original é preservada como referência, fora da publicação. Nenhum ambiente externo é alterado pelo rascunho de agenda até você revisar e salvar.
+## Código, sem precisar procurar nas pastas
+
+| Quero ver… | Abra aqui |
+| --- | --- |
+| HTML principal | [index.html](dist/index.html) ([arquivo bruto](https://raw.githubusercontent.com/paribsantos-sketch/C-pia_Buddy/main/dist/index.html), requer acesso ao repo) |
+| JavaScript da cópia | [lab.js](dist/lab.js) |
+| Estilos compartilhados | [lab.css](dist/lab.css) |
+| Ajustes exclusivos de computador | [desktop/](dist/desktop/) |
+| Músicas, sons e controles de áudio | [Mapa de música](docs/musica.md) |
+| Materiais de Estudos | [Mapa de Estudos](docs/mapa-do-codigo.md#estudos-e-materiais) |
+| Integração da versão original | [Referência histórica](integracao-original/) |
+
+## Para ver ou testar
+
+Abra o site privado e escolha **Experimentar sem conta** dentro do PomBuddy. Os dados de teste ficam no navegador; não use uma senha real para a conta de demonstração. A publicação usa a pasta `dist/`, mas a navegação do código começa por este README. O app é HTML, CSS e JavaScript; os materiais usam arquivos JSON.
+
+A Buddy deste Lab continua em demonstração local. A integração da competição não foi substituída, habilitada ou acessada pelo Lab.

@@ -1,0 +1,79 @@
+/* Desk layout: leave the existing mobile Home and conversation untouched. */
+@media (min-width:801px){
+ body:has(#home.lab-home-compact.active) .app>header{
+  position:static;inset:auto;z-index:auto;height:58px;min-height:58px;
+  box-sizing:border-box;display:flex;justify-content:flex-end;align-items:center;
+  gap:10px;padding:6px clamp(18px,2.25vw,32px);
+  background:var(--lab-paper);box-shadow:none;border-bottom:1px solid var(--lab-edge);pointer-events:auto;
+ }
+ body:has(#home.lab-home-compact.active) .app>header :is(button.ref-bell,button.pb-profile-entry){
+  box-sizing:border-box;display:grid;place-items:center;flex:0 0 42px;
+  width:42px;height:42px;min-height:42px;padding:0;margin:0;
+  border:1px solid var(--lab-edge);border-radius:50%;
+  background:var(--lab-paper);color:var(--lab-text);
+ }
+ body:has(#home.lab-home-compact.active) .app>header :is(button.ref-bell,button.pb-profile-entry):hover{background:var(--lab-soft)}
+ body:has(#home.lab-home-compact.active) .app>header .pb-profile-entry>svg{display:block;width:22px;height:22px}
+ body:has(#home.lab-home-compact.active) .app>header .pb-profile-entry:has(>svg)>img{display:none}
+ body:has(#home.lab-home-compact.active) .app>.layout{min-height:calc(100dvh - 92px);grid-template-columns:clamp(178px,20vw,230px) minmax(0,1fr)}
+ body:has(#home.lab-home-compact.active) .app>.layout>aside{
+  min-width:0;flex-direction:column;overflow:visible;border-right:1px solid var(--lab-edge);border-bottom:0
+ }
+ body:has(#home.lab-home-compact.active) .app>.layout>main{padding-top:clamp(14px,2vw,28px)}
+ #home.lab-home-compact.active{max-width:1100px;margin-inline:auto}
+ #home.lab-home-compact.active>.welcome{padding:clamp(16px,2.3vw,30px)!important}
+ #home.lab-home-compact.active>.welcome img{max-height:145px;justify-self:end;width:min(100%,290px)!important}
+ #home.lab-home-compact.active>.pb-home-quick{padding:12px 14px;border:1px solid var(--lab-edge);border-radius:16px;background:var(--lab-paper)}
+ #home.lab-home-compact.active>.pb-home-quick button{min-height:46px;padding-inline:8px}
+ #home.lab-home-compact.active>:is(.pb-desktop-agenda,.home-summary){padding:clamp(14px,1.65vw,22px)!important}
+ #home.lab-home-compact .pb-da-foot{justify-content:flex-start}
+ #home.lab-home-compact .pc-week{margin-top:15px;padding-top:10px;border-top:1px solid var(--lab-edge);color:var(--lab-text)}
+ .pc-week-head{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+ .pc-week h3.pc-week-title{font-size:.95rem;margin:0;line-height:1.3}
+ .pc-week button.pc-week-history{
+  background:none;border:0;color:var(--lab-accent);font:inherit;font-size:.76rem;font-weight:700;cursor:pointer;
+  padding:0 1px;text-underline-offset:2px;text-decoration:underline;min-height:28px
+ }
+ .pc-week p.pc-week-total{font-size:.76rem;margin:0 0 7px;line-height:1.4}
+ .pc-week ol.pc-week-chart{
+  display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;
+  list-style:none;margin:0;padding:0
+ }
+ .pc-week-day{text-align:center;font-size:.68rem;line-height:1.4;min-width:0}
+ .pc-week-day[data-today=true] .pc-week-label{font-weight:800;color:var(--lab-accent)}
+ .pc-week .pc-week-track{
+  display:flex;align-items:flex-end;margin:0 0 3px;height:43px;overflow:hidden;border-radius:4px;background:var(--lab-soft)
+ }
+ .pc-week .pc-week-bar{display:block;width:100%;height:2px;background:var(--lab-edge);border-radius:3px 3px 0 0}
+ .pc-week-day[data-filled=true] .pc-week-bar{height:max(3px,var(--pc-week-fill,0%));background:var(--lab-accent)}
+ .pc-week-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+ /* Chat: the scroll area yields to a comfortably sized, persistent composer. */
+ #buddy.screen>.lab-shell{max-width:940px;border-radius:22px;margin-inline:auto}
+ :is(#buddy.screen>.lab-shell,#labPanel)>.lab-head{
+  box-sizing:border-box;background:var(--lab-paper)
+ }
+ #buddy.screen>.lab-shell>.lab-head{padding:15px clamp(16px,3vw,28px)}
+ :is(#buddy.screen>.lab-shell,#labPanel)>.lab-thread{
+  min-height:0;background:linear-gradient(180deg,var(--lab-paper),var(--lab-soft));
+  scrollbar-gutter:stable
+ }
+ #buddy.screen>.lab-shell>.lab-thread{padding:16px clamp(16px,3vw,28px)}
+ :is(#buddy.screen>.lab-shell,#labPanel) .lab-msg{
+  border-radius:18px 18px 18px 8px;
+  box-shadow:0 1px 0 var(--lab-edge)
+ }
+ :is(#buddy.screen>.lab-shell,#labPanel) .lab-msg:not(.user){background:var(--lab-paper);border:1px solid var(--lab-edge)}
+ :is(#buddy.screen>.lab-shell,#labPanel) .lab-msg.user{border-radius:18px 18px 8px 18px}
+ #buddy.screen>.lab-shell :is(.lab-msg,.lab-action){max-width:min(84%,650px)}
+ :is(#buddy.screen>.lab-shell,#labPanel)>.lab-chips{padding-block:9px 6px;border-top:1px solid var(--lab-edge)}
+ #buddy.screen>.lab-shell>:is(.lab-chips,.lab-input,.lab-note){padding-inline:clamp(14px,3vw,28px)}
+ :is(#buddy.screen>.lab-shell,#labPanel)>.lab-input{gap:8px}
+ :is(#buddy.screen>.lab-shell,#labPanel)>.lab-input>:is(input,button){border-radius:25px}
+ :is(#buddy.screen>.lab-shell,#labPanel)>.lab-input>input{padding-inline:14px}
+ :is(#buddy.screen>.lab-shell,#labPanel)>.lab-input>button{flex:0 0 auto}
+ @media(max-height:690px){
+  #buddy.screen>.lab-shell>.lab-head{padding-block:9px}
+  :is(#buddy.screen>.lab-shell,#labPanel)>.lab-chips{max-height:96px;padding-block:6px 5px}
+ }
+}

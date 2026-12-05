@@ -560,3 +560,12 @@ sync();
  script.src=new URL('lab-study-materials.js',document.currentScript.src).href;
  document.head.append(script);
 })();
+
+// The desktop edition is kept apart from shared/mobile UI and loaded in document order.
+(()=>{
+ const base=new URL('desktop/',document.currentScript.src);
+ for(const name of ['pc-wave-hydration','pc-wave-timers','pc-wave-home','pc-wave-agenda']){
+  const script=document.createElement('script');script.async=false;
+  script.src=new URL(name+'.js',base).href;document.head.append(script);
+ }
+})();
