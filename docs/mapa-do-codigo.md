@@ -1,3 +1,10 @@
+## Comece por aqui
+
+- [HTML editável, na raiz](../index.html): marcação original, sem megabytes de dados de imagem.
+- [CSS do HTML original](../src/estilos/), [JavaScript original](../src/javascript/) e [Música](../src/musica/): os nomes e números identificam blocos e sua ordem.
+- [Montador](../scripts/build-html.py): execute `python3 scripts/build-html.py` após editar as fontes. Os marcadores PB chamam os blocos e os PB_ASSET preservam as imagens incorporadas.
+- `dist/` permanece como a pasta publicada. O JavaScript e CSS acrescentados no Lab, inclusive os módulos de PC, são editados diretamente lá.
+
 # Mapa do código
 
 O ponto de partida da interface é [index.html](../dist/index.html). É o arquivo herdado da competição: contém HTML, scripts antigos e algumas imagens embutidas. Para as mudanças recentes, comece pelos arquivos menores abaixo. Se o GitHub não visualizar o HTML grande, use o botão **Raw** ou baixe o repositório.

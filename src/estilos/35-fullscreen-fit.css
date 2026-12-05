@@ -1,0 +1,9 @@
+
+@media(max-width:760px){
+.pb-room{height:var(--pb-available,calc(100dvh - 145px));min-height:0;max-height:none;width:100%;gap:5px;padding:10px 8px 0;}
+.pb-room:before{background-size:100% auto;background-position:center bottom;background-repeat:no-repeat;background-color:#ffdab4;mask-image:none;}
+.pb-room-art{width:68%;height:auto;max-height:30%;margin-top:auto;margin-bottom:5%;object-fit:contain;object-position:center bottom;}
+.pb-ring{width:min(205px,51vw,29dvh);}
+.pb-room-panel{max-height:90%!important;overflow:auto!important;}
+}
+@media(min-width:761px){.pb-room:before{background-size:contain;background-repeat:no-repeat;background-color:#ffdab4}.pb-room{min-height: min(620px,76vh)}}

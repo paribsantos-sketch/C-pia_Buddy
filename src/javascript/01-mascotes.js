@@ -1,0 +1,1 @@
+function pbDecor(pet,pose){const n=/coala|koala/i.test(pet)?'koala':/dino/i.test(pet)?'dino':'cap';const cap={reading:'home-cap-reading.png',laptop:'home-cap-buddy.png',sleep:'cfg-sleep.png',trophy:'friend-challenge.png'};return n==='cap'?cap[pose]:n+'-'+pose+'.png'}

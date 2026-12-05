@@ -1,0 +1,34 @@
+
+@media (max-width:600px){
+ #pbInterview{position:fixed;inset:0;z-index:100500;background:#fff4e3;overflow:hidden}
+ #pbInterview[hidden]{display:none!important}
+ #pbInterview .pb-chat-shell{width:100%;height:100dvh;min-height:0;max-height:100dvh;border:0;border-radius:0;box-shadow:none;display:flex;flex-direction:column;background:#fffaf1;overflow:hidden}
+ #pbInterview .pb-chat-head{flex:0 0 auto;min-height:74px;padding:calc(10px + env(safe-area-inset-top)) 16px 10px;background:#ffefd9;border-bottom:1px solid #ead7bd;display:flex;align-items:center;gap:11px}
+ #pbInterview .pb-chat-avatar{width:58px;height:58px;display:grid;place-items:center;border-radius:18px;background:#f3dfc4;font-size:37px;flex:none}
+ #pbInterview .pb-chat-head strong{font-size:15px;color:#5d3a21}
+ #pbInterview .pb-chat-head small{display:block;font-size:11px;color:#967655;margin-top:3px}
+ #pbInterview .pb-chat-progress{margin-left:auto;font-size:12px;font-weight:850;color:#805631;white-space:nowrap}
+ #pbInterview .pb-chat-body{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:10px 15px 12px;display:flex;flex-direction:column;gap:12px}
+ #pbInterview .pb-character-stage{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:8px;width:100%;margin:auto 0 4px}
+ #pbInterview .pb-character{font-size:clamp(112px,29vw,158px);line-height:1.05;min-height:clamp(118px,30vw,164px);display:grid;place-items:center;filter:drop-shadow(0 8px 5px #76502b25)}
+ #pbInterview .pb-speech{position:relative;width:100%;max-width:540px;padding:15px 17px;background:#f3e4d1;border-radius:20px;color:#573b27;font-size:clamp(15px,4vw,18px);line-height:1.48;box-shadow:0 2px 0 #e8d4bc;overflow-wrap:anywhere}
+ #pbInterview .pb-speech:before{content:"";position:absolute;top:-9px;left:calc(50% - 10px);border-width:0 10px 10px;border-style:solid;border-color:transparent transparent #f3e4d1}
+ #pbInterview .pb-routine{width:100%;box-sizing:border-box;font-size:14px;line-height:1.55;overflow-wrap:anywhere}
+ #pbInterview .pb-chat-foot{flex:0 0 auto;max-height:46dvh;overflow-y:auto;padding:10px 13px calc(12px + env(safe-area-inset-bottom));background:#fffaf1;border-top:1px solid #ead8c3}
+ #pbInterview .pb-answer-panel{background:#f8eddf;border:1px solid #ead6bd;border-radius:19px;padding:11px;box-shadow:0 3px 12px #77502a0d}
+ #pbInterview .pb-answer-label{font-size:12px;font-weight:850;color:#8a613b;margin:0 0 8px 2px}
+ #pbInterview .pb-options{display:grid;grid-template-columns:1fr;gap:7px;margin:0}
+ #pbInterview .pb-option{width:100%;min-height:43px;padding:10px 13px;border-radius:13px;font-size:13px;line-height:1.3;text-align:left;background:#fffdf9;border:1px solid #e3c9aa;color:#684528;white-space:normal}
+ #pbInterview .pb-option:active,#pbInterview .pb-option:focus-visible{background:#ffead2;border-color:#c77b3c;outline:2px solid #d99b63}
+ #pbInterview .pb-answer-area{display:flex;flex-direction:column;gap:9px;margin:0}
+ #pbInterview .pb-answer-area textarea{display:block;width:100%;min-height:116px;max-height:26dvh;box-sizing:border-box;resize:vertical;padding:14px 15px;border:1.5px solid #dfc3a2;border-radius:15px;background:#fffdf9;color:#57371f;font:inherit;font-size:16px;line-height:1.45;white-space:pre-wrap;overflow-wrap:anywhere;direction:auto}
+ #pbInterview .pb-answer-area textarea:focus{outline:2px solid #d99b63;border-color:#bd7a43}
+ #pbInterview .pb-answer-area .pb-primary{min-height:49px;font-size:15px}
+ #pbInterview .pb-chat-foot>.pb-primary{min-height:52px;font-size:15px}
+}
+@media (max-width:380px){
+ #pbInterview .pb-chat-foot{max-height:49dvh}
+ #pbInterview .pb-character{font-size:112px;min-height:116px}
+ #pbInterview .pb-speech{padding:12px 14px;font-size:14px}
+ #pbInterview .pb-option{min-height:40px;padding:9px 11px;font-size:12px}
+}

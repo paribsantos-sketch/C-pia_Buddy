@@ -325,3 +325,9 @@
  }
  html body[data-pb-theme=dark] #pbFlow.lab-entry-v2 #pbPetStep :is(h1,p,.pb-pet small){color:var(--pc-wave-ink)!important}
 }
+
+@media(min-width:801px){
+ body[data-pb-theme="dark"] .app aside button.nav:is(:hover,:focus-visible):not(.active){
+  background:var(--lab-soft)!important;color:var(--lab-text)!important;
+ }
+}

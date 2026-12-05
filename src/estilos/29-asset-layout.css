@@ -1,0 +1,6 @@
+
+img[data-pet-thumbnail]{object-fit:contain!important;background:transparent!important;}
+.pb-character-wrap{height:auto!important;min-height:0!important;max-height:36vh!important;display:flex!important;align-items:end!important;justify-content:center!important;}
+.pb-character-art{max-height:33vh!important;width:min(92vw,440px)!important;object-fit:contain!important;}
+.pb-mini-laptop{display:none!important;}
+@media(max-width:700px){.pb-character-stage{min-height:0!important;padding-top:12px!important;}.pb-character-art{max-height:30vh!important;}}

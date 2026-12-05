@@ -15,6 +15,53 @@
  history.type='button';
  history.addEventListener('click',()=>window.show?.('analytics'));
  heading.append(title,history);
+ const agenda=home.querySelector('.pb-desktop-agenda');
+ const todayPanel=el('div','pc-today');
+ const dateLabel=el('h2','pc-today-date');
+ const todayGrid=el('div','pc-today-grid');
+ const agendaDay=el('ul','pc-today-list'), routineDay=el('ul','pc-today-list');
+ for(const [name,list] of [['Compromissos e afazeres',agendaDay],['Minha rotina',routineDay]]){
+  const section=el('section','pc-today-section');
+  section.append(el('h3','',name),list);todayGrid.append(section);
+ }
+ const openAgenda=el('button','lab-btn','Ver agenda completa →');
+ openAgenda.type='button';
+ openAgenda.onclick=()=>{
+  window.show?.('agenda');
+  const view=document.getElementById('pbAgViewDate');
+  if(view){view.value=dateKey(new Date());view.dispatchEvent(new Event('change',{bubbles:true}));}
+ };
+ todayPanel.append(el('p','pc-today-label','Seu dia'),dateLabel,todayGrid,openAgenda);
+ const read=(key,fallback)=>{try{return JSON.parse(window.pbSafeStorage?.getItem(key)||'null')??fallback}catch{return fallback}};
+ const valid=x=>x&&Number.isFinite(x.start)&&Number.isFinite(x.end);
+ const time=m=>String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0');
+ const days=['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'];
+ let todaySig='';
+ function updateToday(now){
+  if(agenda&&!todayPanel.isConnected)agenda.append(todayPanel);
+  const date=dateKey(now), entries=read('pombuddy_agenda_v1',[]);
+  const plan=read('pombuddy_routine_plan',null), overrides=read('pombuddy_agenda_adjustments_v1',{})?.[date]||{};
+  const raw=Array.isArray(plan?.schedules)?plan.schedules.find(d=>d.day===days[now.getDay()])?.items:[];
+  const routine=(Array.isArray(raw)?raw:[]).map((x,i)=>({...x,...overrides['r'+i]})).filter(x=>valid(x)&&!x.skipped&&!x.unscheduled);
+  const appointments=(Array.isArray(entries)?entries:[]).filter(x=>valid(x)&&x.date===date);
+  const sig=JSON.stringify([date,appointments,routine]);
+  if(sig===todaySig)return;
+  todaySig=sig;
+  dateLabel.textContent=new Intl.DateTimeFormat('pt-BR',{weekday:'long',day:'numeric',month:'long'}).format(now);
+  function render(list,rows,isRoutine,empty){
+   list.replaceChildren(...(rows.length?rows.sort((a,b)=>a.start-b.start).map(row=>{
+    const item=el('li','pc-today-row');
+    const kind=isRoutine?'Rotina':row.type==='tarefa'?'Afazer':'Compromisso';
+    item.dataset.kind=kind;
+    const title=el('strong','',row.title||row.name||'Atividade');
+    const when=time(row.start)+(row.end===row.start?'':' – '+time(row.end));
+    item.append(title,el('small','',when+' · '+kind+(row.done?' · Concluído':'')));
+    return item;
+   }):[el('li','pc-today-empty',empty)]));
+  }
+  render(agendaDay,appointments,false,'Nada na agenda para hoje.');
+  render(routineDay,routine,true,'Nenhum horário da rotina salvo para hoje.');
+ }
  const total=el('p','pc-week-total');
  const chart=el('ol','pc-week-chart');
  week.append(heading,total,chart);
@@ -29,10 +76,11 @@
  };
  let signature='';
  function update(){
-  if(!desktop.matches){week.remove();signature='';return;}
+  if(!desktop.matches){week.remove();todayPanel.remove();signature='';todaySig='';return;}
   if(!week.isConnected)target.append(week);
   if(!home.classList.contains('active'))return;
   const now=new Date(),monday=new Date(now.getFullYear(),now.getMonth(),now.getDate(),12);
+  updateToday(now);
   monday.setDate(monday.getDate()-(monday.getDay()+6)%7);
   const daily=typeof pbStats==='undefined'?{}:(pbStats?.daily||{});
   const values=dayNames.map((_,i)=>{

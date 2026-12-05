@@ -12,6 +12,8 @@
   if (text) node.textContent = text;
   return node;
  };
+ const relax = [...columns.children].find(card=>card.querySelector('h2')?.textContent.trim()==='Hora de relaxar');
+ relax?.classList.add('pc-game-relax');
  const side = make('section','pc-game-shortcuts');
  side.setAttribute('aria-label','Opções dos jogos');
  side.hidden = true;

@@ -1,0 +1,17 @@
+
+/* Mascot images: transparent PNG/WebP, no rectangular framing or cropping. */
+[data-buddy-mode], .pb-character-art, .pb-pet-art img {object-fit:contain!important;object-position:center!important;max-width:100%;}
+.pb-pet-art {overflow:visible!important;background:transparent!important;box-shadow:none!important;}
+.pb-pet-art img {width:90px!important;height:82px!important;filter:drop-shadow(0 3px 3px rgba(69,39,22,.12));}
+#pomModeArt {display:block;margin:auto;max-height:290px;width:100%;height:auto;}
+#games img[data-buddy-mode] {display:block;width:min(330px,100%);height:auto;max-height:300px;margin:0 auto;}
+#buddy img[data-buddy-mode] {display:block;width:min(230px,100%);height:auto;margin:0 auto;}
+#home .welcome img[data-buddy-mode] {object-fit:contain!important;}
+@media(max-width:700px){
+ .pb-character-stage {min-height:0!important;}
+ .pb-character-wrap {min-height:0!important;height:auto!important;max-height:36vh!important;display:flex!important;align-items:center!important;justify-content:center!important;}
+ .pb-character-art {height:auto!important;max-height:34vh!important;width:min(360px,88vw)!important;}
+ .pb-mini-laptop {display:none!important;} /* Laptop is already part of the asset. */
+ .pb-chat-body {min-height:0!important;}
+ .pb-pet-art img {width:82px!important;height:76px!important;}
+}

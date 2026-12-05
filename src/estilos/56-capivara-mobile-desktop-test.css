@@ -1,0 +1,24 @@
+
+@media (min-width: 801px) {
+  :is(#pomodoro,#games) .pb-room[data-pb-cap-test="1"]::before {
+    background-image: var(--room) !important;
+    background-size: cover !important;
+    background-position: center bottom !important;
+  }
+}
+@media (max-width: 800px) {
+  :is(#pomodoro,#games) .pb-room[data-pb-cap-test="1"]::before {
+    background-image: var(--room-mobile,var(--room)) !important;
+    background-size: cover !important;
+    background-position: center bottom !important;
+    background-repeat: no-repeat !important;
+  }
+  :is(#pomodoro,#games) .pb-room[data-pb-cap-test="1"] {
+    background-color: #ffdab7 !important;
+    overflow: hidden !important;
+  }
+  :is(#pomodoro,#games) .pb-room[data-pb-cap-test="1"] .pb-room-art {
+    object-fit: contain !important;
+    object-position: center bottom !important;
+  }
+}

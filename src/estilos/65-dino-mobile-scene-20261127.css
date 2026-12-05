@@ -1,0 +1,19 @@
+
+@media(max-width:800px){
+  :is(#pomodoro,#games) .pb-room[data-pb-pet="dinossauro"]{
+    background-image:var(--room-mobile,var(--room))!important;
+    background-size:100% 100%!important;
+    background-position:center!important;
+    background-repeat:no-repeat!important;
+  }
+  :is(#pomodoro,#games) .pb-room[data-pb-pet="dinossauro"]::before,
+  :is(#pomodoro,#games) .pb-room[data-pb-pet="dinossauro"]::after{
+    display:none!important;content:none!important;opacity:0!important;
+  }
+  :is(#pomodoro,#games) .pb-room[data-pb-pet="dinossauro"] .pb-room-art{
+    width:min(69%,300px)!important;max-width:300px!important;
+    height:100%!important;object-fit:contain!important;
+    object-position:center bottom!important;justify-self:center!important;
+    align-self:end!important;transform:translate(0,-10%)!important;
+  }
+}

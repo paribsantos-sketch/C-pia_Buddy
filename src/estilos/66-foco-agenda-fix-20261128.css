@@ -1,0 +1,27 @@
+
+@media(max-width:800px){
+  #pomodoro .pb-room:has(>.pb-room-panel:not([hidden])),
+  #games .pb-room:has(>.pb-room-panel:not([hidden])){
+    overflow:visible!important;isolation:auto!important;
+    transform:none!important;translate:none!important;
+  }
+  :is(#pomodoro,#games) .pb-room>.pb-room-panel:not([hidden]){
+    display:block!important;position:absolute!important;
+    inset:auto!important;top:50%!important;left:50%!important;
+    right:auto!important;bottom:auto!important;
+    transform:translate(-50%,-50%)!important;
+    width:min(510px,calc(100% - 24px))!important;
+    max-width:calc(100vw - 24px)!important;
+    max-height:min(72dvh,650px)!important;
+    min-width:0!important;overflow-y:auto!important;overflow-x:hidden!important;
+    box-sizing:border-box!important;margin:0!important;
+    z-index:9999!important;
+  }
+  :is(#pomodoro,#games) .pb-room>.pb-ring,
+  :is(#pomodoro,#games) .pb-room>.pb-room-art,
+  :is(#pomodoro,#games) .pb-room>.pb-room-actions{
+    flex-shrink:0!important;
+  }
+}
+#agenda>.columns{display:none!important}
+#agenda.active{height:auto!important;min-height:0!important}

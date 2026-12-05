@@ -1,0 +1,1 @@
+(()=>{const reveal=()=>requestAnimationFrame(()=>requestAnimationFrame(()=>document.documentElement.classList.remove('pb-initializing')));if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',reveal,{once:true});else reveal();setTimeout(()=>document.documentElement.classList.remove('pb-initializing'),2500)})();

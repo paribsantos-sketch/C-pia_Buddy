@@ -45,3 +45,11 @@
 - Ampliar o acervo de videoaulas abertas somente após conferir a fonte e a licença.
 - Hidratação no celular ou avisos com o app fechado são escopos futuros, não incrementos desta rodada.
 - Não reativar o Dify no Lab sem novo pedido; preservar a conexão original quando for a hora da migração.
+
+## Revisão das telas de computador
+
+- **Início:** a data de hoje e os horários aparecem em dois painéis: compromissos/afazeres da Agenda e atividades da rotina. O gráfico de foco ganhou largura, sem incluir dados de exemplo.
+- **Cronômetros:** o cenário ocupa o quadro, mantém a proporção e fica ancorado no chão. Em Jogos, “Hora de relaxar” é só ilustração e texto; os atalhos de pausa e Hidratação continuam funcionando.
+- **Metas:** progresso, formulário e conquistas têm a mesma largura. Todas as conquistas já disponíveis ficam visíveis, inclusive as bloqueadas.
+- **Hidratação:** a gota enche a partir dos copos registrados e da meta opcional escolhida no PC. Registro, desfazer, lembretes e últimos sete dias usam o navegador. O lembrete não funciona com o PomBuddy fechado. Referências de produto: [WaterMinder](https://blog.waterminder.com/tips/20-features-that-will-make-you-fall-in-love-with-the-waterminder-app/) (preenchimento e histórico) e [HidrateSpark](https://hidratespark.com/pages/app) (progresso separado dos lembretes).
+- **Código:** o HTML legível fica na raiz; CSS, JavaScript e blocos de Música ficam em `src/`. `dist/index.html` continua sendo o arquivo montado para publicação. Verifique a montagem com `python3 scripts/build-html.py --check`.

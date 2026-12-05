@@ -1,0 +1,7 @@
+
+:is(#pomodoro,#games) .pb-room{height:var(--pb-available,calc(100dvh - 90px))!important;min-height:440px!important;max-height:none!important;display:grid!important;grid-template-rows:auto minmax(0,1fr) auto minmax(0,1fr);align-items:center;justify-items:center;gap:8px!important;padding:12px 18px 0!important;box-sizing:border-box!important}
+:is(#pomodoro,#games) .pb-room:before{background-size:100% 100%!important;background-position:center!important; background-image:var(--room)!important;}
+:is(#pomodoro,#games) .pb-room .pb-ring{width:min(31dvh,300px)!important;max-height:100%;aspect-ratio:1;align-self:center}
+:is(#pomodoro,#games) .pb-room .pb-room-art{width:min(650px,80%)!important;height:100%!important;max-height:none!important;min-height:0!important;margin:0!important;align-self:end;object-fit:contain!important;object-position:center bottom!important;padding-bottom:3%;box-sizing:border-box}
+:is(#pomodoro,#games) .pb-room .pb-room-panel{overflow:auto!important;max-height:85dvh!important}
+@media(max-width:800px){:is(#pomodoro,#games) .pb-room{min-height:380px!important;grid-template-rows:auto minmax(0,1fr) auto minmax(0,1.12fr);padding:8px 10px 0!important;gap:6px!important}:is(#pomodoro,#games) .pb-room:before{background-image:var(--room-mobile,var(--room))!important;background-size:100% 100%!important}:is(#pomodoro,#games) .pb-room .pb-ring{width:min(55vw,28dvh,240px)!important}:is(#pomodoro,#games) .pb-room .pb-room-art{width:90%!important;padding-bottom:5%}:is(#pomodoro,#games) .pb-room .pb-room-actions{margin:0!important}}

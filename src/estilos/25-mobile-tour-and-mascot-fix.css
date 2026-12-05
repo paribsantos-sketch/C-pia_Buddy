@@ -1,0 +1,29 @@
+
+/* Selected mascot now appears at the desk while Buddy prepares the routine. */
+#pbInterview .pb-character-wrap{position:relative;width:min(74vw,330px);height:clamp(165px,28vh,250px);display:flex;align-items:flex-end;justify-content:center;transform-origin:50% 85%}
+#pbInterview .pb-character-art{display:block;width:100%;height:100%;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 8px 7px #76502b24);animation:pbBuddyIdle 2.8s ease-in-out infinite}
+#pbInterview .pb-character-wrap.is-writing .pb-character-art{animation:pbBuddyWrite .5s ease-in-out infinite alternate}
+#pbInterview .pb-mini-laptop{position:absolute;right:5%;bottom:3px;width:65px;height:39px;border:3px solid #85532f;border-bottom-width:6px;border-radius:7px 7px 4px 4px;background:linear-gradient(145deg,#e8f0ef,#c5d8d2);color:#8a5b38;display:grid;place-items:center;font-size:20px;box-shadow:0 4px 0 #b88b63;opacity:0;transform:translateY(8px) scale(.8);transition:.3s}
+#pbInterview .pb-mini-laptop:after{content:"";position:absolute;width:77px;height:5px;bottom:-10px;left:-9px;border-radius:0 0 8px 8px;background:#a87950}
+#pbInterview .pb-mini-laptop i{position:absolute;width:20px;height:2px;background:#9eb9b1;top:10px;left:10px;box-shadow:0 6px #9eb9b1,0 12px #9eb9b1}
+#pbInterview .pb-character-wrap.is-writing .pb-mini-laptop{opacity:1;transform:translateY(0) scale(1)}
+@media(max-width:700px){
+ #buddyPanel{left:10px;right:10px;bottom:calc(82px + env(safe-area-inset-bottom));transform:none;width:auto;max-width:none;padding:11px 12px;border-radius:18px;max-height:42dvh;overflow:auto}
+ #buddyPanelTop{align-items:center;gap:9px}
+ #buddyPanel img{width:54px;height:54px}
+ #buddyPanel h2{font-size:15px;line-height:1.2}
+ #buddyPanel p{font-size:12px;line-height:1.35}
+ #buddyTourControls{display:grid;grid-template-columns:1fr auto;gap:8px;margin-top:9px}
+ #buddyTourControls>button{grid-column:1;grid-row:1;padding:8px 9px;min-height:40px;font-size:12px}
+ #buddyTourProgress{grid-column:1;grid-row:2;text-align:center}
+ #buddyTourControls>div{grid-column:2;grid-row:1 / span 2;display:flex;gap:6px}
+ #buddyTourControls>div button{min-width:40px;min-height:40px;padding:7px 9px;font-size:12px}
+ #buddyTourControls>div #buddyNext{white-space:nowrap}
+ #buddySpot{border-radius:12px;box-shadow:0 0 0 9999px rgba(28,16,12,.72),0 0 0 3px #ffd58f,0 0 16px 6px #ffbd63}
+}
+@media(max-width:390px){
+ #buddyPanel{bottom:calc(78px + env(safe-area-inset-bottom));padding:9px 10px;max-height:44dvh}
+ #buddyPanel img{width:46px;height:46px}
+ #buddyPanel p{font-size:11px}
+ #buddyTourControls>div button{min-width:36px;padding:6px}
+}

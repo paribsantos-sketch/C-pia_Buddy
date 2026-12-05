@@ -1,0 +1,4 @@
+
+.pb-pet-art{width:68px!important;height:68px!important;background:transparent!important;border-radius:0!important;overflow:visible!important}.pb-pet-art img{width:100%!important;height:100%!important;object-fit:contain!important;border-radius:0!important;filter:drop-shadow(0 3px 3px #593b2520)}
+.pb-pet{min-height:90px!important}.pb-pet-copy{min-width:0}#pomModeArt,.pb-character-art{object-fit:contain!important}
+@media(max-width:600px){.pb-pet-art{width:62px!important;height:62px!important}.pb-pet{min-height:82px!important}}
