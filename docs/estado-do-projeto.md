@@ -63,4 +63,4 @@
 
 ## Link do GitHub Pages
 
-A entrada do repositório encaminha para `dist/index.html`, onde ficam o HTML montado, o CSS, o JavaScript e as imagens usados pelo app. O HTML para estudar fica em `01-codigo/index.html` e não é a entrada publicada. O link salvo não muda.
+A entrada da raiz carrega o app de `dist/index.html`, sem sair do endereço salvo. Antes de iniciar, o [adaptador do GitHub Pages](../pages-storage.js) coloca os dados locais em um espaço de nomes próprio. O site publicado não importa dados da competição ou da prévia privada. O HTML para estudar fica em `01-codigo/index.html`.

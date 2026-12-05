@@ -5,16 +5,28 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Abrindo o PomBuddy Lab</title>
   <script>
-    const app = new URL('./dist/index.html', location.href);
-    app.search = location.search;
-    app.hash = location.hash;
-    location.replace(app.href);
+    (async () => {
+      const app = new URL('./dist/index.html', location.href);
+      const base = new URL('./', app);
+      try {
+        const options = {cache: 'no-cache', credentials: 'same-origin', redirect: 'error'};
+        const [response, protection] = await Promise.all([fetch(app, options),fetch(new URL('./pages-storage.js', location.href), options)]);
+        if (!response.ok || !protection.ok) throw Error('A publicação não respondeu.');
+        const [html, storage] = await Promise.all([response.text(), protection.text()]);
+        if (!/<head\s*>/i.test(html) || !html.includes('id="pbFlow"')) throw Error('Arquivo publicado inesperado.');
+        document.open();
+        document.write(html.replace(/<head\s*>/i, match =>
+          match + '<base href="' + base.href.replace(/&/g,'&amp;').replace(/"/g,'&quot;') + '">' +
+          '<script>' + storage.split('<' + '/script').join('<\\/script') + '<' + '/script>'));
+        document.close();
+      } catch {
+        const notice = document.getElementById('status');
+        if(notice)notice.textContent = 'O Lab não carregou. Atualize esta página para tentar de novo.';
+      }
+    })();
   </script>
 </head>
 <body>
-  <main>
-    <h1>PomBuddy Lab</h1>
-    <p>Se a página não abrir automaticamente, <a href="./dist/index.html">abra o aplicativo</a>.</p>
-  </main>
+  <main><h1>PomBuddy Lab</h1><p id="status" role="status">Carregando o aplicativo…</p></main>
 </body>
 </html>

@@ -25,7 +25,7 @@ O GitHub ordena a lista de arquivos por nome. Os prefixos `01` e `02` colocam o 
 
 ## Pra testar ou editar
 
-Abra o [PomBuddy Lab no GitHub Pages](https://paribsantos-sketch.github.io/C-pia_Buddy/) e escolha **Experimentar sem conta**. Os dados de demonstração ficam no navegador. Não use uma senha real.
+Abra o [PomBuddy Lab no GitHub Pages](https://paribsantos-sketch.github.io/C-pia_Buddy/) e escolha **Experimentar sem conta**. Os dados de demonstração ficam no navegador, em um espaço separado do original da competição. Não use dados pessoais no teste público.
 
 Edite `01-codigo/index.html`, `01-codigo/` ou `02-recursos/`. Rode `python3 scripts/build-publicacao.py` para atualizar `dist/` e `python3 scripts/build-publicacao.py --check` para conferir. Imagens históricas embutidas no HTML publicado são reaproveitadas na montagem; não apague `dist/index.html` antes de rodar. Os caminhos do app publicado não mudaram.
 
