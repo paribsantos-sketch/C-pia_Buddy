@@ -1,3 +1,4 @@
+@import url("./lab-timer-options.css");
 :root{--lab-paper:#fff8ee;--lab-text:#412819;--lab-edge:#e7c8ab;--lab-soft:#faead9;--lab-accent:#914719;--lab-on:#fff;--lab-shadow:#3f251e35}
 body:is(.dark,.dark-mode,[data-theme="dark"]),html[data-theme="dark"]{--lab-paper:#201a17;--lab-text:#fff1e2;--lab-edge:#754b34;--lab-soft:#30231d;--lab-accent:#ffb075;--lab-on:#23130a}
 .lab-home-actions,.lab-dock,.lab-context,.lab-shell,.lab-menu{font-family:inherit;color:var(--lab-text)}
@@ -286,4 +287,58 @@ body:has(#pbFlow:not([hidden])) .lab-menu,body:has(#pbInterview:not([hidden])) .
 @media(max-width:800px){
  body:has(#home.active) .app>header .pb-profile-entry>img{display:none!important}
  body:has(#home.active) .app>header .pb-profile-entry>svg{display:block;width:22px;height:22px;color:#5a321b}
+}
+
+/* Keep the original focus rooms; scale the timer and mascot inside the same viewport. */
+:is(#pomodoro,#games)>.pb-room.lab-focus-fit{
+ height:var(--lab-focus-height,calc(100dvh - 148px))!important;
+ min-height:248px!important;max-height:none!important;
+ grid-template-rows:auto var(--lab-ring-size,clamp(90px,24dvh,205px)) auto minmax(0,1fr)!important;
+ gap:clamp(3px,1dvh,10px)!important;
+}
+:is(#pomodoro,#games)>.pb-room.lab-focus-fit>.pb-ring{
+ width:var(--lab-ring-size,clamp(90px,24dvh,205px))!important;height:auto!important;
+ font-size:var(--lab-ring-size,180px);
+}
+:is(#pomodoro,#games)>.pb-room.lab-focus-fit .pb-ring .timer{
+ font-size:.265em!important;letter-spacing:-.03em!important;
+}
+#games>.pb-room.lab-focus-fit .pb-ring #gameClock{font-size:.198em!important}
+:is(#pomodoro,#games)>.pb-room.lab-focus-fit .pb-ring-caption,
+:is(#pomodoro,#games)>.pb-room.lab-focus-fit .pb-room-caption{font-size:clamp(10px,.083em,15px)!important;margin-top:clamp(2px,.04em,7px)!important}
+:is(#pomodoro,#games)>.pb-room.lab-focus-fit>.pb-room-actions{margin:0!important}
+:is(#pomodoro,#games)>.pb-room.lab-focus-fit>.pb-room-art{
+ width:min(630px,86%)!important;height:100%!important;min-height:0!important;max-height:100%!important;
+ box-sizing:border-box!important;display:block;object-fit:contain!important;object-position:center bottom!important;
+ margin:0!important;padding:0 0 clamp(8px,2dvh,21px)!important;
+ align-self:end!important;justify-self:center!important;transform:none!important;translate:none!important;
+}
+@media(max-width:800px){
+ body:has(:is(#pomodoro,#games).active) .app>header .headerbtn{display:none!important}
+ body:has(:is(#pomodoro,#games).active) main{padding:0!important;margin:0!important}
+ :is(#pomodoro,#games)>.pb-room.lab-focus-fit{
+  width:100%!important;border-radius:0!important;margin:0!important;padding:6px 10px 0!important;
+  background-image:var(--room-mobile,var(--room))!important;
+  background-size:100% 100%!important;background-position:center bottom!important;background-repeat:no-repeat!important;
+ }
+ :is(#pomodoro,#games)>.pb-room.lab-focus-fit::before,
+ :is(#pomodoro,#games)>.pb-room.lab-focus-fit::after{display:none!important;content:none!important}
+ :is(#pomodoro,#games)>.pb-room.lab-focus-fit>.pb-room-art{width:min(73%,370px)!important}
+ :is(#pomodoro,#games)>.pb-room.lab-focus-fit .pb-room-play{width:clamp(44px,7dvh,55px)!important;height:clamp(44px,7dvh,55px)!important}
+ :is(#pomodoro,#games)>.pb-room.lab-focus-fit .pb-room-reset{min-width:44px;min-height:44px}
+}
+:is(#pomodoro,#games)>.pb-room.lab-focus-fit .pb-room-play{display:grid;place-items:center;font-size:0!important}
+:is(#pomodoro,#games)>.pb-room.lab-focus-fit .pb-room-play::after{
+ content:"";display:block;width:0;height:0;border-top:8px solid transparent;border-bottom:8px solid transparent;border-left:13px solid currentColor;margin-left:3px;
+}
+:is(#pomodoro,#games)>.pb-room.lab-focus-fit .pb-room-play[aria-label="Pausar"]::after{
+ width:12px;height:14px;border:0;border-inline:4px solid currentColor;margin-left:0;
+}
+@media(max-width:800px) and (min-height:370px){
+ html:has(:is(#pomodoro,#games).active>.lab-focus-fit),body:has(:is(#pomodoro,#games).active>.lab-focus-fit){overflow:hidden!important;overscroll-behavior:none}
+}
+/* Games art has a shelf behind the clock: keep the digits readable over it. */
+#games>.pb-room.lab-focus-fit>.pb-ring>.pb-ring-center{
+ display:grid;place-content:center;min-width:0;width:81%;height:81%;
+ border-radius:50%;background:#fff0d8d9!important;padding:0;
 }

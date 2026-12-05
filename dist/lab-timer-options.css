@@ -1,0 +1,131 @@
+/* Options overlay; intentionally does not resize/reposition the timer scene. */
+:is(#pomodoro,#games) .pb-room > .pb-room-top > .v8-gear {
+ display:grid;
+ place-items:center;
+ justify-self:end;
+ width:44px;
+ height:44px;
+ padding:0;
+ border-radius:15px;
+ color:#58331e;
+ background:#fff4e6;
+ border:1px solid #d7a87f;
+ box-shadow:0 2px 3px #7e46182b;
+}
+:is(#pomodoro,#games) .pb-room > .pb-room-top > .v8-gear > svg {width:22px;height:22px}
+.lab-timer-options {
+ --opt-surface:#fff4e6;
+ --opt-paper:#fffaf3;
+ --opt-text:#482913;
+ --opt-muted:#694628;
+ --opt-border:#dfb993;
+ --opt-accent:#a94615;
+ --opt-on:#fff;
+ color:var(--opt-text);
+ background:var(--opt-surface);
+ border:1px solid var(--opt-border);
+ border-radius:22px;
+ box-sizing:border-box;
+ margin:auto 20px auto auto;
+ padding:0;
+ width:min(380px,calc(100vw - 36px));
+ max-width:none;
+ max-height:min(85dvh,720px);
+ box-shadow:0 16px 50px #391e2645;
+}
+body:is(.dark,.dark-mode,[data-pb-theme=dark],[data-theme=dark]) .lab-timer-options,html[data-theme=dark] .lab-timer-options {
+ --opt-surface:#2b211c;
+ --opt-paper:#352820;
+ --opt-text:#ffefe0;
+ --opt-muted:#efd3bf;
+ --opt-border:#906948;
+ --opt-accent:#efaa76;
+ --opt-on:#24150a;
+}
+.lab-timer-options:not([open]){display:none}
+.lab-timer-options[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto;overflow:hidden}
+.lab-timer-options::backdrop{background:#351e16a1}
+.lab-timer-options .lab-timer-options-head {
+ position:relative!important;
+ inset:auto!important;
+ width:auto!important;
+ height:auto!important;
+ margin:0!important;
+ padding:12px 16px 8px!important;
+ display:flex!important;
+ justify-content:space-between;
+ gap:8px;
+ align-items:center;
+ color:var(--opt-text)!important;
+ background:transparent!important;
+ border:0!important;
+ box-shadow:none!important;
+}
+.lab-timer-options-head h2{font-size:clamp(19px,5vw,23px);line-height:1.2;margin:0;color:inherit}
+.lab-timer-options .lab-timer-options-close{
+ display:grid;place-items:center;flex:none;width:44px;height:44px;
+ border:0;border-radius:10px;background:transparent;color:inherit;font-size:29px;line-height:1;padding:0;cursor:pointer;
+}
+.lab-timer-options .lab-timer-options-close:hover {background:var(--opt-paper)}
+.lab-timer-options-body {padding:0 16px 12px;overflow-y:auto;overscroll-behavior:contain;min-height:0}
+.lab-timer-options-choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(76px,1fr));gap:8px}
+.lab-timer-options .lab-timer-options-choice {
+ min-height:44px;padding:5px 8px;border-radius:13px;border:1px solid var(--opt-border);
+ font:inherit;font-size:14px;font-weight:750;background:var(--opt-paper);color:var(--opt-text);cursor:pointer;overflow-wrap:anywhere;
+}
+.lab-timer-options .lab-timer-options-choice[aria-pressed=true],
+.lab-timer-options .lab-timer-options-apply {background:var(--opt-accent);color:var(--opt-on);border-color:var(--opt-accent)}
+.lab-timer-options .lab-timer-options-more {
+ margin:12px 0 0;
+ border:1px solid var(--opt-border); border-radius:13px; background:var(--opt-paper);
+}
+.lab-timer-options .lab-timer-options-more > summary {
+ display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:42px;
+ padding:5px 10px;color:var(--opt-text);font-size:13px;font-weight:700;cursor:pointer;list-style:none;
+}
+.lab-timer-options-more > summary::-webkit-details-marker{display:none}
+.lab-timer-options .lab-timer-options-more > summary::after {content:"";width:7px;height:7px;flex:none;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin-right:3px}
+.lab-timer-options .lab-timer-options-more[open] > summary::after{transform:rotate(225deg)}
+.lab-timer-options .pb-room-panel.lab-timer-options-legacy {
+ position:static!important;inset:auto!important;transform:none!important;
+ width:auto!important;max-height:none!important;overflow:visible!important;
+ padding:0 10px 10px!important;margin:0!important;border:0!important;border-radius:0!important;
+ background:transparent!important;color:var(--opt-text)!important;box-shadow:none!important;
+}
+.lab-timer-options .pb-room-panel :is(.pb-panel-head,#pomIntervals),
+.lab-timer-options [hidden]{display:none!important}
+.lab-timer-options .lab-timer-options-legacy :is(input:not([type=checkbox]),select,.pb-custom-select>button,#floatToggle),
+.lab-timer-options .lab-timer-options-body > .card :is(input:not([type=checkbox]),select) {
+ background:var(--opt-paper)!important;color:var(--opt-text)!important;border:1px solid var(--opt-border)!important;max-width:100%;
+}
+.lab-timer-options .lab-timer-options-legacy input::placeholder {color:var(--opt-muted)!important}
+.lab-timer-options .lab-timer-options-legacy .pb-custom-menu {position:relative;inset:auto;border-color:var(--opt-border)}
+.lab-timer-options .lab-timer-options-legacy .pb-playlist-status {color:var(--opt-muted)!important}
+.lab-timer-options .lab-timer-options-legacy label {color:var(--opt-text)}
+.lab-timer-options .lab-timer-options-legacy .timer-footer {color:var(--opt-text)!important;border-color:var(--opt-border)!important}
+.lab-timer-options .lab-timer-options-reading-more {margin-bottom:12px}
+.lab-timer-options .lab-timer-options-reading-more > p {font-size:13px;margin:6px 0}
+.lab-timer-options .lab-timer-options-body > .card {
+ margin:0!important;padding:0!important;border:0!important;background:transparent!important;color:var(--opt-text)!important;
+}
+.lab-timer-options .lab-timer-options-body > .card > p {font-size:13px;color:var(--opt-muted)}
+.lab-timer-options .lab-timer-options-body > .card .pb-break-config {margin-top:0}
+.lab-timer-options .lab-timer-options-body > .card .pb-break-config > h3 {margin:0 0 5px}
+.lab-timer-options .lab-timer-options-body > .card .pb-break-config p {color:var(--opt-muted)}
+.lab-timer-options-footer{padding:0 16px 14px}
+.lab-timer-options .lab-timer-options-apply {
+ display:block;width:100%;min-height:46px;border:1px solid transparent;border-radius:13px;padding:8px 13px;
+ font:inherit;font-weight:800;cursor:pointer;
+}
+.lab-timer-options :is(button,input,summary,select):focus-visible {outline:2px solid var(--opt-accent);outline-offset:2px}
+@media(max-width:800px){
+ .lab-timer-options {
+  width:100%;max-width:none;max-height:min(83dvh,720px);margin:auto 0 0;
+  border-radius:22px 22px 0 0;border-bottom:0;padding-bottom:env(safe-area-inset-bottom);
+ }
+ .lab-timer-options .lab-timer-options-head {padding-top:20px!important}
+ .lab-timer-options .lab-timer-options-head::before {
+  content:"";position:absolute;top:8px;left:50%;transform:translateX(-50%);width:36px;height:4px;border-radius:4px;background:var(--opt-border);
+ }
+ .lab-timer-options .lab-timer-options-footer {padding-bottom:12px}
+}

@@ -123,8 +123,7 @@ function build(k,floating){
 }
 function open(k,trigger){lastTrigger=trigger;if(panelUI)panelUI.root.remove();panelUI=build(k,true);panelUI.root.id='labPanel';document.body.append(panelUI.root);get('button',panelUI.head)?.focus();}
 function contextAt(id,k){const s=$(id);if(!s)return;const line=el('div','lab-context');const b=btn('✦ Pedir ajuda à Buddy',()=>open(k||currentMode(),b));line.append(b);s.prepend(line);}
-contextAt('pomodoro');
-Object.entries(destinations).forEach(([s,k])=>contextAt(s,k));
+Object.entries(destinations).forEach(([s,k])=>{if(s!=='games')contextAt(s,k);});
 const buddy=$('buddy');if(buddy){const old=[...buddy.children];old.forEach(x=>x.hidden=true);buddy.append(build('general',false).root);}
 const icons={
  studies:'<path d="m2 9 10-5 10 5-10 5-10-5Zm4 2v5c3 3 9 3 12 0v-5M2 9v6"/>',
@@ -163,6 +162,43 @@ function toggleMore(open,restore=false){menu.hidden=!open;more.setAttribute('ari
 [['pomodoro','Pomodoro'],['studies','Estudos'],['work','Trabalho'],['games','Jogos'],['agenda','Agenda'],['goals','Metas'],['friends','Amigos'],['buddy','Buddy IA'],['settings','Configurações']].forEach(([s,name])=>menu.append(btn(name,()=>go(s))));
 const more=btn('',()=>toggleMore(menu.hidden),'lab-menu-open');more.append(homeIcon('menu'));more.setAttribute('aria-label','Mais telas');more.setAttribute('aria-expanded','false');more.setAttribute('aria-controls',menu.id);
 get('.app>header')?.prepend(more);document.body.append(dock,menu);
+// The existing room artwork and timer controls share the space above the dock.
+const focusRooms=[...document.querySelectorAll(':is(#pomodoro,#games)>.pb-room')];
+function fitFocusRooms(){
+ const vv=window.visualViewport;
+ const bottom=Math.min((vv?.offsetTop||0)+(vv?.height||innerHeight),dock.getClientRects().length?dock.getBoundingClientRect().top:innerHeight);
+ const phone=matchMedia('(max-width:800px)').matches;
+ for(const room of focusRooms){
+  if(!room.parentElement.classList.contains('active')||!room.getClientRects().length)continue;
+  const top=room.getBoundingClientRect().top+Math.max(0,window.scrollY);
+  const height=Math.max(248,Math.floor(bottom-top-(phone?0:10)));
+  room.style.setProperty('--lab-focus-height',height+'px');
+  room.style.setProperty('--lab-ring-size',Math.floor(Math.min(phone?205:260,(phone?0.40:0.37)*room.clientWidth,0.32*(height-36)))+'px');
+ }
+}
+// The menu can open Jogos even when the profile omits it from the other mode pickers.
+const gameModeSelect=get('#games .pb-room-top select');
+if(gameModeSelect){
+ const keepGameSelected=()=>{
+  if(![...gameModeSelect.options].some(o=>o.value==='jogos')){
+   gameModeSelect.append(new Option('Jogos','jogos'));
+   gameModeSelect.value='jogos';
+  }
+ };
+ new MutationObserver(keepGameSelected).observe(gameModeSelect,{childList:true});
+ keepGameSelected();
+}
+const focusFitObserver=new ResizeObserver(fitFocusRooms);
+for(const room of focusRooms){
+ room.classList.add('lab-focus-fit');
+ focusFitObserver.observe(room);
+}
+focusFitObserver.observe(dock);
+const appHeader=get('.app>header');if(appHeader)focusFitObserver.observe(appHeader);
+window.addEventListener('resize',fitFocusRooms,{passive:true});
+window.visualViewport?.addEventListener('resize',fitFocusRooms,{passive:true});
+window.addEventListener('pageshow',fitFocusRooms);
+
 const summary=get('#home .home-summary .stats');
 let focusValue,goalsValue;
 if(summary){
@@ -188,7 +224,7 @@ const agendaList=$('pbDesktopAgendaList');
 function compactAgenda(){for(const p of agendaList?.querySelectorAll(':scope > p')||[]){if(/^Nenhum compromisso/.test(p.textContent)&&p.textContent!=='Sem compromissos para hoje.')p.textContent='Sem compromissos para hoje.';}}
 if(agendaList){new MutationObserver(compactAgenda).observe(agendaList,{childList:true,subtree:true});compactAgenda();}
 const sync=()=>{let id=get('.screen.active')?.id;for(const b of dock.querySelectorAll('[data-lab-screen]')){if(b.dataset.labScreen===id)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');}syncHome();};
-const oldShow=window.show;window.show=function(id){closePanel(false);toggleMore(false);oldShow.call(this,id);sync();};
+const oldShow=window.show;window.show=function(id){closePanel(false);toggleMore(false);oldShow.call(this,id);sync();if(id==='pomodoro'||id==='games')requestAnimationFrame(fitFocusRooms);};
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){closePanel();if(!menu.hidden)toggleMore(false,true);}});
 document.addEventListener('click',e=>{if(!menu.hidden&&!menu.contains(e.target)&&!more.contains(e.target))toggleMore(false);});
 if(home){
@@ -369,4 +405,11 @@ sync();
   },phone.matches&&!nextIsEducation?160:570);
   replyWait=setTimeout(()=>{clearReply();if(scene===step&&step.isConnected)step.dataset.labPose='waiting';},1900);
  },true);
+})();
+
+// Load the progressively enhanced modal after the original timers and controls exist.
+(()=>{
+ const script=document.createElement('script');
+ script.src=new URL('lab-timer-options.js',document.currentScript.src).href;
+ document.head.append(script);
 })();
