@@ -152,6 +152,20 @@ sync();
 (()=>{
  const interview=document.getElementById('pbInterview'),body=document.getElementById('pbChatBody'),foot=document.getElementById('pbChatFoot');
  if(!interview||!body||!foot)return;
+ const shell=body.parentElement;
+ const question=document.createElement('section');
+ question.className='lab-question-panel';
+ const eyebrow=document.createElement('span');
+ eyebrow.className='lab-question-kicker';
+ eyebrow.textContent='SUA ROTINA';
+ const dialogue=document.createElement('div');
+ dialogue.className='lab-question-text';
+ dialogue.setAttribute('role','heading');dialogue.setAttribute('aria-level','2');
+ question.append(eyebrow,dialogue);question.hidden=true;foot.before(question);
+ const progress=document.getElementById('pbChatProgress');
+ const meter=document.createElement('div');meter.className='lab-question-meter';meter.setAttribute('aria-hidden','true');
+ meter.appendChild(document.createElement('i'));shell.querySelector('.pb-chat-head')?.append(meter);
+ const selected=()=>foot.querySelectorAll('[data-lab-selected]');
  const reduce=matchMedia('(prefers-reduced-motion: reduce)'),phone=matchMedia('(max-width:700px)');
  const sprites={
   capivara:['avatar-cap.png','home-cap-buddy.png','room-mobile-capivara-estudar.webp'],
@@ -159,11 +173,15 @@ sync();
   dinossauro:['avatar-dino.png','dino-laptop.png','room-mobile-dinossauro-estudar.webp']
  };
  let scene=null, speakEnd, replyWait, bypass=null;
- const clearReply=()=>{clearTimeout(replyWait);delete interview.dataset.labReply;};
+ const clearReply=()=>{clearTimeout(replyWait);delete interview.dataset.labReply;selected().forEach(b=>delete b.dataset.labSelected);};
  function speakFor(ms){if(!scene||interview.dataset.labReply)return;clearTimeout(speakEnd);scene.dataset.labPose=reduce.matches?'waiting':'speaking';speakEnd=setTimeout(()=>{if(scene&&!interview.dataset.labReply)scene.dataset.labPose='waiting';},ms);}
  function wire(){
   const stage=body.querySelector('.pb-character-stage');
-  if(!stage||stage===scene)return;
+  if(!stage){
+   if(scene&&!scene.isConnected){scene=null;dialogue.replaceChildren();question.hidden=true;delete shell.dataset.labLayout;clearReply();}
+   return;
+  }
+  if(stage===scene)return;
   const bubble=stage.querySelector('.pb-speech'),old=stage.querySelector('.pb-character-wrap');
   if(!bubble||!old)return;
   clearReply();clearTimeout(speakEnd);scene=stage;
@@ -172,13 +190,20 @@ sync();
   const [avatar,laptop,room]=sprites[key]||sprites.capivara;
   stage.dataset.labStage=key in sprites?key:'capivara';
   stage.style.setProperty('--lab-study-bg','url("'+room+'")');
-  stage.prepend(bubble);
+  const n=progress?.textContent.match(/(\d+)\s+de\s+(\d+)/);
+  if(n){eyebrow.textContent='SUA ROTINA  /  '+n[1]+' DE '+n[2];meter.style.setProperty('--lab-progress',Math.min(100,100*Number(n[1])/Number(n[2]))+'%');}
+  bubble.className='lab-question-copy';
+  bubble.removeAttribute('aria-live');dialogue.setAttribute('aria-live','polite');
+  dialogue.replaceChildren(bubble);question.hidden=false;shell.dataset.labLayout='scene';
+  body.scrollTop=0;foot.scrollTop=0;
   const pet=document.createElement('div');pet.className='lab-survey-pet';pet.setAttribute('aria-hidden','true');
   const face=new Image();face.src=avatar;face.alt='';face.className='lab-survey-face';
   const desk=new Image();desk.src=laptop;desk.alt='';desk.className='lab-survey-desk';
   const mouth=document.createElement('i');mouth.className='lab-survey-mouth';
   const keys=document.createElement('span');keys.className='lab-survey-keys';keys.textContent='⌨';
-  pet.append(face,desk,mouth,keys);
+  if(stage.dataset.labStage==='capivara'){
+   const pose=document.createElement('div');pose.className='lab-survey-fullbody';pet.append(pose);
+  }else pet.append(face,desk,mouth,keys);
   const caption=document.createElement('span');caption.className='lab-survey-status';caption.setAttribute('role','status');caption.textContent='Anotando sua resposta…';
   old.hidden=true;stage.append(pet,caption);stage.dataset.labPose='waiting';
   if(!phone.matches&&bubble.textContent){
@@ -208,12 +233,13 @@ sync();
   if(reduce.matches)return;
   e.preventDefault();e.stopImmediatePropagation();
   const step=scene;
-  interview.dataset.labReply='busy';step.dataset.labPose='typing';
+  const nextIsEducation=b.matches('.pb-option')&&progress?.textContent.trim().startsWith('1 de ');
+  interview.dataset.labReply='busy'; if(b.matches('.pb-option'))b.dataset.labSelected='true'; step.dataset.labPose='typing';
   setTimeout(()=>{
    if(interview.hidden||scene!==step||!b.isConnected){clearReply();return;}
    bypass=b;b.click();bypass=null;
    if(!b.isConnected&&scene===step){clearReply();step.dataset.labPose='waiting';}
-  },phone.matches?100:560);
+  },phone.matches&&!nextIsEducation?160:570);
   replyWait=setTimeout(()=>{clearReply();if(scene===step&&step.isConnected)step.dataset.labPose='waiting';},1900);
  },true);
 })();

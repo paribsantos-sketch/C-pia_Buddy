@@ -68,3 +68,81 @@ main{padding-bottom:80px!important}
 @keyframes lab-typing{from{transform:translateY(0)}to{transform:translateY(-3px)}}
 @keyframes lab-speech-in{from{opacity:0}to{opacity:1}}
 @media(prefers-reduced-motion:reduce){#pbInterview .lab-survey-pet *,#pbInterview .lab-survey-word{animation:none!important;transition:none!important}}
+
+/* Questionário compacto, sem balão: cena e formulário são áreas independentes. */
+#pbInterview .pb-chat-shell[data-lab-layout=scene]{--lab-q-ink:#48291d;--lab-q-accent:#814115;--lab-q-paper:#fff9ec;--lab-q-rule:#dfc2a1;background:#fbefdf!important}
+#pbInterview .pb-chat-shell[data-lab-layout=scene] .pb-chat-head{position:relative;flex-shrink:0;padding:12px clamp(14px,3vw,34px) 15px!important;background:#874314!important;color:#fffaf0!important;min-height:0!important}
+#pbInterview .pb-chat-shell[data-lab-layout=scene] .pb-chat-head :is(strong,small,span){color:#fff8eb!important}
+#pbInterview .pb-chat-shell[data-lab-layout=scene] .pb-chat-head strong{font-weight:850}
+#pbInterview .pb-chat-shell[data-lab-layout=scene] .pb-chat-head small{opacity:.93}
+#pbInterview .pb-chat-shell[data-lab-layout=scene] #pbChatProgress{background:#63300f!important;border:1px solid #ffdaa24f;border-radius:30px;padding:5px 9px;white-space:nowrap}
+#pbInterview .lab-question-meter{position:absolute;left:0;right:0;bottom:0;height:4px;background:#6f3515;pointer-events:none}
+#pbInterview .lab-question-meter i{display:block;height:100%;width:var(--lab-progress,9.1%);background:#ffc46f;transition:width .2s ease}
+#pbInterview .pb-chat-shell:not([data-lab-layout=scene]) .lab-question-meter,#pbInterview .lab-question-panel[hidden]{display:none!important}
+#pbInterview .lab-question-panel{min-width:0;color:var(--lab-q-ink);padding:0;margin:0}
+#pbInterview .lab-question-kicker{display:block;color:var(--lab-q-accent);font-size:.73rem;font-weight:850;letter-spacing:.095em;margin-bottom:6px}
+#pbInterview .lab-question-text{font-weight:800;font-size:clamp(1.12rem,1.35vw,1.52rem);line-height:1.35}
+#pbInterview .lab-question-copy{background:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;min-height:0!important;color:inherit!important;margin:0;padding:0!important;text-align:start!important}
+#pbInterview .lab-question-copy::before,#pbInterview .lab-question-copy::after{content:none!important;display:none!important}
+#pbInterview .pb-chat-shell[data-lab-layout=scene] .pb-chat-body{position:relative;padding:0!important;margin:0;align-self:stretch}
+#pbInterview .pb-chat-shell[data-lab-layout=scene] .pb-chat-body>.pb-bubble.user{display:none}
+#pbInterview .pb-chat-shell[data-lab-layout=scene] .pb-character-stage[data-lab-stage]{margin:0!important;max-width:none!important;justify-content:flex-end!important;border-radius:22px!important;background:linear-gradient(0deg,#49230d54,transparent 48%),var(--lab-study-bg) center 86%/cover no-repeat,#f3d6af;overflow:hidden;padding:10px 15px 0!important;gap:0!important}
+#pbInterview .pb-chat-shell[data-lab-layout=scene] .lab-survey-pet{width:clamp(120px,45vw,205px);height:auto;aspect-ratio:1.08;isolation:isolate}
+#pbInterview .lab-survey-fullbody{position:absolute;inset:0;--lab-pose-x:50%;background-image:url("./buddy-capivara-poses.webp");background-repeat:no-repeat;background-size:var(--lab-atlas-size,300% 100%);background-position:var(--lab-pose-x) var(--lab-pose-y,50%);filter:drop-shadow(0 6px 7px #48290f3e);transform-origin:50% 90%}
+#pbInterview [data-lab-pose=speaking] .lab-survey-fullbody{--lab-pose-x:0%;animation:lab-character-speak .42s steps(1,end) infinite}
+#pbInterview [data-lab-pose=typing] .lab-survey-fullbody{--lab-pose-x:100%;animation:lab-character-type .21s ease-in-out infinite alternate}
+#pbInterview .pb-chat-shell[data-lab-layout=scene] .lab-survey-status{display:block;align-self:stretch;width:calc(100% + 30px);margin:0 -15px;padding:6px 12px;background:#41230ecd;border-radius:0;color:#fff8e9;text-align:center;font-size:.76rem;line-height:1.22}
+#pbInterview .pb-chat-shell[data-lab-layout=scene] .pb-chat-foot{min-width:0;max-height:none!important;margin:0;background:none!important;border:0!important;padding:0!important}
+#pbInterview .pb-chat-shell[data-lab-layout=scene] .pb-answer-panel{margin:0!important;padding:0!important;background:none!important;border:0!important;box-shadow:none!important}
+#pbInterview .pb-chat-shell[data-lab-layout=scene] .pb-answer-label{margin:1px 0 8px;color:#754016;font-size:.8rem}
+#pbInterview .pb-chat-shell[data-lab-layout=scene] .pb-options{gap:8px!important}
+#pbInterview .pb-chat-shell[data-lab-layout=scene] .pb-option{border-color:var(--lab-q-rule)!important;background:#fffaf2!important;color:var(--lab-q-ink)!important;min-height:46px!important;white-space:normal}
+#pbInterview .pb-chat-shell[data-lab-layout=scene] .pb-option:is(:hover,[data-lab-selected]){background:#914b1c!important;color:#fff9ef!important;border-color:#914b1c!important}
+#pbInterview .pb-chat-shell[data-lab-layout=scene] :is(button,textarea,select):focus-visible{outline:3px solid #a2501e!important;outline-offset:2px}
+@keyframes lab-character-speak{0%,100%{background-position:0% var(--lab-pose-y,50%)}52%{background-position:50% var(--lab-pose-y,50%)}}
+@keyframes lab-character-type{from{transform:translateY(0)}to{transform:translateY(-2px)}}
+@media(min-width:850px) and (min-height:500px){
+ #pbInterview .pb-chat-shell[data-lab-layout=scene]{max-width:1420px!important;display:grid!important;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);grid-template-rows:auto auto minmax(0,1fr);column-gap:clamp(22px,4vw,62px);row-gap:15px;align-items:start;overflow:auto!important;padding-inline:clamp(25px,4vw,64px)!important;box-sizing:border-box}
+ #pbInterview .pb-chat-shell[data-lab-layout=scene] .pb-chat-head{grid-column:1/-1;margin-inline:calc(clamp(25px,4vw,64px) * -1)}
+ #pbInterview .pb-chat-shell[data-lab-layout=scene] .pb-chat-body{grid-area:2/1/4/2;align-self:start;overflow:visible;height:min(75dvh,690px)}
+ #pbInterview .pb-chat-shell[data-lab-layout=scene] .pb-character-stage[data-lab-stage]{height:100%;min-height:330px!important;background-position:center 80%;border-radius:25px!important}
+ #pbInterview .pb-chat-shell[data-lab-layout=scene] .lab-survey-pet{width:min(88%,38dvh,340px);margin-bottom:1.2dvh}
+ #pbInterview .lab-question-panel{grid-area:2/2/3/3;margin-top:clamp(19px,5dvh,58px)}
+ #pbInterview .pb-chat-shell[data-lab-layout=scene] .pb-chat-foot{grid-area:3/2/4/3;padding:0 3px 24px!important;max-height:100%!important}
+ #pbInterview .pb-chat-shell[data-lab-layout=scene] .pb-option{min-height:54px!important;font-size:.95rem!important}
+}
+@media(max-width:849px),(max-height:499px){
+ #pbInterview .pb-chat-shell[data-lab-layout=scene]{display:flex!important;flex-direction:column!important;gap:11px;overflow:auto!important;overscroll-behavior:contain;padding-bottom:calc(15px + env(safe-area-inset-bottom))!important}
+ #pbInterview .pb-chat-shell[data-lab-layout=scene] .pb-chat-head{position:sticky;top:0;z-index:3;padding-top:calc(10px + env(safe-area-inset-top))!important}
+ #pbInterview .pb-chat-shell[data-lab-layout=scene] .pb-chat-body{flex:0 0 auto;margin:0 12px;overflow:visible;height:clamp(155px,30dvh,285px)}
+ #pbInterview .pb-chat-shell[data-lab-layout=scene] .pb-character-stage[data-lab-stage]{height:100%;border-radius:17px!important}
+ #pbInterview .pb-chat-shell[data-lab-layout=scene] .lab-survey-pet{width:min(52vw,24dvh,188px)}
+ #pbInterview .lab-question-panel,#pbInterview .pb-chat-shell[data-lab-layout=scene] .pb-chat-foot{margin:0 14px}
+ #pbInterview .pb-chat-shell[data-lab-layout=scene] .pb-chat-foot{flex:none;overflow:visible}
+}
+@media(prefers-reduced-motion:reduce){#pbInterview :is(.lab-survey-fullbody,.lab-question-meter i){animation:none!important;transition:none!important}}
+#pbInterview .pb-chat-shell[data-lab-layout=scene] [data-lab-stage=capivara] .lab-survey-pet{aspect-ratio:1}
+#pbInterview .lab-survey-fullbody{background-size:300% auto}
+
+/* O diálogo legado limita a 560px no PC; o Lab precisa de espaço real para a cena. */
+#pbInterview:has(>.pb-chat-shell[data-lab-layout=scene]){padding:0!important;align-items:stretch!important;justify-content:center!important;overflow:hidden!important}
+#pbInterview#pbInterview>.pb-chat-shell[data-lab-layout=scene]{width:100%!important;max-height:100dvh!important;height:100dvh!important;border:0!important;border-radius:0!important}
+#pbInterview#pbInterview .pb-chat-shell[data-lab-layout=scene] .pb-character-stage[data-lab-stage]{display:flex!important;flex-direction:column!important;align-items:center!important;gap:0!important}
+#pbInterview .lab-survey-fullbody{clip-path:inset(0 7% 0 4%)}
+#pbInterview [data-lab-pose=typing] .lab-survey-fullbody{clip-path:inset(0 2.5% 0 3%)}
+#pbInterview .pb-chat-shell[data-lab-layout=scene] .pb-answer-area{display:flex!important;flex-direction:column!important;gap:10px!important}
+#pbInterview .pb-chat-shell[data-lab-layout=scene] .pb-answer-area textarea{width:100%!important;min-height:104px;box-sizing:border-box;border:1px solid var(--lab-q-rule)!important;border-radius:14px!important;padding:12px 14px!important;background:#fffaf2;color:var(--lab-q-ink);font:inherit}
+#pbInterview .pb-chat-shell[data-lab-layout=scene] .pb-answer-area button{width:100%!important;min-height:46px}
+@media(min-width:850px) and (min-height:500px){
+ #pbInterview#pbInterview>.pb-chat-shell[data-lab-layout=scene]{width:min(100%,1320px)!important;max-width:1320px!important}
+ #pbInterview .pb-chat-shell[data-lab-layout=scene] .pb-chat-body{height:min(76dvh,660px);min-height:370px}
+ #pbInterview .pb-chat-shell[data-lab-layout=scene] .pb-character-stage[data-lab-stage]{background-position:center 84%}
+ #pbInterview .pb-chat-shell[data-lab-layout=scene] .lab-survey-pet{width:min(75%,43dvh,360px);margin-bottom:clamp(12px,5dvh,58px)}
+}
+#pbInterview .lab-question-copy{min-height:1.35em!important}
+#pbInterview .lab-question-copy:empty::after{content:"Preparando a próxima pergunta…"!important;display:inline!important;color:#75491f;font-weight:650}
+html:has(#pbInterview:not([hidden]) .pb-chat-shell[data-lab-layout=scene]),body:has(#pbInterview:not([hidden]) .pb-chat-shell[data-lab-layout=scene]){overflow:hidden!important}
+@media(min-width:345px) and (max-width:849px){
+ #pbInterview#pbInterview .pb-chat-shell[data-lab-layout=scene] .pb-options{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ #pbInterview .pb-chat-shell[data-lab-layout=scene] .pb-option{font-size:.82rem!important;padding-inline:9px!important}
+}
