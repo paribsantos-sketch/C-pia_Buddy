@@ -1,8 +1,11 @@
 # Música e sons
 
-A tela de Música não foi redesenhada na rodada de PC. O botão duplicado Início sai do topo no computador, sem mexer na tela ou no player.
+| Quero entender… | Onde olhar |
+| --- | --- |
+| Estrutura da tela | [index.html](../index.html), busque `id="music"` |
+| Player e listas | [JavaScript base](../01-codigo/javascript/original/04-app-core.js), busque `pbAudio`, `currentPlaylist` ou `playlist(` |
+| Abas, cenários e estilos da tela | [Blocos de Música](../01-codigo/musica/) |
+| Preferências e volume | [settings-functional.js](../01-codigo/javascript/lab/settings-functional.js) |
+| Arquivos de áudio | [Foco](../02-recursos/audio/foco/), [Energia](../02-recursos/audio/energia/), [Relaxar](../02-recursos/audio/relaxar/), [Ambiente](../02-recursos/audio/ambiente/) |
 
-- Player e listas: [index.html](../dist/index.html). Para localizar, busque `id="music"`, `pbAudio`, `currentPlaylist` ou `playlist(`.
-- Preferências e volume: [settings-functional.js](../dist/settings-functional.js).
-- Faixas no diretório publicado: [foco](../dist/foco-1.opus), [energia](../dist/energia-1.opus), [relaxar](../dist/relax-5.opus). Os arquivos da mesma lista têm o mesmo prefixo. Abra [dist/](../dist/) e use o nome para buscar os demais.
-- Os arquivos de áudio herdados ficaram nos mesmos caminhos para não quebrar o player ou o cache. A pasta [desktop](../dist/desktop/) é para código de interface de PC, não para mídia.
+A reorganização não mudou as faixas nem o funcionamento do player. A montagem mantém os nomes e caminhos que o navegador já usa.

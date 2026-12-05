@@ -1,0 +1,1666 @@
+{
+  "Fundamentos da Educação": {
+    "summary": [
+      "A educação envolve práticas sociais de transmissão, produção e crítica de conhecimentos.",
+      "A escola organiza intencionalmente a aprendizagem por meio de tempos, conteúdos e relações pedagógicas.",
+      "O acesso à escola não assegura sozinho participação ou aprendizagem, que dependem também das condições de ensino."
+    ],
+    "exercises": [
+      [
+        "Toda aprendizagem acontece na escola?",
+        "Não. Família, comunidade e meios de comunicação também ensinam; a escola diferencia-se pela intencionalidade pedagógica formal."
+      ],
+      [
+        "Por que matrícula e inclusão não são equivalentes?",
+        "A matrícula dá acesso; a inclusão exige oportunidades para participar e aprender."
+      ],
+      [
+        "Dê um exemplo de relação entre escola e sociedade.",
+        "A escolha dos conteúdos de história revela quais experiências a sociedade decidiu valorizar."
+      ]
+    ],
+    "review": [
+      "Compare educação formal e aprendizagem cotidiana.",
+      "Analise uma barreira de participação em uma escola fictícia.",
+      "Proponha uma resposta pedagógica à barreira."
+    ]
+  },
+  "Didática": {
+    "summary": [
+      "O objetivo de aprendizagem descreve o que se espera que o estudante consiga demonstrar.",
+      "A estratégia de ensino cria condições para praticar, e a avaliação recolhe evidências do objetivo.",
+      "Um bom feedback indica a lacuna e um próximo passo verificável."
+    ],
+    "exercises": [
+      [
+        "Qual objetivo é mais verificável: entender mapas ou localizar três pontos em um mapa?",
+        "Localizar três pontos, pois define uma ação observável."
+      ],
+      [
+        "Uma aula de debate pode ser avaliada só por presença?",
+        "Presença não demonstra a qualidade da argumentação; um critério de uso de evidências seria mais alinhado."
+      ],
+      [
+        "Reescreva “precisa melhorar” como feedback.",
+        "“Inclua uma evidência do texto para sustentar sua conclusão” orienta uma ação concreta."
+      ]
+    ],
+    "review": [
+      "Escreva um objetivo com verbo observável.",
+      "Crie uma atividade que permita praticá-lo.",
+      "Liste duas evidências que indicariam aprendizagem."
+    ]
+  },
+  "Psicologia da Educação": {
+    "summary": [
+      "Conhecimentos prévios influenciam a interpretação de uma atividade nova.",
+      "Apoios temporários podem ser retirados conforme a autonomia do estudante aumenta.",
+      "Praticar recuperar uma ideia da memória ajuda a diagnosticar lacunas que a releitura pode esconder."
+    ],
+    "exercises": [
+      [
+        "Como verificar o que a turma já sabe antes de uma unidade?",
+        "Peça uma explicação breve ou resolução de exemplo, sem depender só de uma autoavaliação."
+      ],
+      [
+        "Por que o apoio temporário não deve durar para sempre?",
+        "Ao reduzi-lo, o estudante passa a demonstrar se consegue realizar a tarefa com autonomia."
+      ],
+      [
+        "Por que reler e explicar sem consultar são diferentes?",
+        "Reconhecer o texto é mais fácil; explicar de memória testa a recuperação ativa do conteúdo."
+      ]
+    ],
+    "review": [
+      "Anote hipóteses sobre conhecimentos prévios.",
+      "Modele uma tarefa e depois retire um apoio de cada vez.",
+      "Faça duas perguntas de recuperação no fim da aula."
+    ]
+  },
+  "Alfabetização e Letramento": {
+    "summary": [
+      "Alfabetização inclui aprender a relacionar grafemas e sons e reconhecer princípios do sistema de escrita.",
+      "Letramento envolve usar leitura e escrita em situações com propósito e público.",
+      "As duas dimensões podem avançar juntas com textos significativos e estudo explícito do sistema de escrita."
+    ],
+    "exercises": [
+      [
+        "Decodificar palavras basta para compreender um bilhete?",
+        "Não. É necessário também reconhecer propósito, destinatário e sentido."
+      ],
+      [
+        "Um anúncio de feira pode trabalhar as duas dimensões?",
+        "Sim. A turma pode identificar padrões sonoros e interpretar quando e onde o evento acontecerá."
+      ],
+      [
+        "Por que planejar um destinatário para uma carta?",
+        "O destinatário orienta linguagem, informações e formato, dando propósito social à escrita."
+      ]
+    ],
+    "review": [
+      "Escolha um texto curto de uso cotidiano.",
+      "Identifique um padrão da escrita para explorar.",
+      "Planeje uma leitura e produção com público realista."
+    ]
+  },
+  "Educação Inclusiva": {
+    "summary": [
+      "Barreiras podem estar nos materiais, nas atitudes, no ambiente ou na forma de avaliar.",
+      "Oferecer mais de uma forma de acessar um conteúdo pode manter o mesmo objetivo de aprendizagem.",
+      "Uma adaptação deve ser avaliada pela participação e autonomia que torna possíveis."
+    ],
+    "exercises": [
+      [
+        "Uma imagem sem descrição cria qual barreira?",
+        "Barreira de acesso à informação para quem não consegue obter seu conteúdo visual."
+      ],
+      [
+        "Dar áudio e texto exige mudar o objetivo de interpretar uma narrativa?",
+        "Não. Muda a via de acesso, mas o objetivo de interpretação pode ser mantido."
+      ],
+      [
+        "Por que ouvir o estudante ajuda a decidir uma adaptação?",
+        "Ele vivencia a barreira e pode indicar se o apoio realmente funciona."
+      ]
+    ],
+    "review": [
+      "Inspecione um material por possíveis barreiras.",
+      "Planeje dois caminhos para o mesmo objetivo.",
+      "Defina uma evidência de participação e aprendizagem."
+    ]
+  },
+  "Currículo e Avaliação": {
+    "summary": [
+      "Currículo organiza experiências, conteúdos, objetivos e perspectivas selecionadas para o ensino.",
+      "Avaliação diagnóstica identifica condições iniciais, formativa orienta o percurso e somativa sintetiza resultados.",
+      "Critérios explícitos ajudam a comparar evidências com o objetivo, não estudantes entre si."
+    ],
+    "exercises": [
+      [
+        "O que diferencia avaliação formativa de somativa?",
+        "A formativa usa evidências para ajustar a aprendizagem durante o percurso; a somativa sintetiza resultados."
+      ],
+      [
+        "Uma prova única mede todos os objetivos?",
+        "Não. O formato precisa fornecer evidência para cada objetivo relevante."
+      ],
+      [
+        "Por que compartilhar critérios antes da atividade?",
+        "Para que o aluno saiba o que será observado e possa revisar o próprio trabalho."
+      ]
+    ],
+    "review": [
+      "Relacione um objetivo a um conteúdo curricular.",
+      "Crie um diagnóstico curto e uma atividade formativa.",
+      "Escreva dois critérios observáveis de avaliação."
+    ]
+  },
+  "Teoria da Administração": {
+    "summary": [
+      "O planejamento define objetivos e caminhos, enquanto a organização distribui recursos e responsabilidades.",
+      "A direção coordena o trabalho e o controle compara resultados com o planejado.",
+      "A visão sistêmica examina a organização como partes interdependentes influenciadas pelo ambiente."
+    ],
+    "exercises": [
+      [
+        "Qual função define a meta mensal de uma equipe?",
+        "Planejamento, pois escolhe o resultado pretendido."
+      ],
+      [
+        "Verificar atrasos e corrigir o processo é qual função?",
+        "Controle, porque compara o realizado com a meta e gera ajustes."
+      ],
+      [
+        "Por que o atraso de compras pode afetar vendas?",
+        "As etapas são interdependentes: sem insumos, o estoque e o atendimento podem cair."
+      ]
+    ],
+    "review": [
+      "Mapeie as quatro funções em uma empresa fictícia.",
+      "Desenhe a ligação entre compras, produção e vendas.",
+      "Crie um indicador comparável à meta."
+    ]
+  },
+  "Contabilidade": {
+    "summary": [
+      "Ativo é um recurso econômico controlado, enquanto passivo representa obrigação presente.",
+      "Patrimônio líquido é a diferença entre ativos e passivos.",
+      "Um fato contábil pode afetar mais de uma conta sem alterar o valor total do patrimônio líquido."
+    ],
+    "exercises": [
+      [
+        "Ativo de R$ 900 e passivo de R$ 350 resultam em quanto de patrimônio líquido?",
+        "R$ 550, pela diferença entre R$ 900 e R$ 350."
+      ],
+      [
+        "Comprar estoque à vista aumenta o total do ativo?",
+        "Não necessariamente: aumenta estoque e reduz caixa na mesma quantia."
+      ],
+      [
+        "Por que receita e entrada de dinheiro não são sempre simultâneas?",
+        "Uma venda a prazo pode gerar receita antes que o cliente pague."
+      ]
+    ],
+    "review": [
+      "Liste três ativos e três passivos fictícios.",
+      "Monte um pequeno balanço com a equação patrimonial.",
+      "Simule a compra de estoque à vista e depois a prazo."
+    ]
+  },
+  "Economia": {
+    "summary": [
+      "Escassez exige escolhas; custo de oportunidade é a melhor alternativa abandonada.",
+      "Demanda e oferta relacionam quantidades a preços sob condições dadas.",
+      "Mudanças de renda, custos ou preferências podem deslocar as curvas, diferentemente de uma mudança no preço do próprio bem."
+    ],
+    "exercises": [
+      [
+        "Escolher trabalhar no sábado em vez de fazer um curso tem qual custo de oportunidade?",
+        "O benefício do curso, se essa for a melhor alternativa abandonada."
+      ],
+      [
+        "Se o custo de produção cair, o que pode ocorrer com a oferta?",
+        "A oferta pode aumentar a cada preço, mantendo os demais fatores constantes."
+      ],
+      [
+        "Uma alta no preço do próprio café geralmente desloca sua demanda?",
+        "Não por si só; com os outros fatores constantes, produz movimento ao longo da curva."
+      ]
+    ],
+    "review": [
+      "Classifique exemplos de escolhas com escassez.",
+      "Desenhe oferta e demanda com um equilíbrio.",
+      "Separe mudança de preço de deslocamento de curva."
+    ]
+  },
+  "Marketing": {
+    "summary": [
+      "Segmentar é agrupar públicos com características relevantes, e definir público-alvo é escolher a quem servir.",
+      "Posicionamento descreve como se quer ser percebido em comparação às alternativas.",
+      "Produto, preço, distribuição e promoção formam decisões complementares."
+    ],
+    "exercises": [
+      [
+        "O que diferencia segmentação e posicionamento?",
+        "Segmentação divide o mercado; posicionamento define a percepção desejada em um público."
+      ],
+      [
+        "Vender pela internet envolve principalmente qual P?",
+        "Praça ou distribuição, pois determina onde e como a oferta chega ao cliente."
+      ],
+      [
+        "Qual risco há em anunciar preço baixo e entregar um produto difícil de adquirir?",
+        "A promoção e o preço atraem, mas a distribuição pode impedir o acesso."
+      ]
+    ],
+    "review": [
+      "Descreva dois segmentos para um produto fictício.",
+      "Escreva uma proposta de valor para um segmento.",
+      "Teste a coerência entre produto, preço, praça e promoção."
+    ]
+  },
+  "Gestão de Pessoas": {
+    "summary": [
+      "Descrever competências e responsabilidades ajuda a selecionar, integrar e desenvolver pessoas.",
+      "Feedback útil se baseia em comportamento observado e combina expectativa e próximo passo.",
+      "Metas de equipe precisam de critérios coerentes, acompanhamento e espaço para diálogo."
+    ],
+    "exercises": [
+      [
+        "Qual relato é mais útil: “você é desorganizado” ou “dois prazos não foram registrados”?",
+        "O segundo, porque descreve fatos que podem ser discutidos e corrigidos."
+      ],
+      [
+        "Por que documentar critérios antes de selecionar candidatos?",
+        "Facilita comparar evidências pertinentes ao cargo de maneira consistente."
+      ],
+      [
+        "Dê um exemplo de indicador de aprendizagem em treinamento.",
+        "Resolver corretamente uma tarefa de simulação indica desempenho, além da frequência."
+      ]
+    ],
+    "review": [
+      "Monte uma descrição de cargo fictícia.",
+      "Escreva um feedback baseado em um fato.",
+      "Crie um indicador de aprendizagem e um acompanhamento."
+    ]
+  },
+  "Finanças": {
+    "summary": [
+      "Fluxo de caixa acompanha entradas e saídas nas datas em que ocorrem.",
+      "Juros compostos são calculados sobre o saldo que inclui juros de períodos anteriores.",
+      "Liquidez diz respeito à possibilidade de cumprir compromissos de curto prazo ou converter ativos em dinheiro."
+    ],
+    "exercises": [
+      [
+        "Uma venda a prazo aumenta o caixa no momento da venda?",
+        "Não, a entrada de caixa ocorre no recebimento."
+      ],
+      [
+        "R$ 100 a 10% ao período capitalizados por dois períodos viram quanto?",
+        "R$ 121: 100 × 1,10 × 1,10."
+      ],
+      [
+        "Uma empresa lucrativa pode ter falta de caixa?",
+        "Sim. Pagar despesas antes de receber vendas pode gerar descasamento temporário."
+      ]
+    ],
+    "review": [
+      "Monte um fluxo de caixa de três datas.",
+      "Calcule juros compostos em dois períodos.",
+      "Identifique um descasamento em um exemplo fictício."
+    ]
+  },
+  "Introdução ao Direito": {
+    "summary": [
+      "Normas jurídicas estruturam direitos, deveres e competências em determinada ordem jurídica.",
+      "Noções de validade, vigência e eficácia distinguem pertencimento ao sistema, incidência temporal e produção de efeitos.",
+      "A interpretação considera texto, contexto e coerência com o sistema, não apenas a leitura isolada de uma palavra."
+    ],
+    "exercises": [
+      [
+        "Por que vigência e eficácia não são sinônimos?",
+        "Uma norma pode estar em vigor e ainda depender de condições para produzir certos efeitos."
+      ],
+      [
+        "O que significa hierarquia normativa?",
+        "Normas inferiores devem respeitar as superiores na ordem jurídica."
+      ],
+      [
+        "Por que comparar duas interpretações de um mesmo dispositivo?",
+        "Para examinar quais argumentos são mais coerentes com texto, contexto e finalidade."
+      ]
+    ],
+    "review": [
+      "Crie uma linha do tempo fictícia de publicação e vigência.",
+      "Monte um esquema de hierarquia normativa.",
+      "Compare duas interpretações de uma regra fictícia."
+    ]
+  },
+  "Direito Constitucional": {
+    "summary": [
+      "Uma Constituição estrutura o Estado, distribui competências e protege direitos fundamentais.",
+      "Separação de poderes distribui funções e admite mecanismos de controle recíproco.",
+      "Controle de constitucionalidade examina compatibilidade entre atos normativos e a Constituição."
+    ],
+    "exercises": [
+      [
+        "Por que separar poderes não significa que não se controlam mutuamente?",
+        "Freios e contrapesos existem justamente para limitar a concentração de poder."
+      ],
+      [
+        "O controle de constitucionalidade compara o ato com qual parâmetro?",
+        "Com a Constituição, conforme as regras aplicáveis ao tipo de controle."
+      ],
+      [
+        "Direitos fundamentais dizem respeito só à estrutura dos poderes?",
+        "Não. Também protegem posições e garantias das pessoas."
+      ]
+    ],
+    "review": [
+      "Desenhe a relação entre poderes e controles.",
+      "Distinga organização do Estado de direitos fundamentais.",
+      "Identifique o parâmetro constitucional em uma hipótese fictícia."
+    ]
+  },
+  "Direito Civil": {
+    "summary": [
+      "Direito civil trata de relações privadas, incluindo pessoas, bens, obrigações e negócios jurídicos.",
+      "A obrigação envolve uma prestação que uma parte pode exigir de outra.",
+      "Responsabilidade civil e responsabilidade penal têm finalidades distintas e podem coexistir."
+    ],
+    "exercises": [
+      [
+        "O que diferencia obrigação de direito sobre uma coisa?",
+        "A obrigação vincula pessoas em torno de uma prestação; um direito real incide sobre a coisa nos termos do sistema jurídico."
+      ],
+      [
+        "Venda a prazo demonstra qual obrigação do comprador?",
+        "A obrigação de pagar no momento ajustado."
+      ],
+      [
+        "Uma consequência civil é sempre penal ao mesmo tempo?",
+        "Não. Uma consequência reparatória civil não implica, por si só, infração penal."
+      ]
+    ],
+    "review": [
+      "Identifique credor e devedor em dois exemplos fictícios.",
+      "Separe pessoas, bens e prestações em um contrato escolar fictício.",
+      "Compare finalidade reparatória e punitiva sem analisar casos reais."
+    ]
+  },
+  "Direito Penal": {
+    "summary": [
+      "O princípio da legalidade exige base legal prévia para definir crime e pena.",
+      "A análise introdutória distingue tipicidade, ilicitude e culpabilidade.",
+      "Presunção de inocência é garantia processual e não equivale a concluir de antemão que um fato não ocorreu."
+    ],
+    "exercises": [
+      [
+        "O que se examina na tipicidade?",
+        "Se a conduta corresponde aos elementos da descrição legal do tipo."
+      ],
+      [
+        "Ilicitude e culpabilidade são a mesma pergunta?",
+        "Não. Ilicitude examina contrariedade ao direito; culpabilidade considera a reprovação pessoal nas condições exigidas."
+      ],
+      [
+        "Por que não basta uma reprovação moral para classificar crime?",
+        "É necessária previsão legal e a análise dos elementos jurídicos pertinentes."
+      ]
+    ],
+    "review": [
+      "Monte um quadro com três etapas da análise conceitual.",
+      "Diferencie reprovação moral e tipificação.",
+      "Revise a função da presunção de inocência."
+    ]
+  },
+  "Direito Administrativo": {
+    "summary": [
+      "A atividade administrativa busca atender finalidades públicas dentro das competências e limites jurídicos.",
+      "Ato vinculado tem elementos definidos por norma, enquanto discricionariedade admite escolha dentro de limites legais.",
+      "Motivação indica os fatos e fundamentos da decisão, permitindo seu controle."
+    ],
+    "exercises": [
+      [
+        "Discricionariedade permite ignorar a finalidade prevista?",
+        "Não. A escolha é limitada pela finalidade pública e pelas normas aplicáveis."
+      ],
+      [
+        "O que diferencia motivo de motivação?",
+        "Motivo são os pressupostos de fato e de direito; motivação é sua explicitação."
+      ],
+      [
+        "Por que a impessoalidade é relevante?",
+        "Para que decisões públicas sigam critérios pertinentes, não favoritismo ou promoção pessoal."
+      ]
+    ],
+    "review": [
+      "Contraste um ato vinculado e um discricionário fictícios.",
+      "Identifique fato, fundamento e finalidade em uma decisão simulada.",
+      "Revise princípios por meio de um mapa conceitual."
+    ]
+  },
+  "Processo Civil": {
+    "summary": [
+      "O processo é um método institucional de resolver controvérsias com garantias de participação.",
+      "Contraditório envolve conhecimento e possibilidade de influenciar a decisão, não apenas comunicação formal.",
+      "Provas ajudam a esclarecer fatos; recursos são instrumentos de impugnação dentro das regras processuais."
+    ],
+    "exercises": [
+      [
+        "Qual diferença entre prova e recurso?",
+        "Prova esclarece fatos; recurso busca revisão ou alteração de uma decisão, conforme o regime aplicável."
+      ],
+      [
+        "Dar ciência sem chance de manifestação satisfaz plenamente o contraditório?",
+        "Não; deve haver oportunidade efetiva de participação, observadas as regras do caso."
+      ],
+      [
+        "Por que separar fatos controvertidos de fundamentos jurídicos?",
+        "Cada tipo exige análise distinta: evidência para fatos e argumentação normativa para fundamentos."
+      ]
+    ],
+    "review": [
+      "Desenhe fases de uma controvérsia fictícia.",
+      "Classifique quatro elementos como alegação, prova ou decisão.",
+      "Mostre onde as partes podem se manifestar."
+    ]
+  },
+  "Redação Jornalística": {
+    "summary": [
+      "O lide apresenta ao leitor os elementos mais relevantes do fato sem exigir uma fórmula rígida.",
+      "Na pirâmide invertida, o essencial vem antes do contexto e dos detalhes secundários.",
+      "Dados e declarações devem ser atribuídos de modo que o leitor identifique sua origem."
+    ],
+    "exercises": [
+      [
+        "Qual deve ser a primeira informação numa notícia sobre a abertura de uma biblioteca?",
+        "O fato essencial, com dados pertinentes como local e data; detalhes de cerimônia entram depois."
+      ],
+      [
+        "Por que “especialistas dizem” é uma atribuição fraca?",
+        "Não permite identificar as fontes ou verificar se são competentes no assunto."
+      ],
+      [
+        "É correto inserir uma avaliação pessoal no texto informativo como se fosse fato?",
+        "Não; se a avaliação for relevante, atribua-a e separe-a do que é verificável."
+      ]
+    ],
+    "review": [
+      "Escreva um lide para um evento fictício.",
+      "Reordene cinco fatos por importância.",
+      "Marque origens de dados e citações."
+    ]
+  },
+  "Teorias da Comunicação": {
+    "summary": [
+      "O modelo de transmissão descreve elementos como emissor, mensagem, canal e receptor.",
+      "Abordagens culturais examinam como contexto e repertório produzem leituras distintas da mesma mensagem.",
+      "Enquadramento envolve selecionar aspectos de um tema e dar-lhes saliência."
+    ],
+    "exercises": [
+      [
+        "O que pode ser ruído numa aula por vídeo?",
+        "Uma falha de áudio que dificulta a recepção da mensagem."
+      ],
+      [
+        "Por que duas pessoas podem interpretar o mesmo anúncio de formas diferentes?",
+        "Elas mobilizam repertórios, experiências e contextos distintos."
+      ],
+      [
+        "Dois títulos enfatizam aspectos diferentes do mesmo fato. Que conceito ajuda a explicar isso?",
+        "Enquadramento, porque cada título destaca um aspecto e torna outros menos salientes."
+      ]
+    ],
+    "review": [
+      "Mapeie canal e ruído numa situação cotidiana.",
+      "Compare duas leituras da mesma mensagem.",
+      "Reescreva uma manchete fictícia com outro enquadramento."
+    ]
+  },
+  "Fotojornalismo": {
+    "summary": [
+      "A fotografia jornalística documenta acontecimentos, mas enquadramento e momento alteram o que se destaca.",
+      "Legenda fornece contexto verificável, como identificação, local e data.",
+      "Edição não deve adicionar ou retirar elementos que alterem a compreensão factual da cena."
+    ],
+    "exercises": [
+      [
+        "Por que uma imagem recortada pode mudar o sentido da notícia?",
+        "Pode excluir pessoas, acontecimentos ou elementos de contexto importantes."
+      ],
+      [
+        "O que não deve faltar numa legenda de foto documental?",
+        "A informação necessária para reconhecer a cena, como quem aparece, onde e quando, conforme verificação."
+      ],
+      [
+        "Remover digitalmente uma pessoa presente numa cena documental é neutro?",
+        "Não; altera o registro e pode enganar o público."
+      ]
+    ],
+    "review": [
+      "Analise limites de dois enquadramentos fictícios.",
+      "Escreva uma legenda apenas com fatos verificados.",
+      "Separe ajustes técnicos de manipulações de conteúdo."
+    ]
+  },
+  "Ética": {
+    "summary": [
+      "A ética avalia razões para agir e distingue princípios, consequências e responsabilidades.",
+      "Conflitos de interesse devem ser identificados porque podem afetar, ou parecer afetar, a independência.",
+      "Transparência e correção de erros fortalecem a confiança em decisões e publicações."
+    ],
+    "exercises": [
+      [
+        "Por que aceitar um benefício de uma fonte pode ser problemático?",
+        "Pode comprometer ou aparentar comprometer a independência da apuração."
+      ],
+      [
+        "Qual diferença entre explicar e justificar uma ação?",
+        "Explicar descreve causas ou motivos; justificar oferece razões normativas para considerá-la defensável."
+      ],
+      [
+        "Se uma reportagem publica um número errado, ocultar o erro resolve?",
+        "Não. Corrigir com transparência permite ao público entender o que mudou."
+      ]
+    ],
+    "review": [
+      "Escreva um dilema editorial fictício.",
+      "Identifique interessados, danos e conflitos.",
+      "Compare duas soluções e justifique a mais responsável."
+    ]
+  },
+  "Jornalismo Digital": {
+    "summary": [
+      "Publicação digital permite combinar texto, links, áudio, imagem e atualização contínua.",
+      "Verificação deve preceder a divulgação mesmo quando a distribuição é rápida.",
+      "Links para fontes e notas de atualização ajudam o público a conferir a informação e sua evolução."
+    ],
+    "exercises": [
+      [
+        "Velocidade substitui verificação?",
+        "Não. Publicar rapidamente não torna uma afirmação mais confiável."
+      ],
+      [
+        "Qual diferença faz citar o documento original num link?",
+        "Permite conferir contexto, dados e responsabilidades da fonte primária."
+      ],
+      [
+        "Como corrigir número incorreto numa notícia on-line?",
+        "Atualize o número e registre a correção de modo transparente."
+      ]
+    ],
+    "review": [
+      "Escolha o melhor formato para três informações diferentes.",
+      "Monte uma lista de checagem antes da publicação.",
+      "Escreva uma nota breve de atualização."
+    ]
+  },
+  "Reportagem": {
+    "summary": [
+      "Apuração combina fontes documentais, entrevistas e observação relevante.",
+      "Independência entre fontes importa porque duas pessoas podem repetir a mesma origem.",
+      "Ouvir pessoas citadas criticamente ajuda a confrontar versões e verificar fatos."
+    ],
+    "exercises": [
+      [
+        "Duas postagens repetem a mesma nota. São duas confirmações independentes?",
+        "Não. Ambas dependem da mesma fonte original."
+      ],
+      [
+        "Por que perguntas abertas ajudam numa entrevista?",
+        "Permitem explicações e detalhes que respostas de “sim” ou “não” podem esconder."
+      ],
+      [
+        "Qual a utilidade de registrar o que ainda falta verificar?",
+        "Evita apresentar hipóteses ou informações incompletas como fatos confirmados."
+      ]
+    ],
+    "review": [
+      "Formule uma pergunta de investigação.",
+      "Planeje três fontes com papéis distintos.",
+      "Separe em uma pauta fatos confirmados, perguntas e lacunas."
+    ]
+  },
+  "Fundamentos do Design": {
+    "summary": [
+      "Hierarquia visual organiza a ordem de leitura por contraste, escala e posição.",
+      "Alinhamento, proximidade e repetição ajudam a comunicar a relação entre elementos.",
+      "Um projeto de design deve responder a um objetivo e ser testado com o público pretendido."
+    ],
+    "exercises": [
+      [
+        "Qual princípio aproxima visualmente um título do texto correspondente?",
+        "Proximidade, pois a pequena distância comunica agrupamento."
+      ],
+      [
+        "Aumentar todos os textos cria hierarquia?",
+        "Não. Hierarquia depende da diferença relativa de destaque."
+      ],
+      [
+        "O que se investiga ao testar um cartaz com seu público?",
+        "Se a mensagem principal e a ação esperada são entendidas sem explicação adicional."
+      ]
+    ],
+    "review": [
+      "Identifique o objetivo antes de desenhar.",
+      "Agrupe o conteúdo com uma grade simples.",
+      "Teste os primeiros cinco segundos de leitura."
+    ]
+  },
+  "Tipografia": {
+    "summary": [
+      "Altura-x, peso, largura e espaçamento afetam leitura e ritmo tipográfico.",
+      "Entrelinha regula a densidade vertical e ajuda a acompanhar a linha seguinte.",
+      "Uma escala tipográfica cria poucos tamanhos recorrentes e torna a hierarquia consistente."
+    ],
+    "exercises": [
+      [
+        "O que é entrelinha?",
+        "A distância vertical entre linhas de texto, geralmente medida a partir das linhas de base."
+      ],
+      [
+        "Por que espaçamento exagerado prejudica um parágrafo longo?",
+        "Pode fragmentar as palavras ou afastar visualmente as linhas que deveriam ser lidas em sequência."
+      ],
+      [
+        "Qual vantagem de usar poucos tamanhos recorrentes?",
+        "Leitores reconhecem mais facilmente títulos, corpo e notas por sua consistência."
+      ]
+    ],
+    "review": [
+      "Compare duas fontes na mesma largura de coluna.",
+      "Ajuste peso e entrelinha em um parágrafo.",
+      "Defina três tamanhos para título, texto e legenda."
+    ]
+  },
+  "Teoria das Cores": {
+    "summary": [
+      "Matiz identifica a família cromática; saturação descreve intensidade e valor descreve luminosidade relativa.",
+      "Combinações cromáticas têm funções expressivas, mas não substituem contraste legível.",
+      "Interfaces não devem depender só de cor para comunicar um estado importante."
+    ],
+    "exercises": [
+      [
+        "Dois elementos têm o mesmo matiz e luminosidades distintas. São visualmente idênticos?",
+        "Não. O valor relativo cria diferença perceptível mesmo com matiz igual."
+      ],
+      [
+        "Como melhorar um formulário que indica erro apenas em vermelho?",
+        "Acrescente texto explicativo e um indicador que não dependa da cor."
+      ],
+      [
+        "Por que testar uma composição em escala de cinza?",
+        "Ajuda a perceber se a hierarquia depende apenas do matiz ou se há contraste de luminosidade."
+      ]
+    ],
+    "review": [
+      "Monte uma paleta com papéis definidos.",
+      "Compare sua hierarquia em cinza.",
+      "Acrescente sinais não cromáticos a estados críticos."
+    ]
+  },
+  "Design Digital": {
+    "summary": [
+      "Interfaces digitais precisam acomodar tamanhos de tela e modos de interação distintos.",
+      "Consistência entre componentes reduz a necessidade de reaprender controles.",
+      "Sistemas de design documentam padrões, estados e acessibilidade além da aparência."
+    ],
+    "exercises": [
+      [
+        "Copiar uma tela de desktop para um celular garante responsividade?",
+        "Não. É preciso reorganizar conteúdo e controles para o novo espaço e contexto."
+      ],
+      [
+        "Que estados um botão deve considerar?",
+        "Além do padrão, foco, acionamento, indisponibilidade e outros estados pertinentes."
+      ],
+      [
+        "Como um sistema de design ajuda na manutenção?",
+        "Centraliza regras e componentes reutilizáveis, reduzindo divergências."
+      ]
+    ],
+    "review": [
+      "Liste os estados de um componente real.",
+      "Esboce os layouts estreito e largo.",
+      "Teste foco e uso por teclado."
+    ]
+  },
+  "Identidade Visual": {
+    "summary": [
+      "Identidade visual combina sistema de marca, cores, tipografia e grafismos, não apenas logotipo.",
+      "Variações de assinatura preservam reconhecimento em espaços e fundos distintos.",
+      "Um guia de aplicação reduz incoerências ao definir o que pode e o que deve mudar."
+    ],
+    "exercises": [
+      [
+        "Por que preparar uma versão monocromática de um logotipo?",
+        "Para manter reconhecimento em situações sem acesso às cores da marca."
+      ],
+      [
+        "O que é área de proteção?",
+        "Uma margem mínima livre de elementos que evita competição visual próxima ao logotipo."
+      ],
+      [
+        "É coerente usar elementos iguais em todas as peças sem adaptar escala?",
+        "Nem sempre; coerência pede regras comuns, mas a aplicação deve respeitar formato e legibilidade."
+      ]
+    ],
+    "review": [
+      "Crie três aplicações em formatos distintos.",
+      "Compare assinatura principal e monocromática.",
+      "Documente uma regra de escala e margem."
+    ]
+  },
+  "UX/UI": {
+    "summary": [
+      "UX trata da experiência ao cumprir uma tarefa; UI estrutura controles, textos e elementos visuais da interface.",
+      "Um fluxo deve prever caminhos principais, cancelamento e recuperação de erros.",
+      "Teste de usabilidade observa ações concretas sem orientar indevidamente o participante."
+    ],
+    "exercises": [
+      [
+        "O que um teste mostra melhor que perguntar apenas se a tela é bonita?",
+        "Mostra onde uma pessoa encontra dificuldades reais ao realizar uma tarefa."
+      ],
+      [
+        "Como melhorar uma mensagem que só diz “Erro”?",
+        "Informe o que aconteceu e uma ação útil, sem culpar ou confundir a pessoa."
+      ],
+      [
+        "O que diferencia wireframe e interface final?",
+        "Wireframe foca estrutura e fluxo; a interface final acrescenta acabamento e estados definidos."
+      ]
+    ],
+    "review": [
+      "Mapeie um fluxo curto com sucesso e falha.",
+      "Desenhe um protótipo de baixa fidelidade.",
+      "Observe um teste sem explicar previamente onde clicar."
+    ]
+  },
+  "Matemática Financeira": {
+    "summary": [
+      "Taxas e prazos devem estar expressos na mesma unidade antes de realizar cálculos.",
+      "Juros simples crescem a partir do principal; juros compostos incidem sobre o saldo acumulado.",
+      "Valor presente e valor futuro comparam quantias em datas distintas por uma taxa."
+    ],
+    "exercises": [
+      [
+        "R$ 200 a 5% ao mês por dois meses em juros simples viram quanto?",
+        "R$ 220: 200 × (1 + 0,05 × 2)."
+      ],
+      [
+        "O mesmo valor em juros compostos vira quanto?",
+        "R$ 220,50: 200 × 1,05²."
+      ],
+      [
+        "Uma taxa mensal pode ser usada diretamente com número de anos?",
+        "Não. É preciso compatibilizar a unidade da taxa com o número de períodos."
+      ]
+    ],
+    "review": [
+      "Trace uma linha do tempo com unidades coerentes.",
+      "Compare fórmulas simples e compostas.",
+      "Resolva o mesmo problema com duas taxas."
+    ]
+  },
+  "Direito Tributário": {
+    "summary": [
+      "Tributos são prestações instituídas e exigidas segundo normas jurídicas; não funcionam como sanção por ato ilícito.",
+      "Competência tributária é a atribuição normativa para instituir tributos, distinta de tarefas de arrecadação.",
+      "Hipótese de incidência descreve situação abstrata, e fato gerador indica sua ocorrência nos termos legais."
+    ],
+    "exercises": [
+      [
+        "Multa e tributo têm a mesma natureza?",
+        "Não. A multa sanciona uma infração; o tributo não é sanção por ilícito."
+      ],
+      [
+        "Qual é a diferença entre a situação descrita na lei e a situação ocorrida?",
+        "A hipótese é abstrata; a ocorrência da situação prevista pode configurar fato gerador."
+      ],
+      [
+        "Por que competência e arrecadação não são sinônimos?",
+        "Instituir tributo e executar sua cobrança são funções distintas."
+      ]
+    ],
+    "review": [
+      "Separe norma abstrata e evento concreto em exemplo fictício.",
+      "Compare instituição e arrecadação.",
+      "Revise a diferença conceitual entre tributo e penalidade."
+    ]
+  },
+  "Auditoria": {
+    "summary": [
+      "Auditoria reúne evidências suficientes e apropriadas para fundamentar suas conclusões.",
+      "Risco de distorção e relevância orientam natureza, momento e alcance dos testes.",
+      "Amostragem reduz o volume a examinar, mas não elimina o risco de não detectar problemas."
+    ],
+    "exercises": [
+      [
+        "Somente perguntar ao gerente valida um saldo?",
+        "Em geral não; a declaração pode precisar de confirmação documental ou outra evidência."
+      ],
+      [
+        "Crie um exemplo de teste para existência de estoque.",
+        "Comparar itens observados em contagem física com registros é um teste possível."
+      ],
+      [
+        "Auditar uma amostra garante que não exista erro fora dela?",
+        "Não. A conclusão depende do desenho do teste e permanece sujeita a risco."
+      ]
+    ],
+    "review": [
+      "Identifique uma afirmação financeira simulada.",
+      "Escolha duas fontes independentes de evidência.",
+      "Descreva uma limitação do teste."
+    ]
+  },
+  "Controladoria": {
+    "summary": [
+      "A controladoria integra informações de desempenho, planejamento e controle para apoiar decisões.",
+      "Orçamentos representam um plano; análise de variações compara realizado e previsto.",
+      "Indicadores precisam de definição, fonte, frequência e interpretação claras."
+    ],
+    "exercises": [
+      [
+        "Gastar menos do que o orçamento é sempre bom?",
+        "Não. Pode refletir eficiência, atraso ou não execução da atividade planejada."
+      ],
+      [
+        "Qual risco de acompanhar apenas receita?",
+        "Ignorar custos, margens ou recebimentos pode esconder problemas."
+      ],
+      [
+        "O que torna um indicador comparável mês a mês?",
+        "Manter fórmula, escopo, fonte e frequência consistentes ou explicar mudanças."
+      ]
+    ],
+    "review": [
+      "Monte um orçamento simples.",
+      "Calcule uma variação em reais e em percentual.",
+      "Proponha um indicador e documente sua definição."
+    ]
+  },
+  "Custos": {
+    "summary": [
+      "Custos diretos podem ser atribuídos a um objeto de custo com rastreamento viável.",
+      "Custos fixos e variáveis se classificam pela resposta ao nível de atividade dentro de um intervalo.",
+      "Margem de contribuição é receita menos custos e despesas variáveis relevantes."
+    ],
+    "exercises": [
+      [
+        "Qual diferença entre direto e variável?",
+        "Direto fala de rastreabilidade; variável fala de comportamento conforme o volume."
+      ],
+      [
+        "Venda de R$ 80 e gasto variável de R$ 50 geram qual contribuição unitária?",
+        "R$ 30 antes dos gastos fixos."
+      ],
+      [
+        "Se aluguel mensal independe do volume na faixa observada, como classificá-lo nesse critério?",
+        "Como fixo, já que o valor total não acompanha o volume nessa faixa."
+      ]
+    ],
+    "review": [
+      "Classifique exemplos pelos dois critérios.",
+      "Calcule a contribuição de dois produtos.",
+      "Explique por que o horizonte de análise importa."
+    ]
+  },
+  "Empreendedorismo": {
+    "summary": [
+      "Uma proposta de valor deve enfrentar um problema observado em um público específico.",
+      "Hipóteses sobre clientes e disposição a pagar podem ser testadas antes de construir a solução completa.",
+      "Indicadores de uso e retenção ajudam a distinguir interesse inicial de valor recorrente."
+    ],
+    "exercises": [
+      [
+        "Entrevistar possíveis clientes já prova que pagarão?",
+        "Não. Entrevistas investigam problemas; pagamentos ou compromissos semelhantes testam disposição concreta."
+      ],
+      [
+        "Por que construir um protótipo simples antes do produto inteiro?",
+        "Para testar uma hipótese importante com menos custo e esforço."
+      ],
+      [
+        "Qual evidência é mais forte para recorrência: mil cliques iniciais ou retorno espontâneo de usuários?",
+        "Retorno espontâneo indica que parte deles encontrou motivo para voltar."
+      ]
+    ],
+    "review": [
+      "Descreva problema, público e proposta.",
+      "Formule uma hipótese falsificável.",
+      "Planeje um teste e o critério de sucesso."
+    ]
+  },
+  "Processos Administrativos": {
+    "summary": [
+      "Processos transformam entradas em resultados por uma sequência de atividades.",
+      "Mapear responsáveis, decisões e transferências ajuda a detectar gargalos.",
+      "Indicadores de tempo, erro e retrabalho permitem verificar se uma melhoria funcionou."
+    ],
+    "exercises": [
+      [
+        "Quais elementos não podem faltar num mapa de processo básico?",
+        "Entradas, atividades, responsáveis, decisões relevantes e saídas."
+      ],
+      [
+        "O que caracteriza um gargalo?",
+        "Uma etapa cuja capacidade restringe o fluxo total ou concentra esperas."
+      ],
+      [
+        "Por que registrar a situação anterior a uma mudança?",
+        "A linha de base permite avaliar o efeito observado após o ajuste."
+      ]
+    ],
+    "review": [
+      "Desenhe um fluxo de atendimento fictício.",
+      "Marque esperas e transferências.",
+      "Defina uma medição antes e depois da melhoria."
+    ]
+  },
+  "Gestão de Estoques": {
+    "summary": [
+      "O ponto de reposição combina a demanda esperada durante a entrega com uma reserva, quando aplicável.",
+      "Estoque de segurança amortece variações de demanda ou prazo.",
+      "Classificação ABC ajuda a priorizar controle segundo participação no valor de consumo."
+    ],
+    "exercises": [
+      [
+        "Demanda média de 4 unidades/dia, prazo de 3 dias e reserva de 5 indicam qual ponto de reposição?",
+        "17 unidades: 4 × 3 + 5."
+      ],
+      [
+        "Mais estoque de segurança não tem desvantagens?",
+        "Tem: eleva estoques e custos de manutenção, mesmo reduzindo risco de falta."
+      ],
+      [
+        "Qual item costuma merecer acompanhamento mais rigoroso na curva ABC?",
+        "Um item A, por concentrar parcela relevante do valor analisado."
+      ]
+    ],
+    "review": [
+      "Calcule ponto de reposição para dois produtos.",
+      "Compare cobertura na demanda normal e alta.",
+      "Classifique uma lista pelo valor anual de consumo."
+    ]
+  },
+  "Transporte e Distribuição": {
+    "summary": [
+      "Escolher um modal exige considerar prazo, custo, capacidade e características da carga.",
+      "Rotas e entregas precisam acomodar janelas de atendimento e restrições de veículos.",
+      "A taxa de entregas no prazo é útil quando interpretada com custo e qualidade."
+    ],
+    "exercises": [
+      [
+        "O modal mais barato por tonelada é sempre a melhor opção?",
+        "Não. Urgência, disponibilidade e exigências da carga podem mudar a decisão."
+      ],
+      [
+        "Qual restrição uma janela das 10h às 12h impõe?",
+        "A entrega deve ocorrer nesse período, o que condiciona a ordem da rota."
+      ],
+      [
+        "Quais dados ajudam a investigar entregas atrasadas?",
+        "Horários programados e reais, rotas, ocorrências e janelas combinadas."
+      ]
+    ],
+    "review": [
+      "Compare duas alternativas de distribuição.",
+      "Desenhe uma rota com três janelas.",
+      "Calcule a proporção de entregas no prazo."
+    ]
+  },
+  "Cadeia de Suprimentos": {
+    "summary": [
+      "Cadeias de suprimentos conectam fornecedores, operações, distribuidores e clientes.",
+      "Os fluxos envolvem mercadorias, informações e dinheiro, com interdependência entre elos.",
+      "O efeito chicote é a ampliação da variabilidade dos pedidos em direção a elos mais distantes do consumidor."
+    ],
+    "exercises": [
+      [
+        "Por que compartilhar dados de vendas com fornecedores ajuda?",
+        "Reduz a dependência de pedidos isolados e melhora a leitura da demanda real."
+      ],
+      [
+        "Um aumento de pedidos é sempre aumento no consumo final?",
+        "Não. Pode resultar de formação de estoques, lotes ou mudança de previsão."
+      ],
+      [
+        "Por que uma ruptura em um fornecedor pode alcançar o varejo?",
+        "Um elo depende de insumos, estoques e alternativas produzidos por outros elos."
+      ]
+    ],
+    "review": [
+      "Mapeie quatro elos de um produto fictício.",
+      "Indique os sentidos de cada fluxo.",
+      "Proponha uma maneira de atenuar a amplificação de pedidos."
+    ]
+  },
+  "Armazenagem": {
+    "summary": [
+      "Armazenagem envolve recebimento, endereçamento, guarda, separação e expedição.",
+      "Posicionar itens de alta movimentação em locais acessíveis pode reduzir deslocamentos.",
+      "Acuracidade decorre da correspondência entre quantidade física e registro."
+    ],
+    "exercises": [
+      [
+        "Em que etapa uma conferência detecta divergência na chegada?",
+        "No recebimento, antes de dar entrada definitiva e guardar a carga."
+      ],
+      [
+        "Por que endereçar posições em vez de confiar na memória?",
+        "Permite localizar mercadorias com consistência, inclusive por operadores diferentes."
+      ],
+      [
+        "Como investigar diferença entre estoque físico e registrado?",
+        "Confira movimentos, locais, contagens e registros para localizar a origem da divergência."
+      ]
+    ],
+    "review": [
+      "Desenhe um fluxo de recebimento a expedição.",
+      "Escolha posições para itens com giros diferentes.",
+      "Crie uma rotina de contagem e conferência."
+    ]
+  },
+  "Custos Logísticos": {
+    "summary": [
+      "O custo logístico total inclui, conforme a operação, transporte, armazenagem, estoques, embalagem e processamento.",
+      "Uma economia em um elo pode gerar despesa maior em outro.",
+      "Comparar cenários requer considerar o serviço resultante, não só o menor preço de uma etapa."
+    ],
+    "exercises": [
+      [
+        "Trocar transporte rápido por lento reduz sempre o custo total?",
+        "Não. Pode elevar estoque em trânsito, risco de falta ou custo de atraso."
+      ],
+      [
+        "Por que calcular custo por pedido pode ajudar?",
+        "Permite comparar operações de volumes diferentes, mantendo escopo e qualidade comparáveis."
+      ],
+      [
+        "Qual custo pode crescer ao aumentar muito os lotes de compra?",
+        "O custo de manter estoques pode subir pelo maior saldo médio."
+      ]
+    ],
+    "review": [
+      "Liste componentes de um pedido fictício.",
+      "Calcule custo total de dois cenários.",
+      "Compare também prazos e nível de serviço."
+    ]
+  },
+  "Planejamento Logístico": {
+    "summary": [
+      "Planejamento logístico equilibra demanda, capacidade, estoque e rede de distribuição.",
+      "Planos táticos dimensionam recursos; planos operacionais organizam rotas e atividades de curto prazo.",
+      "Construir cenários prepara decisões para variações de demanda e disponibilidade."
+    ],
+    "exercises": [
+      [
+        "Escalar motoristas para amanhã é decisão tática ou operacional?",
+        "Operacional, porque distribui recursos já disponíveis em horizonte curto."
+      ],
+      [
+        "O que é um cenário de pico de demanda?",
+        "Uma hipótese em que o volume cresce e testa se a capacidade atende o serviço desejado."
+      ],
+      [
+        "Que informação deve acompanhar um prazo de entrega proposto?",
+        "Capacidade, restrições, premissas relevantes e nível de serviço esperado."
+      ]
+    ],
+    "review": [
+      "Faça uma previsão simples de três semanas.",
+      "Compare demanda e capacidade em dois cenários.",
+      "Liste medidas se o pico exceder a capacidade."
+    ]
+  },
+  "Comportamento do Consumidor": {
+    "summary": [
+      "Uma compra pode envolver reconhecimento da necessidade, busca, comparação, escolha e experiência posterior.",
+      "Pessoas tomam decisões sob influência de contexto social, orçamento, hábitos e disponibilidade.",
+      "Intenção declarada e comportamento observado são dados distintos."
+    ],
+    "exercises": [
+      [
+        "Por que dizer “eu compraria” não garante uma compra?",
+        "Preço, conveniência e alternativas reais podem influenciar a decisão final."
+      ],
+      [
+        "Que etapa corresponde a ler avaliações antes de decidir?",
+        "Busca de informação ou avaliação de alternativas."
+      ],
+      [
+        "Qual pergunta ajuda a investigar hábito em vez de intenção?",
+        "“Conte como você fez sua última compra desse produto” pede um episódio concreto."
+      ]
+    ],
+    "review": [
+      "Mapeie a compra fictícia de um produto.",
+      "Separe evidência comportamental de intenção.",
+      "Identifique um ponto de atrito na jornada."
+    ]
+  },
+  "Marketing Digital": {
+    "summary": [
+      "Canais digitais devem ser escolhidos em função de público, objetivo e recursos.",
+      "Conversão é a ação relevante definida antes da campanha, não necessariamente uma venda.",
+      "Métricas de alcance, cliques e conversões informam etapas diferentes e não se substituem."
+    ],
+    "exercises": [
+      [
+        "Qual diferença entre clique e conversão?",
+        "Clique é uma interação; conversão é o resultado específico definido como objetivo."
+      ],
+      [
+        "Taxa de conversão de 15 ações em 300 visitas é quanto?",
+        "5%, calculados por 15 ÷ 300 × 100."
+      ],
+      [
+        "Por que comparar campanhas com objetivos diferentes pelo mesmo indicador pode confundir?",
+        "O indicador pode favorecer uma etapa que não é o objetivo de uma das campanhas."
+      ]
+    ],
+    "review": [
+      "Escolha objetivo e canal de exemplo.",
+      "Defina evento de conversão e denominador.",
+      "Compare resultados sem confundir alcance e ação final."
+    ]
+  },
+  "Pesquisa de Mercado": {
+    "summary": [
+      "Pesquisa exploratória ajuda a entender perguntas e hipóteses iniciais.",
+      "Entrevistas oferecem profundidade, enquanto questionários bem desenhados permitem observar padrões em uma amostra.",
+      "Resultados podem sofrer viés de seleção, formulação de perguntas e não resposta."
+    ],
+    "exercises": [
+      [
+        "Perguntar só a amigos representa o mercado inteiro?",
+        "Não. Seleção por conveniência pode não refletir os demais públicos."
+      ],
+      [
+        "O que há de problemático em “Você concorda com nosso ótimo atendimento”?",
+        "O termo “ótimo” induz a resposta."
+      ],
+      [
+        "Quando uma entrevista é útil antes de montar um questionário?",
+        "Quando é preciso entender como as pessoas descrevem o problema e quais alternativas existem."
+      ]
+    ],
+    "review": [
+      "Defina uma pergunta de pesquisa.",
+      "Reescreva perguntas enviesadas.",
+      "Liste as limitações de sua estratégia de amostragem."
+    ]
+  },
+  "Comunicação": {
+    "summary": [
+      "A mesma informação pode precisar de formatos diferentes conforme o público e o objetivo.",
+      "Um pedido claro apresenta ação, responsável e prazo quando relevantes.",
+      "Escuta ativa inclui confirmar entendimento, não apenas permanecer em silêncio."
+    ],
+    "exercises": [
+      [
+        "Como melhorar “Cuide disso logo”?",
+        "Especifique a tarefa, o responsável e o horário ou prazo esperados."
+      ],
+      [
+        "Quando texto escrito pode ser melhor que uma conversa?",
+        "Quando é importante registrar instruções, decisões ou prazos para consulta posterior."
+      ],
+      [
+        "Dê um exemplo de checagem de entendimento.",
+        "Repetir com suas palavras a ação combinada e perguntar se faltou algo."
+      ]
+    ],
+    "review": [
+      "Defina público e objetivo de uma mensagem.",
+      "Reescreva um pedido ambíguo.",
+      "Crie uma checagem de entendimento."
+    ]
+  },
+  "Vendas": {
+    "summary": [
+      "Venda consultiva começa por investigar a necessidade antes de propor uma solução.",
+      "Objeções podem revelar dúvidas sobre adequação, preço ou risco.",
+      "O acompanhamento após a compra ajuda a identificar se a promessa foi cumprida."
+    ],
+    "exercises": [
+      [
+        "Por que apresentar todos os recursos antes de ouvir o cliente pode falhar?",
+        "Os recursos oferecidos podem não resolver o problema principal dele."
+      ],
+      [
+        "Qual resposta ajuda quando o cliente diz “tá caro”?",
+        "Investigar o que está sendo comparado e qual parte do valor ainda não está clara, sem pressionar."
+      ],
+      [
+        "Qual indicador ajuda a achar uma etapa problemática no funil?",
+        "A proporção que passa de cada etapa à seguinte."
+      ]
+    ],
+    "review": [
+      "Crie três perguntas de diagnóstico.",
+      "Planeje uma demonstração focada na necessidade.",
+      "Compare conversões entre etapas."
+    ]
+  },
+  "Escrituração Contábil": {
+    "summary": [
+      "Escrituração registra fatos contábeis em ordem e com documentação de suporte.",
+      "Nas partidas dobradas, a soma dos débitos equivale à dos créditos em cada lançamento.",
+      "Débito e crédito indicam lados do registro, não significam sempre aumento ou diminuição."
+    ],
+    "exercises": [
+      [
+        "Uma compra à vista de mercadoria pode ser registrada como quê?",
+        "Débito em Estoques e crédito em Caixa, em um exemplo introdutório sem tributos."
+      ],
+      [
+        "Todo débito reduz o saldo de uma conta?",
+        "Não. O efeito depende da natureza de cada conta."
+      ],
+      [
+        "O que verificar se os débitos e créditos não somam o mesmo valor?",
+        "Revise valores, contas e registros em busca de omissões ou lançamentos inconsistentes."
+      ]
+    ],
+    "review": [
+      "Classifique as contas pela natureza.",
+      "Registre três operações por partidas dobradas.",
+      "Consolide saldos em um balancete fictício."
+    ]
+  },
+  "Rotinas Contábeis": {
+    "summary": [
+      "Rotinas contábeis incluem receber documentos, classificar fatos, registrar movimentos e conciliar saldos.",
+      "Conciliação compara registros internos com outras evidências para explicar diferenças.",
+      "Fechamento organiza a revisão de saldos e registros de determinado período."
+    ],
+    "exercises": [
+      [
+        "Por que guardar documentos de suporte?",
+        "Permitem verificar origem e características do fato registrado."
+      ],
+      [
+        "O extrato mostra um pagamento ausente no registro. Que rotina detecta isso?",
+        "A conciliação bancária, ao comparar extrato e registros internos."
+      ],
+      [
+        "Fechar o mês é simplesmente somar lançamentos?",
+        "Não; inclui revisar classificações, saldos e divergências."
+      ]
+    ],
+    "review": [
+      "Monte um fluxo mensal de documentos.",
+      "Faça uma conciliação simulada com três diferenças.",
+      "Prepare uma lista de verificação de fechamento."
+    ]
+  },
+  "Psicologia Geral": {
+    "summary": [
+      "A psicologia investiga comportamento e processos mentais a partir de diferentes abordagens.",
+      "Atenção seleciona parte da informação disponível; memória envolve codificação, armazenamento e recuperação.",
+      "Resultados sobre grupos descrevem tendências e não determinam o comportamento de cada indivíduo."
+    ],
+    "exercises": [
+      [
+        "Por que esquecer pode envolver dificuldade de recuperação?",
+        "Uma pista inadequada pode dificultar o acesso ao que foi aprendido, sem provar que o conteúdo desapareceu."
+      ],
+      [
+        "Duas pessoas focam aspectos distintos da mesma cena. Que processo ajuda a explicar?",
+        "Atenção seletiva, influenciada por objetivos e contexto."
+      ],
+      [
+        "Uma média de grupo determina o desempenho de todos os participantes?",
+        "Não. A média descreve o conjunto e pode esconder grande variação individual."
+      ]
+    ],
+    "review": [
+      "Separe atenção, percepção e memória em um exemplo.",
+      "Explique as etapas de uma tarefa de recordar.",
+      "Compare resultados de grupo e casos individuais."
+    ]
+  },
+  "Desenvolvimento Humano": {
+    "summary": [
+      "Desenvolvimento envolve mudanças biológicas, cognitivas e sociais ao longo da vida.",
+      "Contexto e experiências interagem com características individuais.",
+      "Modelos de estágios resumem padrões, mas não eliminam diferenças entre pessoas e culturas."
+    ],
+    "exercises": [
+      [
+        "O desenvolvimento termina na adolescência?",
+        "Não; mudanças e adaptações continuam durante a vida adulta e o envelhecimento."
+      ],
+      [
+        "O que diferencia idade cronológica e habilidade observada?",
+        "Idade mede tempo desde o nascimento; habilidade depende de desenvolvimento, experiência e contexto."
+      ],
+      [
+        "Uma diferença individual refuta automaticamente uma tendência de grupo?",
+        "Não. Tendências probabilísticas admitem variação entre indivíduos."
+      ]
+    ],
+    "review": [
+      "Desenhe uma linha do tempo com várias dimensões.",
+      "Compare duas experiências em contextos fictícios.",
+      "Separe tendência de afirmação universal."
+    ]
+  },
+  "Psicologia Social": {
+    "summary": [
+      "A psicologia social investiga como grupos, normas e situações influenciam pensamentos e comportamentos.",
+      "Normas são expectativas de conduta; papéis dizem respeito a expectativas ligadas a posições sociais.",
+      "Atribuição é a explicação percebida para um comportamento, que pode enfatizar pessoa ou situação."
+    ],
+    "exercises": [
+      [
+        "Qual diferença entre norma e papel?",
+        "Uma norma estabelece expectativa mais geral; um papel vincula expectativas a uma posição como a de monitor."
+      ],
+      [
+        "Chegar atrasado é necessariamente sinal de desorganização?",
+        "Não. É preciso considerar fatores situacionais e evidências antes de concluir."
+      ],
+      [
+        "Dê um exemplo de influência do grupo sem ordem direta.",
+        "Uma pessoa baixa a voz numa biblioteca ao notar que os demais falam baixo."
+      ]
+    ],
+    "review": [
+      "Identifique uma norma informal em um cenário fictício.",
+      "Compare explicações pessoais e situacionais.",
+      "Anote quais evidências ajudariam a distingui-las."
+    ]
+  },
+  "Métodos de Pesquisa": {
+    "summary": [
+      "Métodos quantitativos e qualitativos respondem a perguntas diferentes e podem ser combinados.",
+      "Correlação descreve associação; causalidade exige evidências adicionais, como ordem temporal e controle de alternativas.",
+      "Amostragem, mensuração e ética moldam a interpretação e os limites de uma pesquisa."
+    ],
+    "exercises": [
+      [
+        "Uma associação prova que uma variável causa a outra?",
+        "Não. Pode haver causalidade inversa, fatores de confusão ou coincidência."
+      ],
+      [
+        "O que se ganha com entrevistas em profundidade?",
+        "Descrição de experiências e sentidos, sem inferir automaticamente sua frequência na população."
+      ],
+      [
+        "Por que operacionalizar uma variável?",
+        "Para explicitar como um conceito será observado ou medido no estudo."
+      ]
+    ],
+    "review": [
+      "Formule uma pergunta e uma hipótese quando cabível.",
+      "Escolha técnica e população adequadas.",
+      "Liste vieses e limites de inferência."
+    ]
+  },
+  "História da Arquitetura": {
+    "summary": [
+      "Edifícios revelam técnicas, usos e valores de épocas e grupos sociais.",
+      "Materiais e sistemas construtivos influenciam formas, mas não determinam sozinhos a arquitetura.",
+      "Comparar obras exige considerar espaço, função, contexto e fontes históricas."
+    ],
+    "exercises": [
+      [
+        "Por que analisar um edifício junto a seu contexto?",
+        "Uso, recursos e valores de uma época ajudam a entender escolhas de projeto."
+      ],
+      [
+        "Dois prédios com arcos pertencem necessariamente ao mesmo período?",
+        "Não. Elementos formais podem aparecer em épocas, lugares e tradições diferentes."
+      ],
+      [
+        "Um plano antigo comprova como todo morador usava o prédio?",
+        "Não. Documenta uma intenção; outras fontes podem indicar usos efetivos."
+      ]
+    ],
+    "review": [
+      "Compare plantas de dois períodos.",
+      "Relacione materiais e necessidades de uso.",
+      "Escreva uma inferência e indique sua fonte."
+    ]
+  },
+  "Urbanismo": {
+    "summary": [
+      "Urbanismo examina usos do solo, mobilidade, infraestrutura e espaço público em conjunto.",
+      "Distância geométrica e acessibilidade são diferentes: barreiras e conexões alteram o acesso real.",
+      "Indicadores urbanos devem considerar escalas distintas e distribuição entre bairros."
+    ],
+    "exercises": [
+      [
+        "Duas casas estão igualmente perto da escola no mapa. O acesso é igual?",
+        "Não necessariamente: travessias, calçadas e rotas podem tornar um percurso mais difícil."
+      ],
+      [
+        "Por que observar época e horário ao avaliar um espaço público?",
+        "Usos e obstáculos podem variar ao longo da semana e do dia."
+      ],
+      [
+        "O que um mapa de usos do solo ajuda a identificar?",
+        "Como moradia, comércio, serviços e outras atividades se distribuem."
+      ]
+    ],
+    "review": [
+      "Mapeie funções e percursos de um bairro fictício.",
+      "Compare distância em linha reta e por rota.",
+      "Liste uma melhoria vinculada a uma barreira."
+    ]
+  },
+  "Desenho Arquitetônico": {
+    "summary": [
+      "Planta, corte e fachada mostram o edifício por projeções complementares.",
+      "Escala indica a relação entre medida no desenho e medida real.",
+      "Cotas, símbolos e convenções tornam o projeto legível para diferentes pessoas."
+    ],
+    "exercises": [
+      [
+        "Em escala 1:100, 3 cm no papel correspondem a quanto?",
+        "3 metros no objeto real, pois cada centímetro no papel representa 100 centímetros."
+      ],
+      [
+        "Qual vista evidencia a altura de pé-direito ao longo de um plano de corte?",
+        "O corte representa relações verticais internas ao longo do plano escolhido."
+      ],
+      [
+        "Por que inserir cotas se o desenho já tem escala?",
+        "Cotas comunicam dimensões com clareza e evitam depender de medir uma impressão possivelmente redimensionada."
+      ]
+    ],
+    "review": [
+      "Desenhe planta e corte de um cômodo fictício.",
+      "Converta três medidas pela escala.",
+      "Confira se símbolos e cotas permitem interpretar o conjunto."
+    ]
+  },
+  "Projeto Arquitetônico": {
+    "summary": [
+      "Programa de necessidades traduz atividades e requisitos do projeto em relações espaciais.",
+      "Implantação articula edifício, terreno, acessos e condições ambientais.",
+      "Projetar envolve testar alternativas e justificar decisões com desenhos e critérios."
+    ],
+    "exercises": [
+      [
+        "Por que não começar apenas desenhando a fachada?",
+        "Atividades, acessos, ambiente e relações entre espaços precisam orientar a configuração."
+      ],
+      [
+        "Como comparar duas plantas alternativas?",
+        "Aplique os mesmos critérios de circulação, iluminação, relação entre ambientes e requisitos do programa."
+      ],
+      [
+        "O que a implantação representa?",
+        "A posição do edifício e seus acessos em relação ao terreno e ao entorno."
+      ]
+    ],
+    "review": [
+      "Elabore um programa para uma casa fictícia.",
+      "Faça dois diagramas de relações espaciais.",
+      "Compare alternativas com três critérios verificáveis."
+    ]
+  },
+  "Conforto Ambiental": {
+    "summary": [
+      "Conforto ambiental considera condições térmicas, luminosas e acústicas percebidas pelas pessoas.",
+      "Orientação, aberturas e sombreamento influenciam a entrada de sol e o potencial de ventilação.",
+      "Iluminação natural pode reduzir necessidade de luz artificial, mas requer controle de ofuscamento."
+    ],
+    "exercises": [
+      [
+        "Mais área envidraçada sempre melhora o conforto?",
+        "Não. Pode aumentar calor e ofuscamento se não houver condições ou controle adequados."
+      ],
+      [
+        "O que diferencia isolamento de absorção acústica?",
+        "Isolamento reduz a transmissão entre espaços; absorção reduz a persistência da reflexão no ambiente."
+      ],
+      [
+        "Por que analisar a posição do sol em diferentes horários?",
+        "Porque incidência e sombras mudam durante o dia, afetando decisões sobre aberturas."
+      ]
+    ],
+    "review": [
+      "Marque orientação e obstáculos em um croqui.",
+      "Compare sombras em dois horários.",
+      "Identifique uma fonte de ruído e o tipo de controle adequado."
+    ]
+  },
+  "Contabilidade Geral": {
+    "summary": [
+      "Ativo é um recurso econômico controlado, enquanto passivo representa obrigação presente.",
+      "Patrimônio líquido é a diferença entre ativos e passivos.",
+      "Um fato contábil pode afetar mais de uma conta sem alterar o valor total do patrimônio líquido."
+    ],
+    "exercises": [
+      [
+        "Ativo de R$ 900 e passivo de R$ 350 resultam em quanto de patrimônio líquido?",
+        "R$ 550, pela diferença entre R$ 900 e R$ 350."
+      ],
+      [
+        "Comprar estoque à vista aumenta o total do ativo?",
+        "Não necessariamente: aumenta estoque e reduz caixa na mesma quantia."
+      ],
+      [
+        "Por que receita e entrada de dinheiro não são sempre simultâneas?",
+        "Uma venda a prazo pode gerar receita antes que o cliente pague."
+      ]
+    ],
+    "review": [
+      "Liste três ativos e três passivos fictícios.",
+      "Monte um pequeno balanço com a equação patrimonial.",
+      "Simule a compra de estoque à vista e depois a prazo."
+    ]
+  },
+  "Contabilidade Básica": {
+    "summary": [
+      "Ativo é um recurso econômico controlado, enquanto passivo representa obrigação presente.",
+      "Patrimônio líquido é a diferença entre ativos e passivos.",
+      "Um fato contábil pode afetar mais de uma conta sem alterar o valor total do patrimônio líquido."
+    ],
+    "exercises": [
+      [
+        "Ativo de R$ 900 e passivo de R$ 350 resultam em quanto de patrimônio líquido?",
+        "R$ 550, pela diferença entre R$ 900 e R$ 350."
+      ],
+      [
+        "Comprar estoque à vista aumenta o total do ativo?",
+        "Não necessariamente: aumenta estoque e reduz caixa na mesma quantia."
+      ],
+      [
+        "Por que receita e entrada de dinheiro não são sempre simultâneas?",
+        "Uma venda a prazo pode gerar receita antes que o cliente pague."
+      ]
+    ],
+    "review": [
+      "Liste três ativos e três passivos fictícios.",
+      "Monte um pequeno balanço com a equação patrimonial.",
+      "Simule a compra de estoque à vista e depois a prazo."
+    ]
+  },
+  "Fundamentos de Administração": {
+    "summary": [
+      "O planejamento define objetivos e caminhos, enquanto a organização distribui recursos e responsabilidades.",
+      "A direção coordena o trabalho e o controle compara resultados com o planejado.",
+      "A visão sistêmica examina a organização como partes interdependentes influenciadas pelo ambiente."
+    ],
+    "exercises": [
+      [
+        "Qual função define a meta mensal de uma equipe?",
+        "Planejamento, pois escolhe o resultado pretendido."
+      ],
+      [
+        "Verificar atrasos e corrigir o processo é qual função?",
+        "Controle, porque compara o realizado com a meta e gera ajustes."
+      ],
+      [
+        "Por que o atraso de compras pode afetar vendas?",
+        "As etapas são interdependentes: sem insumos, o estoque e o atendimento podem cair."
+      ]
+    ],
+    "review": [
+      "Mapeie as quatro funções em uma empresa fictícia.",
+      "Desenhe a ligação entre compras, produção e vendas.",
+      "Crie um indicador comparável à meta."
+    ]
+  },
+  "Fundamentos de Marketing": {
+    "summary": [
+      "Segmentar é agrupar públicos com características relevantes, e definir público-alvo é escolher a quem servir.",
+      "Posicionamento descreve como se quer ser percebido em comparação às alternativas.",
+      "Produto, preço, distribuição e promoção formam decisões complementares."
+    ],
+    "exercises": [
+      [
+        "O que diferencia segmentação e posicionamento?",
+        "Segmentação divide o mercado; posicionamento define a percepção desejada em um público."
+      ],
+      [
+        "Vender pela internet envolve principalmente qual P?",
+        "Praça ou distribuição, pois determina onde e como a oferta chega ao cliente."
+      ],
+      [
+        "Qual risco há em anunciar preço baixo e entregar um produto difícil de adquirir?",
+        "A promoção e o preço atraem, mas a distribuição pode impedir o acesso."
+      ]
+    ],
+    "review": [
+      "Descreva dois segmentos para um produto fictício.",
+      "Escreva uma proposta de valor para um segmento.",
+      "Teste a coerência entre produto, preço, praça e promoção."
+    ]
+  },
+  "Tributos": {
+    "summary": [
+      "Tributos são prestações instituídas e exigidas segundo normas jurídicas; não funcionam como sanção por ato ilícito.",
+      "Competência tributária é a atribuição normativa para instituir tributos, distinta de tarefas de arrecadação.",
+      "Hipótese de incidência descreve situação abstrata, e fato gerador indica sua ocorrência nos termos legais."
+    ],
+    "exercises": [
+      [
+        "Multa e tributo têm a mesma natureza?",
+        "Não. A multa sanciona uma infração; o tributo não é sanção por ilícito."
+      ],
+      [
+        "Qual é a diferença entre a situação descrita na lei e a situação ocorrida?",
+        "A hipótese é abstrata; a ocorrência da situação prevista pode configurar fato gerador."
+      ],
+      [
+        "Por que competência e arrecadação não são sinônimos?",
+        "Instituir tributo e executar sua cobrança são funções distintas."
+      ]
+    ],
+    "review": [
+      "Separe norma abstrata e evento concreto em exemplo fictício.",
+      "Compare instituição e arrecadação.",
+      "Revise a diferença conceitual entre tributo e penalidade."
+    ]
+  }
+}

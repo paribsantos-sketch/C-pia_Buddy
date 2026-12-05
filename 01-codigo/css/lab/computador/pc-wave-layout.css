@@ -1,0 +1,93 @@
+@media (min-width:801px) {
+ /* Início is already available in the sidebar and dock. */
+ body .app>header>.headerbtn{display:none!important}
+ #goals .gm-buddy{display:none!important}
+ #goals .columns:has(>.gm-rewards){display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1.16fr)!important;gap:14px;align-items:start}
+ #goals .columns>.gm-main{grid-column:1!important;min-width:0}
+ #goals .columns>.gm-rewards{grid-column:2!important;min-width:0;margin:0!important;padding:17px!important}
+ #goals .gm-rewards .pb-medals{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,110px),1fr));gap:8px}
+ #goals .gm-rewards>h2{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+ #pcHydration{max-width:1050px;margin:0 auto}
+ #pcHydration .title.pc-hydro-head{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:10px 6px 12px;margin:0 0 14px}
+ #pcHydration .title h1{margin:0 0 5px;color:var(--lab-text);font-size:clamp(24px,3vw,39px)}
+ #pcHydration .title p,#pcHydration p{color:var(--lab-text)}
+ .pc-hydro-art{width:min(24%,150px);max-height:95px;object-fit:contain}
+ .pc-hydro-nav svg{width:22px;height:22px;flex:none}
+ #pcHydration .pc-hydro-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+ .pc-hydro-card{min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:9px;background:var(--lab-paper);border:1px solid var(--lab-edge);border-radius:17px;padding:18px}
+ .pc-hydro-card h2{margin:0;color:var(--lab-text);font-size:19px}
+ .pc-hydro-card p{margin:0}
+ .pc-hydro-amount{font-size:clamp(20px,2.45vw,30px);font-weight:850;margin:8px 0!important}
+ .pc-hydro-intervals{display:flex;flex-wrap:wrap;gap:6px}
+ .pc-hydro-intervals button[aria-pressed=true]{background:var(--lab-accent);color:var(--lab-on);border-color:var(--lab-accent)}
+ .pc-hydro-note,.pc-hydro-status,.pc-hydro-feedback{font-size:.87rem;line-height:1.45}
+ body .pc-hydro-notice{position:fixed;z-index:1400;inset:auto 20px 86px auto;display:flex;flex-wrap:wrap;gap:8px;padding:13px;border:1px solid var(--lab-edge);border-radius:14px;color:var(--lab-text);background:var(--lab-paper);box-shadow:0 5px 24px var(--lab-shadow);max-width:min(365px,90vw)}
+ body .pc-hydro-notice[hidden]{display:none!important}
+ .pc-hydro-notice p{flex-basis:100%;font-weight:750;margin:0}
+ .pc-hydro-card [hidden],.lab-timer-options .pc-break-water{display:none!important}
+}
+@media(min-width:801px) and (max-width:1080px){
+ #goals .columns:has(>.gm-rewards){grid-template-columns:minmax(0,1fr)!important}
+ #goals .columns>.gm-rewards{grid-column:1!important}
+}
+@media(min-width:801px) and (max-width:930px){
+ #pcHydration .pc-hydro-grid{grid-template-columns:minmax(0,1fr)}
+}
+
+@media(min-width:801px){
+ #goals.screen{max-width:1120px;margin-inline:auto}
+ #goals .columns:has(>.gm-rewards){grid-template-columns:minmax(0,1fr)!important;align-items:stretch}
+ #goals .columns>.gm-card{grid-column:1/-1!important;width:100%;box-sizing:border-box;margin:0!important;min-width:0}
+ #goals .columns>:is(.gm-progress,.gm-main,.gm-rewards){
+  background:var(--lab-paper)!important;color:var(--lab-text)!important;
+  padding:clamp(15px,2vw,24px)!important;border:1px solid var(--lab-edge)!important;border-radius:16px!important;
+ }
+ #goals .gm-main form{padding:10px;border-radius:13px;background:var(--lab-soft);align-items:stretch}
+ body #goals .gm-main form #goalInput{
+  box-sizing:border-box;min-height:46px;font:inherit;min-width:0;border-radius:9px;padding:9px 12px;
+  background:var(--lab-paper)!important;color:var(--lab-text)!important;border:1px solid var(--lab-edge)!important;
+ }
+ body #goals .gm-main form #goalInput::placeholder{color:var(--lab-text)!important;opacity:.78}
+ #goals .gm-main form button{min-width:46px;min-height:46px}
+ #goals .gm-rewards .pb-medals{grid-template-columns:repeat(auto-fit,minmax(min(100%,131px),1fr));gap:11px;margin:10px 0 0}
+ #goals .gm-rewards .pb-medal{min-width:0;min-height:96px;display:grid;justify-items:center;align-content:center;padding:10px;text-align:center}
+ #goals .gm-rewards .pb-medal.locked{opacity:.86}
+}
+
+@media(min-width:801px){
+ #pcHydration .pc-hydro-grid{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}
+ #pcHydration .pc-hydro-card{padding:clamp(15px,2vw,24px)}
+ #pcHydration .pc-hydro-week{grid-column:1/-1}
+ .pc-hydro-hero{width:100%;display:grid;grid-template-columns:minmax(80px,.75fr) minmax(0,1fr);gap:12px;align-items:center}
+ .pc-hydro-drop{width:min(100%,160px);height:auto;margin:auto}
+ .pc-hydro-drop-bg{fill:var(--lab-soft)}
+ .pc-hydro-drop-outline{fill:none;stroke:var(--pc-water-edge,#1975a5);stroke-width:5}
+ .pc-hydro-wave{fill:var(--pc-water-fill,#46b6e6);transition:transform .32s ease-out}
+ body[data-pb-theme="dark"] #pcHydration{--pc-water-fill:#329dcc;--pc-water-edge:#80d4f7}
+ .pc-hydro-goal-status{font-size:.87rem;line-height:1.35}
+ .pc-hydro-record,.pc-hydro-goal-controls{display:flex;gap:8px;flex-wrap:wrap}
+ .pc-hydro-goal{width:100%;margin-top:4px;border-top:1px solid var(--lab-edge);padding-top:10px}
+ .pc-hydro-goal>label{display:block;margin-bottom:6px;font-size:.87rem;font-weight:700;color:var(--lab-text)}
+ #pcHydroGoal{width:75px;min-height:42px;box-sizing:border-box;border:1px solid var(--lab-edge);border-radius:9px;background:var(--lab-soft);color:var(--lab-text);padding:5px 8px;font:inherit}
+ .pc-hydro-week-list{box-sizing:border-box;width:100%;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));list-style:none;gap:8px;margin:0;padding:4px 0}
+ .pc-hydro-week-day{min-width:0;display:grid;gap:4px;text-align:center;font-size:.78rem;color:var(--lab-text)}
+ .pc-hydro-week-day.is-today{font-weight:800;color:var(--lab-accent)}
+ .pc-hydro-week-track{height:52px;display:flex;align-items:end;justify-content:center;background:var(--lab-soft);border-radius:8px;overflow:hidden}
+ .pc-hydro-week-track i{display:block;width:100%;background:var(--pc-water-fill,#46b6e6)}
+ @media(prefers-reduced-motion:reduce){.pc-hydro-wave{transition:none}}
+}
+@media(min-width:801px) and (max-width:930px){#pcHydration .pc-hydro-grid{grid-template-columns:1fr}}
+
+@media(min-width:801px){
+ body #goals.screen{max-width:1000px}
+ body #goals.screen>.columns{width:100%;max-width:none;margin-inline:0}
+ body #goals.screen>.columns>:is(.gm-main,.gm-rewards),
+ body #goals.screen>:is(.gm-hero,.gm-progress){
+  width:100%!important;max-width:none!important;justify-self:stretch!important;
+  box-sizing:border-box;margin-inline:0!important;
+ }
+ body #goals.screen>.columns>.gm-main{
+  padding:clamp(15px,2vw,24px)!important;border:1px solid var(--lab-edge)!important;
+  border-radius:16px!important;background:var(--lab-paper)!important;color:var(--lab-text)!important;
+ }
+}

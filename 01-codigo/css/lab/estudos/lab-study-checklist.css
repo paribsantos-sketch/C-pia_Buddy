@@ -1,0 +1,16 @@
+#labStudyChecklist .lab-study-checklist {display:grid;gap:10px;padding:0 12px 12px;min-width:0}
+#labStudyChecklist .lab-study-checklist-list {display:grid;gap:0;list-style:none;padding:0;margin:0;min-width:0}
+#labStudyChecklist .lab-study-checklist-list:empty {display:none}
+#labStudyChecklist .lab-study-checklist-row {display:flex;justify-content:space-between;gap:8px;align-items:center;min-width:0;padding:4px 0;border-bottom:1px solid var(--lab-edge,#e7c8ab)}
+#labStudyChecklist .lab-study-checklist-label {display:flex;gap:8px;align-items:center;min-width:0;overflow-wrap:anywhere}
+#labStudyChecklist .lab-study-checklist-label input {width:17px;height:17px;flex:none;accent-color:var(--lab-accent,#914719);margin:0}
+#labStudyChecklist .lab-study-checklist-label input:checked + span {text-decoration:line-through}
+#labStudyChecklist .lab-study-checklist-add,#labStudyChecklist .lab-study-checklist-edit,#labStudyChecklist .lab-study-checklist-controls {display:flex;flex-wrap:wrap;gap:6px;align-items:center;min-width:0}
+#labStudyChecklist .lab-study-checklist-edit,#labStudyChecklist .lab-study-checklist-add {width:100%;margin:0}
+#labStudyChecklist .lab-study-checklist-add input,#labStudyChecklist .lab-study-checklist-edit input {flex:1 1 130px;min-width:0;width:auto;min-height:42px;font-size:16px;background:var(--lab-paper,#fff8ee);color:var(--lab-text,#412819);border:1px solid var(--lab-edge,#e7c8ab);border-radius:10px;padding:8px 10px}
+#labStudyChecklist .lab-study-checklist-controls {flex-shrink:0;justify-content:flex-end}
+#labStudyChecklist .lab-study-checklist-button {min-height:40px;padding:5px 8px;cursor:pointer;border:1px solid var(--lab-edge,#e7c8ab);border-radius:9px;color:var(--lab-text,#412819);background:var(--lab-paper,#fff8ee);font:inherit;font-size:13px;font-weight:700}
+#labStudyChecklist .lab-study-checklist-button[type=submit] {color:var(--lab-on,#fff);background:var(--lab-accent,#914719);border-color:var(--lab-accent,#914719)}
+#labStudyChecklist .lab-study-checklist-button:focus-visible,#labStudyChecklist input:focus-visible {outline:2px solid var(--lab-accent,#914719);outline-offset:2px}
+#labStudyChecklist .lab-study-checklist-empty {margin:0;font-size:14px}
+#labStudyChecklist .lab-study-checklist-status {position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}

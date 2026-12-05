@@ -1,0 +1,239 @@
+/* Full original scenery, aligned timer controls and a games sidebar on PC. */
+@media (min-width:801px) {
+ :is(#pomodoro,#games)>.pb-room.lab-focus-fit {
+  --pc-timer-action-size:clamp(46px,7.7dvh,60px);
+  background-color:#ffddb9;
+ }
+ :is(#pomodoro,#games)>.pb-room.lab-focus-fit::before {
+  /* Every desktop source is 1536×864. Preserve the entire 16:9 artwork. */
+  background-size:contain!important;
+  background-position:center bottom!important;
+  background-repeat:no-repeat!important;
+  background-color:transparent;
+ }
+ :is(#pomodoro,#games)>.pb-room.lab-focus-fit>.pb-room-actions {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  justify-self:center;
+  gap:clamp(10px,1.4vw,18px);
+ }
+ :is(#pomodoro,#games)>.pb-room.lab-focus-fit>.pb-room-actions>:is(.pb-room-play,.pb-room-reset) {
+  box-sizing:border-box;
+  display:grid;
+  place-items:center;
+  flex:0 0 var(--pc-timer-action-size);
+  width:var(--pc-timer-action-size)!important;
+  min-width:var(--pc-timer-action-size)!important;
+  height:var(--pc-timer-action-size)!important;
+  min-height:var(--pc-timer-action-size)!important;
+  border-radius:50%!important;
+  padding:0!important;
+ }
+ :is(#pomodoro,#games)>.pb-room.lab-focus-fit>.pb-room-actions>.pb-room-reset {
+  border:1px solid #d7a87f;
+  background:#fff4e6;
+  color:#57331d;
+  box-shadow:0 2px 5px #7e461829;
+  font-size:clamp(20px,2vw,27px);
+  line-height:1;
+ }
+ :is(#pomodoro,#games)>.pb-room.lab-focus-fit>.pb-room-actions>.pb-room-reset:focus-visible {
+  outline:3px solid #50301d;
+  outline-offset:3px;
+ }
+
+ dialog.lab-timer-options {
+  position:fixed;
+  inset:0;
+  width:min(440px,calc(100vw - 40px));
+  margin:auto;
+  max-height:min(85dvh,720px);
+ }
+ dialog.lab-timer-options .lab-timer-options-head {
+  display:grid!important;
+  grid-template-columns:44px minmax(0,1fr) 44px;
+ }
+ dialog.lab-timer-options .lab-timer-options-head h2 {
+  grid-column:2;
+  text-align:center;
+ }
+ dialog.lab-timer-options .lab-timer-options-close {
+  grid-column:3;
+ }
+ #lab-timer-options-pomodoro .lab-timer-options-choices {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:9px;
+ }
+ #lab-timer-options-pomodoro .lab-timer-options-choice {
+  flex:0 0 auto;
+  min-width:82px;
+  padding-inline:13px;
+ }
+
+ #games.active:has(>.lab-focus-fit) {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) clamp(220px,28%,322px);
+  align-items:start;
+  align-content:start;
+  gap:clamp(10px,1.5vw,20px);
+ }
+ #games.active>.lab-focus-fit {
+  grid-column:1;
+  grid-row:1;
+  min-width:0;
+ }
+ #games.active>.columns {
+  grid-column:2;
+  grid-row:1;
+  grid-template-columns:minmax(0,1fr)!important;
+  gap:10px;
+  align-content:start;
+  min-width:0;
+  margin:0;
+ }
+ #games.active>.columns>.card {
+  min-width:0;
+  margin:0;
+ }
+ #games.active>.columns>.card:has(.pb-shortcut-list) {
+  padding:clamp(10px,1.25vw,16px);
+  background:var(--lab-paper,#fff8ee);
+  color:var(--lab-text,#412819);
+  border-color:var(--lab-edge,#e7c8ab);
+ }
+ #games.active>.columns>.card:has(.pb-shortcut-list)>h2 {
+  margin:0;
+  font-size:clamp(17px,1.5vw,21px);
+ }
+ #games.active>.columns .pb-shortcut-list {
+  grid-template-columns:minmax(0,1fr)!important;
+  gap:6px!important;
+  margin:8px 0!important;
+  max-height:clamp(130px,42dvh,380px);
+  overflow:auto;
+  padding:2px;
+  scrollbar-gutter:stable;
+ }
+ #games.active>.columns .pb-shortcut-list .pb-game-tile {
+  flex-direction:row;
+  justify-content:flex-start;
+  min-height:44px;
+  gap:8px;
+  padding:5px 38px 5px 8px;
+  overflow-wrap:anywhere;
+  border-radius:11px;
+  background:var(--lab-soft,#faead9);
+  color:var(--lab-text,#412819);
+  border-color:var(--lab-edge,#e7c8ab);
+ }
+ #games.active>.columns .pb-shortcut-list .pb-game-tile img {
+  display:block;
+  width:28px;
+  height:28px;
+  margin:0;
+  object-fit:contain;
+ }
+ #games.active>.columns .pb-shortcut-list .pb-game-tile span {
+  font-size:13px;
+ }
+ #games.active>.columns .pb-shortcut-list .pb-shortcut-remove {
+  top:50%;
+  transform:translateY(-50%);
+ }
+ #games.active>.columns .pb-shortcut-list .pb-shortcut-add {
+  flex-direction:row;
+  min-height:44px;
+  gap:7px;
+  border-radius:11px;
+  color:var(--lab-text,#412819);
+  background:var(--lab-paper,#fff8ee);
+  border-color:var(--lab-edge,#e7c8ab);
+ }
+ #games.active>.columns .pb-shortcut-list .pb-shortcut-add strong {
+  font-size:24px;
+ }
+ #games.active>.columns>.pc-game-shortcuts {
+  display:grid;
+  gap:6px;
+  padding:10px;
+  border-radius:16px;
+  border:1px solid var(--lab-edge,#e7c8ab);
+  color:var(--lab-text,#412819);
+  background:var(--lab-paper,#fff8ee);
+ }
+ #games.active>.columns>.pc-game-shortcuts[hidden] {
+  display:none!important;
+ }
+ .pc-game-shortcuts .pc-game-side-action {
+  display:grid;
+  grid-template-columns:1fr auto;
+  align-items:center;
+  gap:5px;
+  width:100%;
+  min-height:44px;
+  padding:7px 9px;
+  border-radius:10px;
+  border:0;
+  text-align:left;
+  background:transparent;
+  color:inherit;
+  font:inherit;
+  line-height:1.25;
+  cursor:pointer;
+ }
+ .pc-game-shortcuts .pc-game-side-action:hover {
+  background:var(--lab-soft,#faead9);
+ }
+ .pc-game-shortcuts .pc-game-side-action:focus-visible {
+  outline:2px solid var(--lab-accent,#914719);
+  outline-offset:1px;
+ }
+ .pc-game-shortcuts .pc-game-side-action+.pc-game-side-action {
+  border-top:1px solid var(--lab-edge,#e7c8ab);
+ }
+ .pc-game-shortcuts .pc-game-side-label strong,
+ .pc-game-shortcuts .pc-game-side-label small {
+  display:block;
+ }
+ .pc-game-shortcuts .pc-game-side-label strong {
+  font-size:14px;
+ }
+ .pc-game-shortcuts .pc-game-side-label small {
+  margin-top:2px;
+  font-size:12px;
+  opacity:.88;
+ }
+ .pc-game-shortcuts .pc-game-side-arrow{
+  color:var(--lab-accent,#914719);
+  font-size:21px;
+ }
+}
+
+@media(min-width:801px){
+ /* Fill behind the controls with the original room, without stretching the art. */
+ body :is(#pomodoro,#games)>.pb-room.lab-focus-fit::before{
+  background-size:cover!important;
+  background-position:center bottom!important;
+ }
+ body #pomodoro>.pb-room.lab-focus-fit>.pb-room-art{
+  padding-bottom:clamp(0px,.55dvh,7px)!important;
+  width:min(600px,78%)!important;
+ }
+ #games.active>.columns>.pc-game-relax{
+  display:grid;grid-template-columns:64px minmax(0,1fr);grid-template-rows:auto auto;
+  align-items:center;align-content:center;column-gap:10px;padding:10px 4px!important;
+  border:0!important;border-radius:0!important;border-top:1px solid var(--lab-edge)!important;
+  background:transparent!important;box-shadow:none!important;color:var(--lab-text)!important;
+  cursor:default;
+ }
+ #games.active>.columns>.pc-game-relax img{
+  width:64px!important;height:60px!important;object-fit:contain;grid-row:1/3;margin:0!important;
+ }
+ #games.active>.columns>.pc-game-relax h2{font-size:.95rem;margin:0;color:inherit;align-self:end}
+ #games.active>.columns>.pc-game-relax p{font-size:.77rem;margin:2px 0 0;color:inherit;align-self:start}
+ #games.active>.columns>.pc-game-relax button{display:none!important}
+}

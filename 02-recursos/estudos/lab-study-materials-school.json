@@ -1,0 +1,522 @@
+{
+  "Língua Portuguesa": {
+    "summary": [
+      "Na leitura, tema é o assunto central; ponto de vista é a posição assumida sobre ele. Uma inferência deve se apoiar em pistas do texto.",
+      "O conector “mas” indica contraste. Em “Pedro, abra a janela”, a vírgula separa o vocativo, que chama a pessoa a quem se fala.",
+      "Em um parágrafo, apresente a ideia principal, desenvolva-a com explicação ou exemplo e verifique se as frases se conectam."
+    ],
+    "exercises": [
+      [
+        "Em “Saiu com guarda-chuva, apesar do céu limpo”, que expectativa é contrariada?",
+        "A expectativa de que não precisaria do guarda-chuva, já que o céu estava limpo. “Apesar de” marca essa oposição."
+      ],
+      [
+        "Por que a vírgula muda a leitura de “Vamos comer, crianças”?",
+        "Ela marca “crianças” como vocativo. Sem a vírgula, a palavra passa a ser lida como objeto de “comer”."
+      ],
+      [
+        "Una “Estudei bastante. Fiquei nervoso na prova.” usando um conector que indique contraste.",
+        "“Estudei bastante, mas fiquei nervoso na prova.” “Mas” liga as duas ideias e indica que o segundo fato contraria uma expectativa criada pelo primeiro."
+      ]
+    ],
+    "review": [
+      "Sublinhe o trecho que sustenta uma inferência.",
+      "Compare vírgulas em vocativos, enumerações e orações; escreva um exemplo de cada.",
+      "Revise um parágrafo seu procurando repetições e conectores mal escolhidos."
+    ]
+  },
+  "Português": {
+    "summary": [
+      "Na leitura, tema é o assunto central; ponto de vista é a posição assumida sobre ele. Uma inferência deve se apoiar em pistas do texto.",
+      "O conector “mas” indica contraste. Em “Pedro, abra a janela”, a vírgula separa o vocativo, que chama a pessoa a quem se fala.",
+      "Em um parágrafo, apresente a ideia principal, desenvolva-a com explicação ou exemplo e verifique se as frases se conectam."
+    ],
+    "exercises": [
+      [
+        "Em “Saiu com guarda-chuva, apesar do céu limpo”, que expectativa é contrariada?",
+        "A expectativa de que não precisaria do guarda-chuva, já que o céu estava limpo. “Apesar de” marca essa oposição."
+      ],
+      [
+        "Por que a vírgula muda a leitura de “Vamos comer, crianças”?",
+        "Ela marca “crianças” como vocativo. Sem a vírgula, a palavra passa a ser lida como objeto de “comer”."
+      ],
+      [
+        "Una “Estudei bastante. Fiquei nervoso na prova.” usando um conector que indique contraste.",
+        "“Estudei bastante, mas fiquei nervoso na prova.” “Mas” liga as duas ideias e indica que o segundo fato contraria uma expectativa criada pelo primeiro."
+      ]
+    ],
+    "review": [
+      "Sublinhe o trecho que sustenta uma inferência.",
+      "Compare vírgulas em vocativos, enumerações e orações; escreva um exemplo de cada.",
+      "Revise um parágrafo seu procurando repetições e conectores mal escolhidos."
+    ]
+  },
+  "Matemática": {
+    "summary": [
+      "Resolva primeiro parênteses, depois potências; multiplicações e divisões precedem adições e subtrações. Operações de mesma prioridade são lidas da esquerda para a direita.",
+      "Escreva porcentagens como frações de 100: 15% de 80 é 0,15 × 80 = 12. Compare frações pelo denominador comum ou pela divisão.",
+      "Perímetro é contorno, medido em unidades de comprimento; área é superfície, medida em unidades quadradas. Num retângulo, A = base × altura."
+    ],
+    "exercises": [
+      [
+        "Quanto vale 18 ÷ 3 × 2 + 1?",
+        "13. Resolvendo divisão e multiplicação da esquerda para a direita, temos 6 × 2 = 12; depois somamos 1."
+      ],
+      [
+        "Um caderno de R$ 40 recebe desconto de 25%. Qual é o valor final?",
+        "R$ 30. O desconto é 0,25 × 40 = R$ 10; subtraímos 10 de 40."
+      ],
+      [
+        "Qual é a área e o perímetro de um retângulo de 5 cm por 3 cm?",
+        "A área é 15 cm² (5 × 3). O perímetro é 16 cm (5 + 3 + 5 + 3)."
+      ]
+    ],
+    "review": [
+      "Resolva uma expressão anotando a ordem de cada etapa.",
+      "Converta 1/4, 0,25 e 25% uns nos outros, explicando por que são equivalentes.",
+      "Desenhe um retângulo e escreva as unidades corretas da área e do perímetro."
+    ]
+  },
+  "Ciências": {
+    "summary": [
+      "Os sistemas respiratório e circulatório cooperam: o oxigênio passa dos alvéolos pulmonares para o sangue, que o transporta até os tecidos.",
+      "Em uma cadeia alimentar, produtores como plantas captam energia luminosa; consumidores obtêm energia ao se alimentar e decompositores reciclam nutrientes.",
+      "Na mudança de estado, a substância não precisa virar outra: o gelo derretido continua sendo água. A queima é uma transformação química que gera outras substâncias."
+    ],
+    "exercises": [
+      [
+        "Que sistemas cooperam para levar oxigênio às células?",
+        "Respiratório e circulatório: a troca ocorre nos pulmões e o sangue transporta o oxigênio."
+      ],
+      [
+        "Na cadeia capim → gafanhoto → sapo, qual é o produtor?",
+        "O capim, pois produz matéria orgânica a partir da energia luminosa por fotossíntese."
+      ],
+      [
+        "Derreter gelo e queimar papel são o mesmo tipo de transformação?",
+        "Não. A fusão é física e conserva a identidade da água; a queima do papel é química e forma outras substâncias."
+      ]
+    ],
+    "review": [
+      "Trace o caminho do ar até os alvéolos e do oxigênio até os tecidos.",
+      "Monte uma cadeia alimentar e identifique produtor, consumidores e decompositores.",
+      "Classifique três mudanças do cotidiano em físicas ou químicas e justifique."
+    ]
+  },
+  "História": {
+    "summary": [
+      "A escravidão no Brasil foi sustentada por leis e interesses econômicos e também enfrentou resistências, como quilombos e ações coletivas. A abolição formal em 1888 não garantiu acesso igual a terra, trabalho e educação.",
+      "A Revolução Industrial transformou a produção e ampliou o trabalho fabril, mas suas consequências sociais variaram por lugar, período e grupo social.",
+      "Analise uma fonte perguntando quem a criou, quando, para qual público e com qual propósito. Fontes diferentes podem revelar pontos de vista diferentes."
+    ],
+    "exercises": [
+      [
+        "Por que 1888 marca uma ruptura legal, mas não o fim das desigualdades raciais?",
+        "A Lei Áurea aboliu a escravidão legalmente, mas não reparou a exclusão econômica e social construída durante séculos."
+      ],
+      [
+        "O que distingue produção manufatureira da produção fabril industrial?",
+        "Na produção fabril, máquinas movidas por fontes de energia passaram a organizar o ritmo e a escala da produção; manufaturas se apoiavam mais no trabalho manual organizado."
+      ],
+      [
+        "Um anúncio de fábrica e um relato de operários descrevem a mesma jornada de formas diferentes. Por quê?",
+        "Públicos, objetivos e experiências diferem. Contrastá-los ajuda a entender as condições de trabalho e as estratégias de cada autor."
+      ]
+    ],
+    "review": [
+      "Monte uma linha do tempo com três eventos e explique a relação entre eles.",
+      "Compare duas fontes usando autoria, data, público e intenção.",
+      "Separe em uma tabela o que mudou no plano legal e o que permaneceu desigual."
+    ]
+  },
+  "Geografia": {
+    "summary": [
+      "Uma escala 1:100.000 significa que 1 cm no mapa equivale a 100.000 cm no terreno, ou 1 km. Legenda, escala e orientação respondem a perguntas diferentes.",
+      "Tempo é a condição atmosférica de um momento; clima descreve padrões ao longo de muitos anos. Vegetação também depende do solo, da água e da ação humana.",
+      "Na geopolítica, território é espaço associado ao exercício de poder. Fronteiras e rotas influenciam segurança, circulação e comércio."
+    ],
+    "exercises": [
+      [
+        "Num mapa 1:100.000, duas cidades estão a 3 cm. Qual é a distância em linha reta?",
+        "3 km: nessa escala, cada centímetro representa 1 km no terreno."
+      ],
+      [
+        "Chover numa tarde prova que uma região tem clima chuvoso?",
+        "Não. Uma chuva é um evento de tempo atmosférico. Para avaliar o clima, precisamos de observações de muitos anos."
+      ],
+      [
+        "Por que um estreito marítimo pode ter importância geopolítica?",
+        "Ele pode concentrar rotas de comércio; controlar ou proteger a passagem pode afetar circulação de mercadorias e segurança."
+      ]
+    ],
+    "review": [
+      "Encontre escala, legenda e orientação em um mapa conhecido.",
+      "Distinga uma manchete de previsão do tempo de uma descrição de clima.",
+      "Marque uma rota comercial e note dois pontos de passagem estratégicos."
+    ]
+  },
+  "Arte": {
+    "summary": [
+      "Artes visuais usam elementos como linha, forma, cor, textura e luz; música explora, entre outros elementos, ritmo, altura e timbre; teatro e dança também trabalham corpo, gesto e espaço.",
+      "A produção modernista brasileira incluiu releituras de referências locais e internacionais. A Semana de Arte Moderna de 1922 foi um marco, não o início nem o fim de toda inovação artística no país.",
+      "Ao analisar uma obra, descreva o que vê ou ouve antes de interpretar. Depois, relacione escolhas formais ao contexto sem reduzir a obra a uma única leitura."
+    ],
+    "exercises": [
+      [
+        "Qual é a diferença entre ritmo e timbre?",
+        "Ritmo é a organização de durações, pulsos e pausas; timbre é a qualidade que distingue sons de vozes ou instrumentos mesmo quando têm a mesma altura."
+      ],
+      [
+        "O que separa descrição de interpretação em “há um fundo escuro que produz suspense”?",
+        "“Há um fundo escuro” descreve um elemento observável; “produz suspense” interpreta o efeito desse elemento."
+      ],
+      [
+        "Como destacar um objeto visualmente sem mudar seu tamanho?",
+        "Use contraste de cor ou luz, altere sua posição ou deixe espaço vazio ao redor. Essas escolhas dirigem a atenção."
+      ]
+    ],
+    "review": [
+      "Descreva uma imagem em três observações sem interpretar.",
+      "Escolha uma obra modernista brasileira e situe autor, data e tema.",
+      "Faça dois esboços do mesmo objeto e teste contrastes diferentes."
+    ]
+  },
+  "Educação Física": {
+    "summary": [
+      "Atividade física é movimento corporal que aumenta o gasto de energia; exercício é atividade planejada com objetivo e repetição. As duas coisas não são sinônimos.",
+      "Nos esportes de invasão, como futsal e handebol, equipes avançam no espaço adversário para marcar e tentam impedir o avanço contrário.",
+      "Jogos, danças, lutas e ginásticas são práticas corporais com regras, histórias e sentidos culturais. Adaptar uma regra pode tornar uma atividade mais inclusiva."
+    ],
+    "exercises": [
+      [
+        "Caminhar até a escola é necessariamente exercício?",
+        "Não. É atividade física; vira exercício quando a caminhada é planejada e repetida com um objetivo de treino."
+      ],
+      [
+        "Vôlei e futsal pertencem ao mesmo tipo de esporte?",
+        "Não. Vôlei é esporte de rede; futsal é de invasão, pois usa o território compartilhado e o avanço rumo ao gol adversário."
+      ],
+      [
+        "Como adaptar uma brincadeira com bola para ampliar a participação?",
+        "Uma possibilidade é usar uma bola mais leve e assegurar que todos recebam a bola antes de pontuar. A adaptação deve responder às necessidades do grupo."
+      ]
+    ],
+    "review": [
+      "Classifique atividades da sua rotina em movimento cotidiano, exercício ou esporte.",
+      "Compare o objetivo tático de dois esportes de categorias diferentes.",
+      "Proponha uma adaptação inclusiva para um jogo e explique quem ela ajuda."
+    ]
+  },
+  "Inglês": {
+    "summary": [
+      "Use palavras-chave e contexto para entender uma frase antes de traduzir palavra por palavra. “Library” é biblioteca; livraria é “bookstore”.",
+      "No simple present, verbos normalmente recebem -s com he, she e it: “She reads”. Perguntas com “does” usam o verbo principal sem -s: “Does she read?”.",
+      "Expressões de frequência como “every day” e “on Mondays” dão pistas de hábitos. “Usually” costuma aparecer antes do verbo principal: “I usually read”."
+    ],
+    "exercises": [
+      [
+        "Em “Ana studies at the library after school”, onde Ana estuda?",
+        "Na biblioteca. “Library” significa biblioteca, e “after school” indica que vai depois das aulas."
+      ],
+      [
+        "Complete: “Does Leo ___ English on Mondays?” (study/studies)",
+        "“Study”. O auxiliar “does” já marca a terceira pessoa; o verbo principal volta à forma base."
+      ],
+      [
+        "Como dizemos “Eu geralmente estudo à noite”?",
+        "“I usually study at night.” “Usually” vem antes do verbo principal e “at night” indica o período."
+      ]
+    ],
+    "review": [
+      "Leia um texto curto, circule cognatos e confira se não são falsos amigos.",
+      "Transforme três afirmações no simple present em perguntas.",
+      "Escreva três frases sobre sua rotina usando expressões de frequência."
+    ]
+  },
+  "Língua Inglesa": {
+    "summary": [
+      "Use palavras-chave e contexto para entender uma frase antes de traduzir palavra por palavra. “Library” é biblioteca; livraria é “bookstore”.",
+      "No simple present, verbos normalmente recebem -s com he, she e it: “She reads”. Perguntas com “does” usam o verbo principal sem -s: “Does she read?”.",
+      "Expressões de frequência como “every day” e “on Mondays” dão pistas de hábitos. “Usually” costuma aparecer antes do verbo principal: “I usually read”."
+    ],
+    "exercises": [
+      [
+        "Em “Ana studies at the library after school”, onde Ana estuda?",
+        "Na biblioteca. “Library” significa biblioteca, e “after school” indica que vai depois das aulas."
+      ],
+      [
+        "Complete: “Does Leo ___ English on Mondays?” (study/studies)",
+        "“Study”. O auxiliar “does” já marca a terceira pessoa; o verbo principal volta à forma base."
+      ],
+      [
+        "Como dizemos “Eu geralmente estudo à noite”?",
+        "“I usually study at night.” “Usually” vem antes do verbo principal e “at night” indica o período."
+      ]
+    ],
+    "review": [
+      "Leia um texto curto, circule cognatos e confira se não são falsos amigos.",
+      "Transforme três afirmações no simple present em perguntas.",
+      "Escreva três frases sobre sua rotina usando expressões de frequência."
+    ]
+  },
+  "Ensino Religioso": {
+    "summary": [
+      "Ensino Religioso pode estudar tradições religiosas e visões não religiosas do mundo sem exigir adesão. Descrever uma crença não é o mesmo que defendê-la.",
+      "Ritos, símbolos, narrativas e espaços têm significados para as comunidades que os utilizam. Uma mesma religião abriga práticas e interpretações diversas.",
+      "Liberdade de consciência inclui poder seguir uma religião, mudar de crença ou não seguir nenhuma. O respeito não exige concordar com as convicções alheias."
+    ],
+    "exercises": [
+      [
+        "Qual é a diferença entre “alguns integrantes celebram a data” e “todos os integrantes celebram a data”?",
+        "A primeira frase admite diversidade na comunidade; a segunda generaliza e exige evidências para ser sustentada."
+      ],
+      [
+        "Como comparar um feriado religioso e uma comemoração cívica sem hierarquizá-los?",
+        "Compare pontos como origem, participantes, símbolos e significado, usando os mesmos critérios para ambos."
+      ],
+      [
+        "A liberdade de crença protege apenas quem tem religião?",
+        "Não. Também protege a liberdade de mudar de crença e a de não adotar religião."
+      ]
+    ],
+    "review": [
+      "Escolha duas tradições ou visões de mundo e identifique semelhanças e diferenças sem valores de superioridade.",
+      "Reescreva três frases que generalizam sobre comunidades usando linguagem cuidadosa.",
+      "Distingua descrições de práticas, interpretações e opiniões pessoais em um texto."
+    ]
+  },
+  "Literatura": {
+    "summary": [
+      "Narrativas apresentam acontecimentos e podem ter narrador em primeira ou terceira pessoa. Poemas usam recursos como imagens, ritmo ou concentração da linguagem; textos dramáticos podem se organizar em falas e rubricas.",
+      "Escolas literárias são formas de estudar obras que compartilham tendências, não caixas rígidas. O Romantismo brasileiro frequentemente valorizou nacionalidade e subjetividade; o Realismo tensionou idealizações e observou criticamente a sociedade.",
+      "Autor e narrador não são a mesma pessoa por definição. A voz narrativa pode ser limitada, parcial ou contraditória, mesmo quando fala em primeira pessoa."
+    ],
+    "exercises": [
+      [
+        "Que recurso aparece quando um texto diz “o vento sussurrou no quintal”?",
+        "Personificação: atribui ao vento uma ação humana, “sussurrar”."
+      ],
+      [
+        "Uma personagem em primeira pessoa descreve seus rivais. Podemos tomar o relato como totalmente neutro?",
+        "Não. O narrador pode omitir fatos ou interpretá-los de maneira parcial. Compare suas falas com as ações e pistas do texto."
+      ],
+      [
+        "Por que o Realismo não deve ser definido apenas como “relatar fatos reais”?",
+        "Ele é uma tendência estética que pode usar ficção para criticar costumes, motivações e relações sociais, em vez de apenas documentar fatos."
+      ]
+    ],
+    "review": [
+      "Compare uma página narrativa, um poema e um trecho teatral.",
+      "Marque no texto quem fala, o que sabe e o que deixa de contar.",
+      "Relacione um recurso formal de uma obra a seu efeito no leitor."
+    ]
+  },
+  "Redação": {
+    "summary": [
+      "Num texto dissertativo-argumentativo, a tese é a posição que orienta o texto. A introdução situa a questão, os parágrafos desenvolvem razões, e a conclusão fecha o raciocínio.",
+      "Um argumento não é só exemplo: explique por que a evidência sustenta a tese. Compare afirmações vagas com causas, mecanismos ou consequências específicas.",
+      "Na redação do ENEM, a proposta de intervenção deve responder ao problema discutido e respeitar os direitos humanos. Uma proposta concreta explicita quem age, o que faz e de que modo."
+    ],
+    "exercises": [
+      [
+        "Qual é uma tese possível para o tema “Distrações digitais durante os estudos”?",
+        "“O excesso de notificações dificulta a concentração, por isso escolas e estudantes precisam combinar regras de uso com estratégias de autonomia.” Ela apresenta posição e delimita o argumento."
+      ],
+      [
+        "Por que “todo mundo sabe que a internet distrai” é um argumento frágil?",
+        "É uma generalização sem evidência nem explicação de como a distração acontece. Um argumento mais forte indica a causa proposta e sustenta a relação com um exemplo ou dado."
+      ],
+      [
+        "Em “as escolas devem orientar alunos com oficinas quinzenais”, qual é o meio da ação?",
+        "“Com oficinas quinzenais” descreve como as escolas executariam a orientação."
+      ]
+    ],
+    "review": [
+      "Reescreva uma introdução destacando a tese em uma frase.",
+      "Confira se cada parágrafo tem argumento, evidência e explicação.",
+      "Revise a conclusão para que responda ao problema sem apresentar um assunto novo."
+    ]
+  },
+  "Biologia": {
+    "summary": [
+      "A membrana plasmática separa o interior da célula do ambiente e regula trocas. A mitocôndria participa da produção de ATP na respiração celular aeróbia; ribossomos sintetizam proteínas.",
+      "Alelos são versões de um gene. Em uma herança mendeliana simples com dominância completa, Aa pode ter o mesmo fenótipo que AA, embora os genótipos sejam diferentes.",
+      "Energia flui pela cadeia alimentar e parte se dissipa como calor a cada nível. A matéria circula entre organismos e ambiente, inclusive pela decomposição."
+    ],
+    "exercises": [
+      [
+        "Qual é a função dos ribossomos?",
+        "Sintetizar proteínas lendo as instruções do RNA mensageiro."
+      ],
+      [
+        "Se Aa cruza com Aa, qual a probabilidade de aa num modelo mendeliano simples?",
+        "1/4, ou 25%. As combinações possíveis são AA, Aa, aA e aa, com a mesma chance no modelo."
+      ],
+      [
+        "Por que há menos energia disponível nos níveis mais altos de uma cadeia alimentar?",
+        "Organismos usam parte da energia em processos metabólicos e dissipam parte como calor; só parte da energia da biomassa é transferida ao consumidor seguinte."
+      ]
+    ],
+    "review": [
+      "Relacione três estruturas celulares às suas funções.",
+      "Monte um quadro de Punnett para Aa × aa e compare genótipo com fenótipo.",
+      "Esquematize uma cadeia alimentar com setas mostrando o sentido da transferência de energia."
+    ]
+  },
+  "Física": {
+    "summary": [
+      "Velocidade média é deslocamento dividido pelo tempo. A rapidez média usa a distância total; em uma volta ao ponto de partida as duas podem ser diferentes.",
+      "Na segunda lei de Newton, a força resultante é igual à massa vezes a aceleração. Se a resultante é zero, não há aceleração, mas ainda pode haver velocidade.",
+      "A energia cinética é igual a mv²/2 e a energia potencial gravitacional perto do solo é mgh. Em um sistema com atrito, parte da energia mecânica pode virar energia térmica."
+    ],
+    "exercises": [
+      [
+        "Qual é a rapidez média de quem percorre 120 m em 20 s?",
+        "6 m/s, obtidos dividindo a distância pelo tempo: 120/20."
+      ],
+      [
+        "Qual força resultante acelera uma massa de 2 kg a 3 m/s²?",
+        "6 N, pois F = m × a = 2 × 3."
+      ],
+      [
+        "Se a velocidade dobra e a massa não muda, o que acontece com a energia cinética?",
+        "Quadruplica, porque a energia cinética depende do quadrado da velocidade."
+      ]
+    ],
+    "review": [
+      "Converta km/h em m/s em dois exemplos e confira as unidades.",
+      "Desenhe as forças que atuam numa caixa empurrada sobre piso horizontal.",
+      "Compare energia cinética e potencial ao longo da queda de um objeto, indicando as hipóteses."
+    ]
+  },
+  "Química": {
+    "summary": [
+      "O número atômico Z indica a quantidade de prótons. Isótopos têm o mesmo Z e diferentes números de nêutrons; um íon tem desequilíbrio entre prótons e elétrons.",
+      "Elementos são organizados por número atômico na tabela periódica. Elementos de um mesmo grupo frequentemente apresentam propriedades parecidas por causa de sua estrutura eletrônica.",
+      "Na ligação covalente, átomos compartilham pares de elétrons. Em compostos iônicos como NaCl, cátions e ânions se atraem e formam um arranjo ordenado."
+    ],
+    "exercises": [
+      [
+        "Um átomo neutro tem Z = 8 e A = 16. Quantos prótons, elétrons e nêutrons ele tem?",
+        "8 prótons, 8 elétrons e 8 nêutrons. A representa prótons mais nêutrons e um átomo neutro tem prótons e elétrons em igual número."
+      ],
+      [
+        "O que muda quando um átomo ganha um elétron?",
+        "A carga fica mais negativa; o número de prótons e a identidade do elemento não mudam."
+      ],
+      [
+        "Qual é a diferença entre as ligações em H₂ e em NaCl sólido?",
+        "Em H₂, os átomos compartilham elétrons em ligação covalente. NaCl sólido tem uma rede iônica de cátions e ânions."
+      ]
+    ],
+    "review": [
+      "Calcule prótons, elétrons e nêutrons de um átomo neutro e de um íon.",
+      "Localize os halogênios e os gases nobres na tabela.",
+      "Classifique três exemplos de ligações e justifique o critério."
+    ]
+  },
+  "Filosofia": {
+    "summary": [
+      "A investigação filosófica explicita conceitos, pressupostos e razões. Uma pergunta filosófica pode examinar o que torna uma ação justa, não apenas quantas pessoas a aprovam.",
+      "No raciocínio, premissas são razões oferecidas para sustentar uma conclusão. Um argumento dedutivo válido pode ter premissas falsas; validade e verdade não são a mesma coisa.",
+      "Sócrates é associado ao exame de ideias por perguntas. Aristóteles relaciona a virtude ética à formação de hábitos e à avaliação das circunstâncias."
+    ],
+    "exercises": [
+      [
+        "Em “Toda decisão justa exige ouvir os envolvidos; esta decisão não os ouviu; logo não é justa”, qual é a conclusão?",
+        "“Esta decisão não é justa.” As duas frases anteriores apresentam as razões usadas para sustentá-la."
+      ],
+      [
+        "“Todo peixe voa; a sardinha é peixe; logo a sardinha voa.” O argumento é válido?",
+        "Sim quanto à forma: se as premissas fossem verdadeiras, a conclusão seguiria. Mas a primeira premissa é falsa, então não é um argumento sólido."
+      ],
+      [
+        "Que pergunta filosófica você faria diante de uma regra chamada justa?",
+        "Por exemplo: “Que critérios tornam essa regra justa para quem é mais afetado por ela?”. A pergunta investiga o conceito de justiça."
+      ]
+    ],
+    "review": [
+      "Reescreva um argumento destacando premissas e conclusão.",
+      "Compare opinião, evidência e contraexemplo numa discussão.",
+      "Crie uma pergunta sobre justiça e explore duas respostas justificadas."
+    ]
+  },
+  "Sociologia": {
+    "summary": [
+      "Cultura inclui significados, práticas, valores e modos de vida aprendidos socialmente. Ela muda com o tempo e não se limita às artes.",
+      "Desigualdade social é distribuição desigual de recursos, oportunidades e poder entre grupos. Explique padrões olhando também para instituições e contextos, não apenas escolhas individuais.",
+      "Cidadania envolve direitos civis, políticos e sociais, além de formas de participação. O reconhecimento formal de um direito não garante acesso igual na prática."
+    ],
+    "exercises": [
+      [
+        "O costume de fazer fila é um exemplo de cultura?",
+        "Sim. Trata-se de uma prática aprendida socialmente, com expectativas compartilhadas que podem variar entre contextos."
+      ],
+      [
+        "Por que duas pessoas com a mesma dedicação podem ter acessos diferentes à educação?",
+        "Recursos como transporte, conexão, renda, condições de estudo e a distribuição de escolas influenciam as oportunidades disponíveis."
+      ],
+      [
+        "Votar é um exemplo de qual tipo de direito?",
+        "Direito político, pois é uma forma institucional de participar das decisões coletivas."
+      ]
+    ],
+    "review": [
+      "Liste normas aprendidas em dois grupos sociais diferentes.",
+      "Escolha um indicador de desigualdade e descreva o que ele mostra e o que não mostra.",
+      "Distinga exemplos de direitos civis, políticos e sociais."
+    ]
+  },
+  "Projeto de Vida": {
+    "summary": [
+      "Uma meta fica mais fácil de acompanhar quando especifica uma ação, um indicador e um prazo. “Ler 10 páginas em três dias nesta semana” é mais verificável que “ler mais”.",
+      "Um plano de estudos deve considerar horários reais, pausas e revisão. Recordar o conteúdo sem consultar as anotações ajuda a descobrir dúvidas melhor do que somente reler.",
+      "Explorar escolhas profissionais envolve comparar interesses, atividades reais, formação e condições de trabalho. Uma escolha pode ser revisada à medida que você aprende."
+    ],
+    "exercises": [
+      [
+        "Torne verificável a meta “estudar mais matemática”.",
+        "Exemplo: resolver cinco exercícios de porcentagem na terça e cinco na quinta e corrigir os erros até domingo. Isso define ação, quantidade e prazo."
+      ],
+      [
+        "Depois de uma aula, como testar o que aprendeu sem apenas deixar o caderno bonito?",
+        "Feche o caderno, explique o assunto em voz alta ou resolva uma questão. Depois confira a resposta para identificar lacunas."
+      ],
+      [
+        "Qual é um bom primeiro passo para comparar duas profissões?",
+        "Levante as tarefas do cotidiano, os caminhos de formação e as condições de trabalho de ambas e compare com seus interesses e possibilidades."
+      ]
+    ],
+    "review": [
+      "Escolha uma meta de sete dias com indicador e prazo claros.",
+      "Reserve dois blocos curtos com horários e uma forma de revisar os resultados.",
+      "Liste critérios pessoais para comparar dois cursos ou profissões."
+    ]
+  },
+  "Programação": {
+    "summary": [
+      "Algoritmo é uma sequência de passos para resolver um problema. Variáveis guardam valores que podem mudar, e expressões combinam esses valores.",
+      "Uma condição escolhe um caminho; um laço repete passos. Em Python, range(3) gera 0, 1 e 2; 3 não é incluído.",
+      "Funções recebem entradas e podem devolver resultados. Teste casos comuns e casos de fronteira, que ficam perto dos limites de uma regra."
+    ],
+    "exercises": [
+      [
+        "Se x começa em 4 e fazemos x = x + 3, qual o valor final?",
+        "7. A expressão da direita é avaliada com o valor antigo; o novo valor é atribuído a x."
+      ],
+      [
+        "Quantas vezes roda o corpo de “for i in range(3):” em Python?",
+        "Três vezes, com i igual a 0, 1 e 2."
+      ],
+      [
+        "Para uma função que considera aprovado quem tem nota maior ou igual a 7, quais três valores testam bem a fronteira?",
+        "Por exemplo, 6,9; 7,0; e 7,1. Assim se testa logo abaixo, exatamente no limite e logo acima."
+      ]
+    ],
+    "review": [
+      "Escreva um algoritmo que calcule a média de três notas.",
+      "Teste sua condição com valores abaixo, no limite e acima da aprovação.",
+      "Transforme a regra em uma função e compare a saída com três resultados esperados."
+    ]
+  }
+}

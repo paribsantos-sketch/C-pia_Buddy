@@ -1,0 +1,26 @@
+/* Keep desktop timer scenery and controls stable at short or wide viewports. */
+@media (min-width:801px){
+ /* The room already ends above the fixed dock. The generic main padding also
+    reserved the dock's height, adding a scrollbar to the single-room screen. */
+ body:has(#pomodoro.active>.lab-focus-fit) .app main{
+  padding-bottom:24px!important;
+ }
+
+ /* The legacy v9 100% × 100% rule distorts the coala background; the other
+    mascots already have this cover override. Keep the scene's proportions. */
+ :is(#pomodoro,#games)>.pb-room.lab-focus-fit::before{
+  background-size:cover!important;
+  background-position:center bottom!important;
+ }
+
+ /* The eight-character stopwatch and two-digit countdown should not shift
+    as they tick. Keep the mode list usable on short laptop viewports. */
+ :is(#pomodoro,#games)>.pb-room.lab-focus-fit .pb-ring .timer{
+  font-variant-numeric:tabular-nums;
+ }
+ :is(#pomodoro,#games)>.pb-room.lab-focus-fit .pb-room-top .pb-custom-menu{
+  max-height:min(214px,max(88px,calc(100dvh - 202px)));
+  overflow:auto;
+  overscroll-behavior:contain;
+ }
+}

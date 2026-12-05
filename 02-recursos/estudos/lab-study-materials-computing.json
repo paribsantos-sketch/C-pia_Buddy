@@ -1,0 +1,470 @@
+{
+  "Redes de Computadores": {
+    "summary": [
+      "Endereços IP identificam interfaces; roteadores encaminham pacotes entre redes com base no destino.",
+      "Um switch Ethernet usa endereços MAC para encaminhar quadros dentro da rede local.",
+      "DNS resolve nomes. TCP oferece entrega ordenada e retransmissão; UDP não oferece essas garantias por conta própria."
+    ],
+    "exercises": [
+      [
+        "Qual a função do DNS?",
+        "Resolver nomes para registros, como endereços IP."
+      ],
+      [
+        "Qual dispositivo encaminha tráfego entre duas redes distintas?",
+        "O roteador, selecionando a próxima etapa com base no endereço IP de destino."
+      ],
+      [
+        "Qual protocolo oferece ordem e retransmissão?",
+        "TCP. Com UDP, a aplicação precisa prover essas garantias se forem necessárias."
+      ]
+    ],
+    "review": [
+      "Desenhe notebook, switch, roteador e servidor remoto.",
+      "Marque no desenho a resolução do nome e o trajeto do pacote.",
+      "Monte uma tabela com a função de IP, TCP, UDP e DNS."
+    ]
+  },
+  "Banco de Dados": {
+    "summary": [
+      "Uma tabela relacional registra ocorrências em linhas e atributos em colunas.",
+      "A chave primária identifica cada linha; a chave estrangeira referencia uma chave de outra tabela ou da própria tabela.",
+      "SELECT lê dados, WHERE filtra registros e JOIN combina tabelas. Uma transação pode agrupar alterações que só devem valer em conjunto."
+    ],
+    "exercises": [
+      [
+        "Onde fica a chave estrangeira que liga uma matrícula ao aluno?",
+        "Na tabela Matrículas, em aluno_id, apontando para o identificador de Alunos."
+      ],
+      [
+        "Como consultar o nome dos livros disponíveis?",
+        "SELECT nome FROM Livros WHERE disponivel = TRUE; a condição filtra os registros."
+      ],
+      [
+        "Por que débito e crédito devem fazer parte da mesma transação?",
+        "Para que ambos ocorram juntos ou sejam revertidos juntos, sem inconsistência de saldo."
+      ]
+    ],
+    "review": [
+      "Modele Alunos, Disciplinas e Matrículas.",
+      "Crie seis registros fictícios e consultas com WHERE e JOIN.",
+      "Descreva o que deveria ser revertido se uma transferência falhasse depois do débito."
+    ]
+  },
+  "Engenharia de Software": {
+    "summary": [
+      "Um requisito funcional descreve o que o sistema faz; um não funcional expressa uma qualidade ou restrição, como o tempo de resposta.",
+      "Controle de versões registra as mudanças e permite revisá-las antes de incorporar.",
+      "Testes unitários isolam uma unidade; testes de integração avaliam se as partes interagem como esperado."
+    ],
+    "exercises": [
+      [
+        "“Renomear uma tarefa” e “carregar em dois segundos” são requisitos de que tipo?",
+        "Renomear é funcional; o limite de tempo é não funcional, de desempenho."
+      ],
+      [
+        "Como conferir que uma tarefa permanece editada depois de recarregar?",
+        "Edite, salve, recarregue e confira o valor recuperado em um teste de integração ou de ponta a ponta."
+      ],
+      [
+        "Por que criar um teste antes de corrigir um defeito?",
+        "O teste demonstra o defeito e detecta se ele voltar."
+      ]
+    ],
+    "review": [
+      "Escreva três requisitos verificáveis para um checklist.",
+      "Crie casos de sucesso e entrada inválida.",
+      "Simule uma revisão de código, destacando o que precisa permanecer funcionando."
+    ]
+  },
+  "Algoritmos": {
+    "summary": [
+      "Um algoritmo é um conjunto finito de passos bem definidos.",
+      "Busca linear verifica itens em sequência; busca binária reduz pela metade o intervalo de uma coleção ordenada.",
+      "Um único percurso por n itens, com trabalho constante por item, cresce em O(n)."
+    ],
+    "exercises": [
+      [
+        "Qual o pior número de comparações de uma busca linear em oito itens?",
+        "Oito, se o item está no fim ou ausente."
+      ],
+      [
+        "Uma busca binária funciona em qualquer lista não ordenada?",
+        "Não. Sem ordenação, não é seguro descartar uma das metades."
+      ],
+      [
+        "Como representar item ausente?",
+        "Use um resultado definido no contrato, como -1 quando os índices válidos são não negativos."
+      ]
+    ],
+    "review": [
+      "Escreva pseudocódigo de busca linear.",
+      "Simule uma busca binária e marque a metade descartada em cada passo.",
+      "Compare os números de passos para listas de 8, 32 e 128 elementos."
+    ]
+  },
+  "Programação": {
+    "summary": [
+      "Variáveis armazenam valores; condições escolhem caminhos e laços repetem ações.",
+      "Funções explicitam entradas e devolvem resultados ou realizam efeitos definidos.",
+      "Testes de fronteira, como lista vazia, verificam casos não cobertos por exemplos comuns."
+    ],
+    "exercises": [
+      [
+        "Somando 3, 1 e 4 a um acumulador iniciado em zero, qual é o resultado?",
+        "8, passando por 3, 4 e 8."
+      ],
+      [
+        "Por que passar dados como parâmetros em vez de depender de valores globais?",
+        "A entrada fica explícita e os testes podem providenciar valores diferentes."
+      ],
+      [
+        "O que deve ser decidido ao calcular a média de uma lista vazia?",
+        "A função precisa indicar ausência ou erro; a divisão por tamanho zero não é válida."
+      ]
+    ],
+    "review": [
+      "Escreva uma função que conta valores acima de um limite.",
+      "Teste lista vazia, valores iguais ao limite e valores mistos.",
+      "Separe o cálculo da leitura e exibição dos dados."
+    ]
+  },
+  "Matemática Discreta": {
+    "summary": [
+      "Proposições podem ser verdadeiras ou falsas; conectivos as combinam.",
+      "União reúne elementos; interseção retém os comuns; diferença exclui os do segundo conjunto.",
+      "Grafos descrevem relações com vértices e arestas; um caminho percorre arestas consecutivas."
+    ],
+    "exercises": [
+      [
+        "Se A={1,2,3} e B={2,4}, qual é a interseção?",
+        "{2}, o único elemento comum."
+      ],
+      [
+        "Quando P implica Q é falsa?",
+        "Se P for verdadeira e Q falsa."
+      ],
+      [
+        "Se há arestas A–B e B–C, existe caminho de A a C?",
+        "Sim, A–B–C, com duas arestas."
+      ]
+    ],
+    "review": [
+      "Monte tabelas-verdade de E, OU e implicação.",
+      "Calcule união, interseção e diferença de conjuntos pequenos.",
+      "Represente quatro lugares em um grafo e encontre dois caminhos entre um par deles."
+    ]
+  },
+  "Estruturas de Dados": {
+    "summary": [
+      "Pilha retira o mais recente (LIFO); fila comum retira o mais antigo (FIFO).",
+      "Vetores permitem acesso por índice; listas encadeadas podem exigir percorrer nós anteriores.",
+      "Tabelas hash relacionam chaves a posições e tratam colisões; árvores representam relações hierárquicas."
+    ],
+    "exercises": [
+      [
+        "Uma fila recebe A, B, C. Quem sai primeiro?",
+        "A, porque entrou primeiro."
+      ],
+      [
+        "Qual estrutura combina com Desfazer?",
+        "Pilha, pois a ação mais recente deve ser desfeita primeiro."
+      ],
+      [
+        "Duas chaves caíram na mesma posição hash. O que houve?",
+        "Colisão; a estrutura deve distinguir as chaves sem perder registros."
+      ]
+    ],
+    "review": [
+      "Simule inserções e retiradas numa pilha e numa fila.",
+      "Desenhe uma árvore para representar pastas.",
+      "Compare índice, pesquisa por chave e inserção inicial em três estruturas."
+    ]
+  },
+  "Sistemas Operacionais": {
+    "summary": [
+      "Um processo é uma instância em execução; threads de um processo compartilham seu espaço de memória.",
+      "O escalonador decide a próxima tarefa pronta na CPU.",
+      "Memória virtual separa os endereços do programa dos endereços físicos; arquivos organizam dados persistentes."
+    ],
+    "exercises": [
+      [
+        "O que pode acontecer se duas threads atualizam o mesmo valor sem coordenação?",
+        "Condição de corrida; o resultado pode depender da ordem das operações."
+      ],
+      [
+        "Quem escolhe a próxima tarefa pronta para usar a CPU?",
+        "O escalonador."
+      ],
+      [
+        "Qual recurso é normalmente volátil: RAM ou SSD?",
+        "RAM; o SSD guarda os dados gravados de forma persistente."
+      ]
+    ],
+    "review": [
+      "Desenhe os estados pronto, executando e bloqueado.",
+      "Simule concorrência em papel, anotando a ordem de leituras e escritas.",
+      "Compare a memória de trabalho de um programa e um arquivo que ele grava."
+    ]
+  },
+  "Lógica de Programação": {
+    "summary": [
+      "Sequência, seleção e repetição são maneiras de ordenar as instruções.",
+      "Operadores como E e OU combinam resultados booleanos.",
+      "Uma tabela de rastreamento permite acompanhar a execução passo a passo."
+    ],
+    "exercises": [
+      [
+        "Qual comparação inclui exatamente 18: idade > 18 ou idade ≥ 18?",
+        "idade ≥ 18, porque aceita a igualdade."
+      ],
+      [
+        "Se a condição de um laço enquanto inicia falsa, quantas iterações ocorrem?",
+        "Nenhuma, pois a condição é verificada antes do corpo."
+      ],
+      [
+        "A condição x>0 E x<10 aceita 10?",
+        "Não, porque x<10 é falsa."
+      ]
+    ],
+    "review": [
+      "Esboce um fluxograma que separa números pares de ímpares.",
+      "Rastreie a soma dos números de 1 a 5.",
+      "Teste valores abaixo, iguais e acima de um limite."
+    ]
+  },
+  "Programação Web": {
+    "summary": [
+      "HTML organiza significado e estrutura; CSS cuida da apresentação; JavaScript reage a eventos.",
+      "HTTP permite trocar requisições e respostas entre navegador e servidor.",
+      "Controles semânticos, rótulos e foco visível ajudam a navegação pelo teclado; o servidor também precisa validar dados recebidos."
+    ],
+    "exercises": [
+      [
+        "Qual elemento usar para executar uma ação sem navegar?",
+        "Um elemento button, que suporta ativação pelo teclado nativamente."
+      ],
+      [
+        "O que indica HTTP 404?",
+        "O recurso solicitado não foi encontrado ou o servidor não informa sua existência."
+      ],
+      [
+        "Validação do formulário no navegador dispensa validação no servidor?",
+        "Não. A validação visual ajuda o usuário; o servidor deve verificar o que recebe."
+      ]
+    ],
+    "review": [
+      "Crie um formulário local com rótulos e um botão acessível.",
+      "Teste o formulário apenas com Tab e Enter.",
+      "Desenhe as etapas requisição, processamento e resposta."
+    ]
+  },
+  "Fundamentos de Informática": {
+    "summary": [
+      "CPU executa instruções, RAM guarda dados de trabalho e SSD ou disco mantém arquivos persistentes.",
+      "O sistema operacional fornece serviços que os programas usam para acessar recursos.",
+      "A extensão sugere o formato, mas renomear não converte o conteúdo; um backup é uma cópia recuperável."
+    ],
+    "exercises": [
+      [
+        "Que componente guarda dados temporários durante o uso?",
+        "A RAM comum, que não preserva esses dados sem energia."
+      ],
+      [
+        "Trocar foto.png por foto.pdf cria um PDF?",
+        "Não. É preciso converter o conteúdo."
+      ],
+      [
+        "Por que testar restauração de um backup?",
+        "Para comprovar que a cópia está íntegra e é possível recuperá-la."
+      ]
+    ],
+    "review": [
+      "Desenhe CPU, RAM e armazenamento.",
+      "Classifique softwares e dados em exemplos do cotidiano.",
+      "Teste recuperar uma cópia de um arquivo fictício."
+    ]
+  },
+  "Manutenção de Computadores": {
+    "summary": [
+      "O diagnóstico começa pelo registro do sintoma, sua frequência e as mudanças recentes.",
+      "Mudar uma variável por vez ajuda a identificar o que realmente resolveu o problema.",
+      "Antes de alterações que podem causar perda, confirme se há cópia de segurança recuperável."
+    ],
+    "exercises": [
+      [
+        "Se a lentidão começa com um novo aplicativo, o que observar?",
+        "Compare o uso de recursos com e sem o programa, sem alterar outras variáveis primeiro."
+      ],
+      [
+        "Antes de reinstalar o sistema, qual cuidado é prioritário?",
+        "Fazer e verificar um backup dos dados necessários."
+      ],
+      [
+        "Por que alterar cinco configurações ao mesmo tempo dificulta o diagnóstico?",
+        "Porque não é possível atribuir com segurança o resultado a uma mudança específica."
+      ]
+    ],
+    "review": [
+      "Faça uma ficha com sintoma, cenário e hipótese.",
+      "Crie testes observacionais para lentidão sem desmontar o computador.",
+      "Anote critérios para resolver, reverter ou encaminhar o caso."
+    ]
+  },
+  "Segurança da Informação": {
+    "summary": [
+      "Confidencialidade restringe acesso; integridade protege a correção dos dados; disponibilidade preserva o uso do serviço.",
+      "Privilégio mínimo concede apenas permissões necessárias. Múltiplos fatores combinam categorias distintas de evidência.",
+      "Inventário, atualizações, backups testados e canal de incidentes reforçam prevenção, detecção e recuperação."
+    ],
+    "exercises": [
+      [
+        "Que propriedade foi afetada se um relatório mudou sem autorização?",
+        "Integridade."
+      ],
+      [
+        "Uma conta de consulta deve poder apagar documentos?",
+        "Não, pelo princípio do privilégio mínimo."
+      ],
+      [
+        "Por que backup sem teste não basta?",
+        "Porque a cópia pode não permitir restaurar a informação no prazo necessário."
+      ]
+    ],
+    "review": [
+      "Classifique incidentes fictícios conforme as três propriedades.",
+      "Monte uma matriz de permissões apenas para tarefas autorizadas.",
+      "Crie um checklist defensivo de atualizações, autenticação e recuperação."
+    ]
+  },
+  "Design Digital": {
+    "summary": [
+      "Hierarquia visual ordena a leitura com tamanho, contraste e espaçamento.",
+      "A composição responsiva se ajusta ao espaço sem comprometer leitura e uso.",
+      "Estados de foco, erro e carregamento precisam ser reconhecíveis e compreensíveis."
+    ],
+    "exercises": [
+      [
+        "Por que não indicar erro apenas pela cor vermelha?",
+        "Texto ou ícone com rótulo esclarece a falha mesmo para quem não diferencia a cor."
+      ],
+      [
+        "Que problema gera um cartão mais largo que a tela?",
+        "Pode causar corte ou rolagem lateral indesejada."
+      ],
+      [
+        "Qual estado indica o alvo de navegação por Tab?",
+        "O foco, que precisa ser perceptível."
+      ]
+    ],
+    "review": [
+      "Esboce um formulário em duas larguras.",
+      "Defina a ordem de leitura antes de escolher cores.",
+      "Acrescente foco, erro e carregamento ao desenho."
+    ]
+  },
+  "UX/UI": {
+    "summary": [
+      "UX trata da experiência de completar tarefas; UI trata da camada de apresentação e interação.",
+      "Um teste de usabilidade observa alguém realizar uma tarefa realista sem receber instruções do percurso.",
+      "Rótulos claros, contraste e navegação por teclado ajudam a ampliar o acesso."
+    ],
+    "exercises": [
+      [
+        "Qual tarefa mostra mais que perguntar apenas se a pessoa gostou?",
+        "Pedir que encontre uma aula específica e observar o percurso."
+      ],
+      [
+        "Por que mostrar uma confirmação de salvamento?",
+        "Para indicar que a operação funcionou e evitar ações repetidas."
+      ],
+      [
+        "Por que “Mais matérias” pode ser melhor do que “Mais”?",
+        "O rótulo explica o que o botão abre."
+      ]
+    ],
+    "review": [
+      "Mapeie o fluxo de escolha de matéria e abertura de aula.",
+      "Desenhe estados vazio, carregado e com erro.",
+      "Observe alguém seguir o fluxo sem ajuda e registre o primeiro obstáculo."
+    ]
+  },
+  "Redes Industriais": {
+    "summary": [
+      "Redes industriais trocam dados entre controladores, sensores e interfaces; previsibilidade e disponibilidade podem ser importantes.",
+      "Topologia define as ligações; redundância pode preservar comunicação diante de certas falhas.",
+      "Latência mede o atraso e vazão mede o volume transmitido por unidade de tempo."
+    ],
+    "exercises": [
+      [
+        "Vazão alta garante atraso baixo?",
+        "Não. Medem características diferentes."
+      ],
+      [
+        "Por que um controlador pode precisar de valores com intervalo previsível?",
+        "A lógica é projetada para receber leituras dentro de janelas esperadas."
+      ],
+      [
+        "A redundância cobre toda falha?",
+        "Não; depende dos pontos cobertos e de dependências em comum."
+      ]
+    ],
+    "review": [
+      "Desenhe sensor, controlador e interface fictícios.",
+      "Compare duas topologias em papel.",
+      "Faça um glossário de latência, vazão e redundância."
+    ]
+  },
+  "Controladores Lógicos Programáveis": {
+    "summary": [
+      "Um CLP lê entradas, executa seu programa e atualiza saídas em ciclos.",
+      "Entradas digitais representam estados discretos; entradas analógicas representam medidas numa faixa.",
+      "Ladder representa relações lógicas por contatos e bobinas; segurança real exige projeto e validação especializados."
+    ],
+    "exercises": [
+      [
+        "Um sinal aberto ou fechado é digital ou analógico?",
+        "Digital, pois há dois estados discretos."
+      ],
+      [
+        "O que acontece na atualização de saídas?",
+        "Resultados da lógica são aplicados aos comandos de saída."
+      ],
+      [
+        "Uma simulação didática comprova segurança de equipamento real?",
+        "Não. Ela testa lógica simplificada, não os requisitos e condições físicas reais."
+      ]
+    ],
+    "review": [
+      "Desenhe um ciclo do controlador.",
+      "Em papel, represente uma luz fictícia comandada por duas entradas.",
+      "Crie a tabela-verdade do modelo e compare com a lógica esperada."
+    ]
+  },
+  "Redes": {
+    "summary": [
+      "Endereços IP identificam interfaces; roteadores encaminham pacotes entre redes com base no destino.",
+      "Um switch Ethernet usa endereços MAC para encaminhar quadros dentro da rede local.",
+      "DNS resolve nomes. TCP oferece entrega ordenada e retransmissão; UDP não oferece essas garantias por conta própria."
+    ],
+    "exercises": [
+      [
+        "Qual a função do DNS?",
+        "Resolver nomes para registros, como endereços IP."
+      ],
+      [
+        "Qual dispositivo encaminha tráfego entre duas redes distintas?",
+        "O roteador, selecionando a próxima etapa com base no endereço IP de destino."
+      ],
+      [
+        "Qual protocolo oferece ordem e retransmissão?",
+        "TCP. Com UDP, a aplicação precisa prover essas garantias se forem necessárias."
+      ]
+    ],
+    "review": [
+      "Desenhe notebook, switch, roteador e servidor remoto.",
+      "Marque no desenho a resolução do nome e o trajeto do pacote.",
+      "Monte uma tabela com a função de IP, TCP, UDP e DNS."
+    ]
+  }
+}

@@ -1,25 +1,32 @@
 # PomBuddy Lab
 
-Cópia privada de trabalho do PomBuddy. O protótipo original da competição não é alterado por este repositório.
+O **PomBuddy** é um app de produtividade que junta rotina, agenda, metas e cronômetros para estudo, leitura, trabalho e jogos, com um mascote que acompanha a pessoa. **Lab** vem de “laboratório”: é a cópia privada onde o Pedro testa melhorias antes de decidir o que entra no PomBuddy oficial. Este repositório não altera o protótipo enviado à competição.
 
-**[Abrir o Lab](https://pombuddy-lab-pedro.taupejay5.chatgpt.site)** · **[O que foi feito e onde paramos](docs/estado-do-projeto.md)** · **[Mapa dos arquivos](docs/mapa-do-codigo.md)**
+## Abra direto o que quer analisar
 
-## Código, sem precisar procurar nas pastas
-
-| Quero ver… | Abra aqui |
+| Quero ver… | Onde está |
 | --- | --- |
-| HTML principal | [index.html na raiz](index.html) (sem os blocos enormes de imagem) |
-| JavaScript da cópia | [lab.js](dist/lab.js) |
-| CSS base e por tela | [src/estilos](src/estilos/) · [lab.css](dist/lab.css) |
-| JavaScript base | [src/javascript](src/javascript/) |
-| Código de música | [src/musica](src/musica/) |
-| Ajustes exclusivos de computador | [desktop/](dist/desktop/) |
-| Músicas, sons e controles de áudio | [Mapa de música](docs/musica.md) |
-| Materiais de Estudos | [Mapa de Estudos](docs/mapa-do-codigo.md#estudos-e-materiais) |
-| Integração da versão original | [Referência histórica](integracao-original/) |
+| **HTML**: estrutura das telas | [index.html na raiz](index.html) |
+| **CSS**: cores, tamanhos, layout e modo escuro | [CSS original](01-codigo/css/original/) · [CSS do Lab](01-codigo/css/lab/) |
+| **JavaScript**: navegação, timers e ações | [JS original](01-codigo/javascript/original/) · [JS do Lab](01-codigo/javascript/lab/) |
+| **Código de música**: player, volume e controles | [Blocos de música](01-codigo/musica/) · [mapa do player](docs/musica.md) |
+| **Áudio**: faixas e sons | [Áudio](02-recursos/audio/) |
+| **Imagens**: cenários, mascotes e ícones | [Imagens](02-recursos/imagens/) |
+| **Alterações recentes** | [Commits](https://github.com/paribsantos-sketch/C-pia_Buddy/commits/main/) · [Onde paramos](docs/estado-do-projeto.md) |
 
-## Para ver ou testar
+## Como as pastas se encaixam
 
-Abra o site privado e escolha **Experimentar sem conta** dentro do PomBuddy. Os dados de teste ficam no navegador; não use uma senha real para a conta de demonstração. A publicação continua usando `dist/`. Para mudar as fontes do HTML, edite `index.html` ou `src/` e rode `python3 scripts/build-html.py`. O arquivo montado reaproveita as imagens incorporadas do artefato atual e mantém a ordem do código legado. `python3 scripts/build-html.py --check` confere se a montagem está em dia. O app é HTML, CSS e JavaScript; os materiais usam arquivos JSON.
+1. [`01-codigo/`](01-codigo/): código editável, separado por linguagem. O CSS e o JS do Lab têm subpastas pra computador e Estudos.
+2. [`02-recursos/`](02-recursos/): imagens, faixas de áudio e materiais de Estudos. As faixas estão em Foco, Energia, Relaxar e Ambiente.
+3. [`docs/`](docs/): documentação. O [mapa por tela](docs/mapa-do-codigo.md) diz qual arquivo abrir pra cada parte.
+4. `scripts/`, `dist/`, `.openai/` e `.github/`: montagem e publicação. `integracao-original/` é referência histórica; a Buddy do Lab roda em demonstração local.
 
-A Buddy deste Lab continua em demonstração local. A integração da competição não foi substituída, habilitada ou acessada pelo Lab.
+O GitHub ordena a lista de arquivos por nome. Os prefixos `01` e `02` colocam o que você quer revisar antes das pastas operacionais. Use este README como atalho para o HTML, que continua na raiz.
+
+## Pra testar ou editar
+
+Abra o [Lab privado](https://pombuddy-lab-pedro.taupejay5.chatgpt.site) e escolha **Experimentar sem conta**. Os dados de demonstração ficam no navegador. Não use uma senha real.
+
+Edite `index.html`, `01-codigo/` ou `02-recursos/`. Rode `python3 scripts/build-publicacao.py` para atualizar `dist/` e `python3 scripts/build-publicacao.py --check` para conferir. Imagens históricas embutidas no HTML publicado são reaproveitadas na montagem; não apague `dist/index.html` antes de rodar. Os caminhos do app publicado não mudaram.
+
+A barra de linguagens do GitHub conta o código que o Linguist detecta, não lista cada tecnologia usada no app. O PomBuddy usa **HTML, CSS e JavaScript**; Python é só para montar a publicação. O arquivo `.gitattributes` faz a barra considerar as fontes e não contar duas vezes as cópias em `dist/`. O GitHub recalcula essa barra em segundo plano.
