@@ -126,16 +126,76 @@ function contextAt(id,k){const s=$(id);if(!s)return;const line=el('div','lab-con
 contextAt('pomodoro');
 Object.entries(destinations).forEach(([s,k])=>contextAt(s,k));
 const buddy=$('buddy');if(buddy){const old=[...buddy.children];old.forEach(x=>x.hidden=true);buddy.append(build('general',false).root);}
+const icons={
+ studies:'<path d="m2 9 10-5 10 5-10 5-10-5Zm4 2v5c3 3 9 3 12 0v-5M2 9v6"/>',
+ home:'<path d="m3 11 9-8 9 8M5 10v10h5v-6h4v6h5V10"/>',
+ analytics:'<path d="M5 20v-5m7 5V9m7 11V4"/>',
+ music:'<path d="M9 17V5l11-2v12"/><ellipse cx="6" cy="18" rx="3" ry="2.5"/><ellipse cx="17" cy="16" rx="3" ry="2.5"/>',
+ profile:'<circle cx="12" cy="8" r="4"/><path d="M4 21a8 7 0 0 1 16 0"/>',
+ menu:'<path d="M4 6h16M4 12h16M4 18h16"/>',
+ buddy:'<path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5 9 9 0 0 1-4-.9L3 21l1.6-4.8A8.5 8.5 0 1 1 21 11.5Z"/><path d="M9 12h.01m3 0h.01m3 0h.01"/>',
+ clock:'<circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/>',
+ goals:'<circle cx="11" cy="13" r="8"/><circle cx="11" cy="13" r="4"/><path d="m11 13 8-8m-3 0 3-3v3h3l-3 3"/>'
+};
+function homeIcon(name){const s=document.createElementNS('http://www.w3.org/2000/svg','svg');s.setAttribute('viewBox','0 0 24 24');s.setAttribute('fill','none');s.setAttribute('stroke','currentColor');s.setAttribute('stroke-width','1.85');s.setAttribute('stroke-linecap','round');s.setAttribute('stroke-linejoin','round');s.setAttribute('aria-hidden','true');s.innerHTML=icons[name];return s;}
 const home=$('home');
-if(home){const strip=el('div','lab-home-actions');strip.setAttribute('role','group');strip.setAttribute('aria-label','Atalhos do início');strip.append(btn('Começar sessão',()=>go('pomodoro'),'lab-btn lab-main'),btn('Montar minha rotina',()=>window.pbLabOpenRoutine()),btn('Conversar com a Buddy',()=>go('buddy')));(get('.welcome',home)||home.firstElementChild)?.after(strip);}
+const quick=get('#home .pb-home-quick>div');
+if(home&&quick){
+ home.classList.add('lab-home-compact');
+ const actions=[...quick.children],work=actions.find(x=>x.dataset.screen==='work');
+ if(work)work.hidden=true;
+ const studies=actions.find(x=>x.dataset.screen==='studies');
+ studies?.querySelector('img,svg')?.replaceWith(homeIcon('studies'));
+ get('.app>header .pb-profile-entry')?.append(homeIcon('profile'));
+ const buddyQuick=btn('Falar com a Buddy',()=>go('buddy'),'lab-quick-buddy');
+ buddyQuick.replaceChildren(homeIcon('buddy'),el('span','','Falar com a Buddy'));
+ quick.append(buddyQuick);
+ // Keep the existing Reading handler (launches the correct Pomodoro mode).
+ const art=get('.welcome img',home);if(art)art.alt='';
+ const agendaAdd=get('.pb-da-add',home);if(agendaAdd)agendaAdd.setAttribute('aria-label','Marcar compromisso');
+ const foot=get('.pb-da-foot button',home);if(foot)foot.textContent='Ver agenda →';
+}
 const dock=el('nav','lab-dock');dock.setAttribute('aria-label','Atalhos principais');
-[['home','Início'],['analytics','Histórico'],['music','Música'],['profile','Perfil']].forEach(([s,name])=>{const b=btn(name,()=>go(s));b.dataset.labScreen=s;dock.append(b);});
-const menu=el('nav','lab-menu');menu.setAttribute('aria-label','Mais telas do PomBuddy');menu.hidden=true;
-[['pomodoro','Pomodoro'],['studies','Estudos'],['work','Trabalho'],['games','Jogos'],['agenda','Agenda'],['goals','Metas'],['friends','Amigos'],['buddy','Buddy IA'],['settings','Configurações']].forEach(([s,name])=>menu.append(btn(name,()=>{menu.hidden=true;more.setAttribute('aria-expanded','false');go(s);})));
-const more=btn('☰',()=>{menu.hidden=!menu.hidden;more.setAttribute('aria-expanded',String(!menu.hidden));},'lab-menu-open');more.setAttribute('aria-label','Mais telas');more.setAttribute('aria-expanded','false');dock.append(more);document.body.append(dock,menu);
-const sync=()=>{let id=get('.screen.active')?.id;for(const b of dock.querySelectorAll('[data-lab-screen]')){if(b.dataset.labScreen===id)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');}};
-const oldShow=window.show;window.show=function(id){closePanel(false);oldShow.call(this,id);sync();};
-document.addEventListener('keydown',e=>{if(e.key==='Escape'){closePanel();menu.hidden=true;more.setAttribute('aria-expanded','false');}});
+[['home','Início'],['analytics','Histórico'],['music','Música'],['profile','Perfil']].forEach(([s,name])=>{const b=btn(name,()=>go(s));b.replaceChildren(homeIcon(s),el('span','',name));b.dataset.labScreen=s;dock.append(b);});
+const peek=el('img','lab-dock-peek');peek.alt='';peek.setAttribute('aria-hidden','true');dock.append(peek);
+const menu=el('nav','lab-menu');menu.id='labMoreMenu';menu.setAttribute('aria-label','Mais telas do PomBuddy');menu.hidden=true;
+function toggleMore(open,restore=false){menu.hidden=!open;more.setAttribute('aria-expanded',String(open));if(open)menu.firstElementChild?.focus();else if(restore)more.focus();}
+[['pomodoro','Pomodoro'],['studies','Estudos'],['work','Trabalho'],['games','Jogos'],['agenda','Agenda'],['goals','Metas'],['friends','Amigos'],['buddy','Buddy IA'],['settings','Configurações']].forEach(([s,name])=>menu.append(btn(name,()=>go(s))));
+const more=btn('',()=>toggleMore(menu.hidden),'lab-menu-open');more.append(homeIcon('menu'));more.setAttribute('aria-label','Mais telas');more.setAttribute('aria-expanded','false');more.setAttribute('aria-controls',menu.id);
+get('.app>header')?.prepend(more);document.body.append(dock,menu);
+const summary=get('#home .home-summary .stats');
+let focusValue,goalsValue;
+if(summary){
+ const metrics=el('div','lab-home-metrics');
+ for(const [icon,label] of [['clock','de foco'],['goals','metas concluídas']]){
+  const cell=el('div','lab-home-metric'), body=el('div'), value=el('strong');
+  if(icon==='clock')focusValue=value;else goalsValue=value;
+  body.append(value,el('small','',label));cell.append(homeIcon(icon),body);metrics.append(cell);
+ }
+ summary.after(metrics);
+}
+function syncHome(){
+ const profile=typeof pbProfile==='undefined'?null:pbProfile;
+ const mascot=/coala/i.test(profile?.pet)?'koala':/dino/i.test(profile?.pet)?'dino':'cap';
+ if(peek.dataset.pet!==mascot){peek.dataset.pet=mascot;peek.src=mascot==='cap'?'lab-cap-peek.webp':'avatar-'+mascot+'.png';}
+ const heading=get('#home .welcome h1'), greeting=profile?.name&&profile.name!=='Visitante Lab'?'Olá, '+profile.name+'!':'Olá!';
+ if(heading&&heading.textContent!==greeting)heading.textContent=greeting;
+ const rows=[...document.querySelectorAll('#goalList input[type=checkbox]')];
+ if(goalsValue){const value=rows.filter(x=>x.checked).length+' / '+rows.length;if(goalsValue.textContent!==value)goalsValue.textContent=value;}
+ if(focusValue){const mins=Math.floor((typeof pbStats==='undefined'?0:Number(pbStats?.seconds)||0)/60);const value=mins<60?mins+' min':Math.floor(mins/60)+'h '+String(mins%60).padStart(2,'0')+'min';if(focusValue.textContent!==value)focusValue.textContent=value;}
+}
+const agendaList=$('pbDesktopAgendaList');
+function compactAgenda(){for(const p of agendaList?.querySelectorAll(':scope > p')||[]){if(/^Nenhum compromisso/.test(p.textContent)&&p.textContent!=='Sem compromissos para hoje.')p.textContent='Sem compromissos para hoje.';}}
+if(agendaList){new MutationObserver(compactAgenda).observe(agendaList,{childList:true,subtree:true});compactAgenda();}
+const sync=()=>{let id=get('.screen.active')?.id;for(const b of dock.querySelectorAll('[data-lab-screen]')){if(b.dataset.labScreen===id)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');}syncHome();};
+const oldShow=window.show;window.show=function(id){closePanel(false);toggleMore(false);oldShow.call(this,id);sync();};
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closePanel();if(!menu.hidden)toggleMore(false,true);}});
+document.addEventListener('click',e=>{if(!menu.hidden&&!menu.contains(e.target)&&!more.contains(e.target))toggleMore(false);});
+if(home){
+ document.addEventListener('change',syncHome);
+ const heading=get('.welcome h1',home);if(heading)new MutationObserver(syncHome).observe(heading,{childList:true});
+ setInterval(()=>{if(home.classList.contains('active'))syncHome();},1200);
+}
 const login=$('pbLoginStep');
 function enterDemo(){
  const p={name:'Visitante Lab',email:'lab@example.invalid',pet:'Capivara',emoji:'🦫'};
