@@ -42,3 +42,29 @@ main{padding-bottom:80px!important}
 @media (max-width:760px){#pbMobileNav{display:none!important}}
 #home .lab-home+.pb-home-quick{margin-top:4px}
 #agenda .ag-tabs button:last-child{display:none}
+
+/* Questionário Lab: balão acima do mascote e reações curtas, sem balanço constante. */
+#pbInterview .pb-character-stage[data-lab-stage]{--lab-survey-bubble:#fff8ed;position:relative;isolation:isolate;justify-content:center!important;gap:14px!important;box-sizing:border-box;width:100%!important;max-width:640px!important;min-height:0!important;margin:0 auto 9px!important;padding:14px 16px 11px!important;border:1px solid #a6754960;border-radius:22px;background:linear-gradient(#fff1dc26,#fff1dc0f 48%,#4b2b1c40),var(--lab-study-bg) center 54%/cover no-repeat,#f3d6af}
+#pbInterview .pb-character-stage[data-lab-stage] .pb-character-wrap{display:none!important}
+#pbInterview .pb-character-stage[data-lab-stage] .pb-speech{min-height:0!important;width:auto!important;max-width:min(100%,460px)!important;box-sizing:border-box;padding:10px 15px!important;background:var(--lab-survey-bubble)!important;color:#4b2b1b!important;border:1px solid #ead2b3;box-shadow:0 3px 12px #301d202e!important;border-radius:16px!important;text-align:center;font-size:clamp(14px,2.7vw,17px)!important;line-height:1.4!important;overflow:visible!important}
+#pbInterview .pb-character-stage[data-lab-stage] .pb-speech::before{display:none!important}
+#pbInterview .pb-character-stage[data-lab-stage] .pb-speech::after{content:"";position:absolute;left:calc(50% - 7px);bottom:-7px;width:13px;height:13px;background:var(--lab-survey-bubble);border-bottom:1px solid #ead2b3;border-right:1px solid #ead2b3;transform:rotate(45deg)}
+#pbInterview .lab-survey-pet{position:relative;width:clamp(94px,24vw,125px);aspect-ratio:1;flex:none;height:auto;margin:0 auto;--mouth-x:70%;--mouth-y:68%}
+#pbInterview [data-lab-stage=coala] .lab-survey-pet{--mouth-x:50%;--mouth-y:64%}
+#pbInterview [data-lab-stage=dinossauro] .lab-survey-pet{--mouth-x:61%;--mouth-y:67%}
+#pbInterview .lab-survey-pet img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 4px 8px #42220b36);transition:opacity .16s ease;animation:none!important;transform:none!important}
+#pbInterview .lab-survey-desk,#pbInterview [data-lab-pose=typing] .lab-survey-face{opacity:0}
+#pbInterview [data-lab-pose=typing] .lab-survey-desk{opacity:1}
+#pbInterview .lab-survey-mouth{display:none;position:absolute;left:var(--mouth-x);top:var(--mouth-y);width:10%;height:7%;background:#462219;border-radius:48%;transform-origin:center}
+#pbInterview [data-lab-pose=speaking] .lab-survey-mouth{display:block;animation:lab-mouth .23s ease-in-out infinite alternate}
+#pbInterview .lab-survey-keys{display:none;position:absolute;bottom:4%;right:-12%;border-radius:7px;padding:0px 5px;background:#fff2dc;font-size:16px;color:#683e23;line-height:1.35}
+#pbInterview [data-lab-pose=typing] .lab-survey-keys{display:block;animation:lab-typing .28s ease-in-out infinite alternate}
+#pbInterview .lab-survey-status{visibility:hidden;color:#402818;background:#fff5e4;border-radius:20px;padding:3px 10px;font-size:12px;font-weight:750;line-height:1.25;margin-top:-7px}
+#pbInterview [data-lab-pose=typing] .lab-survey-status{visibility:visible}
+#pbInterview[data-lab-reply] .pb-answer-panel button{cursor:wait}
+#pbInterview .lab-survey-a11y{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#pbInterview .lab-survey-word{animation:lab-speech-in .01s backwards}
+@keyframes lab-mouth{from{transform:scaleY(.32)}to{transform:scaleY(1)}}
+@keyframes lab-typing{from{transform:translateY(0)}to{transform:translateY(-3px)}}
+@keyframes lab-speech-in{from{opacity:0}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){#pbInterview .lab-survey-pet *,#pbInterview .lab-survey-word{animation:none!important;transition:none!important}}
