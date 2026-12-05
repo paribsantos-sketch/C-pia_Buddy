@@ -205,3 +205,33 @@ html:has(#pbInterview:not([hidden]) .pb-chat-shell[data-lab-layout=scene]),body:
  #pbInterview[data-lab-editing] .pb-chat-shell[data-lab-layout=scene] .lab-desk-art{inset:0 auto 0 50%;height:100%;width:auto;aspect-ratio:1.06;transform:translateX(-50%);background-size:300% auto;border-radius:8px}
  #pbInterview[data-lab-editing] [data-lab-stage=capivara]{background:linear-gradient(#f9d29e,#e9a562)}
 }
+
+/* Cadastro: ilustração aprovada, formulário real e entrada de convidado. */
+#pbFlow.lab-entry-v2:has(#pbLoginStep.active){--entry-paper:#fbf7ef;--entry-ink:#442614;--entry-muted:#72503a;--entry-accent:#ad4818;--entry-line:#aa8a75;background:var(--entry-paper)!important;color:var(--entry-ink)!important}
+#pbFlow.lab-entry-v2:has(#pbLoginStep.active) .pb-shell{width:min(100%,520px)!important;height:auto!important;min-height:0!important;max-height:96dvh!important;overflow:auto!important;overscroll-behavior:contain;background:var(--entry-paper)!important;border:1px solid #e6d7c7!important;border-radius:21px!important;box-shadow:0 6px 26px #5933160e!important;display:block!important}
+#pbFlow.lab-entry-v2:has(#pbLoginStep.active) .pb-shell::before,#pbFlow.lab-entry-v2:has(#pbLoginStep.active) .pb-shell::after,#pbFlow.lab-entry-v2:has(#pbLoginStep.active) .pb-top,#pbFlow.lab-entry-v2:has(#pbLoginStep.active) .pb-progress{display:none!important}
+#pbFlow.lab-entry-v2:has(#pbLoginStep.active) .pb-inner{display:block!important;height:auto!important;padding:21px 28px 18px!important}
+#pbFlow.lab-entry-v2 #pbLoginStep.active{display:flex!important;flex-direction:column!important;margin:0!important;gap:0;animation:none!important}
+#pbFlow.lab-entry-v2 #pbLoginStep .lab-entry-step{display:flex;align-items:center;gap:12px;margin:0 0 17px;min-height:20px}
+#pbFlow.lab-entry-v2 #pbLoginStep .lab-entry-count{font-size:.81rem;color:var(--entry-ink);font-weight:800;white-space:nowrap}
+#pbFlow.lab-entry-v2 #pbLoginStep .lab-entry-track{height:5px;border-radius:9px;background:#eadfd2;flex:1;position:relative}
+#pbFlow.lab-entry-v2 #pbLoginStep .lab-entry-track::before{content:"";position:absolute;left:0;top:0;bottom:0;width:26%;border-radius:inherit;background:var(--entry-accent)}
+#pbFlow.lab-entry-v2 #pbLoginStep .lab-entry-mascots{display:block;max-width:100%;width:min(94%,355px);height:auto;aspect-ratio:876/306;margin:0 auto;overflow:hidden;mix-blend-mode:multiply}
+#pbFlow.lab-entry-v2 #pbLoginStep .lab-entry-name{font-size:clamp(1.57rem,6.5vw,2.05rem);font-weight:850;text-align:center;line-height:1.14;margin:4px 0 11px!important;color:var(--entry-ink)}
+#pbFlow.lab-entry-v2 #pbLoginStep h1{font-size:clamp(1.55rem,6vw,2rem)!important;font-weight:850;line-height:1.13;margin:0!important;text-align:center;color:var(--entry-ink)!important}
+#pbFlow.lab-entry-v2 #pbLoginStep .pb-desc{font-size:.95rem!important;text-align:center;color:var(--entry-muted)!important;margin:6px auto 15px!important;line-height:1.35}
+#pbFlow.lab-entry-v2 #pbAuthForm{margin:0!important;display:grid!important;gap:9px!important}
+#pbFlow.lab-entry-v2 #pbAuthForm .pb-field{color:var(--entry-ink)!important;font-size:.86rem!important;font-weight:750;line-height:1.22}
+#pbFlow.lab-entry-v2 #pbAuthForm .pb-field input{width:100%;min-height:43px!important;padding:8px 12px!important;border:1px solid var(--entry-line)!important;border-radius:10px!important;margin-top:4px!important;box-shadow:none!important;background:#fffdf8!important;font-size:16px!important;font-weight:500;color:var(--entry-ink)!important;box-sizing:border-box}
+#pbFlow.lab-entry-v2 #pbAuthForm .pb-field input::placeholder{color:#766b64;opacity:1}
+#pbFlow.lab-entry-v2 #pbLoginStep :is(button,input):focus-visible{outline:3px solid #a64d22!important;outline-offset:2px}
+#pbFlow.lab-entry-v2 #pbEnter{min-height:46px!important;padding:8px 12px!important;margin-top:4px!important;background:var(--entry-accent)!important;color:#fffaf3!important;border:0!important;border-radius:11px!important;box-shadow:none!important;font-size:1.02rem;font-weight:850}
+#pbFlow.lab-entry-v2 #pbLoginStep :is(#pbCreate,.lab-entry-guest){background:none!important;display:block;width:100%;min-height:42px;margin:0!important;border:0!important;border-radius:8px!important;box-shadow:none!important;text-align:center;color:var(--entry-ink)!important;font:inherit;font-size:.93rem!important;font-weight:750;padding:6px 4px!important;cursor:pointer}
+#pbFlow.lab-entry-v2 #pbLoginStep :is(#pbCreate,.lab-entry-guest):hover{text-decoration:underline;text-underline-offset:3px}
+#pbFlow.lab-entry-v2 #pbLoginStep #pbCreate{margin-top:5px!important}
+#pbFlow.lab-entry-v2 #pbAuthMessage:empty{display:none!important}
+#pbFlow.lab-entry-v2 #pbLoginStep .pb-note{color:var(--entry-muted)!important;line-height:1.34;font-size:.73rem!important;margin:6px auto 0!important;max-width:290px;text-align:center}
+@media(max-width:620px){
+ #pbFlow.lab-entry-v2:has(#pbLoginStep.active) .pb-shell{width:100%!important;height:100dvh!important;max-height:100dvh!important;border:0!important;border-radius:0!important;box-shadow:none!important}
+ #pbFlow.lab-entry-v2:has(#pbLoginStep.active) .pb-inner{padding:calc(15px + env(safe-area-inset-top)) clamp(19px,6vw,32px) calc(14px + env(safe-area-inset-bottom))!important}
+}

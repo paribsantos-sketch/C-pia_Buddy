@@ -144,7 +144,49 @@ function enterDemo(){
  if(typeof pbSetProfile==='function')pbSetProfile(p);
  $('pbFlow').hidden=true;go('home');
 }
-if(login)login.append(btn('Entrar no Lab sem conta',enterDemo,'lab-btn lab-main'),el('p','lab-note','Use a demonstração sem informar e-mail ou senha. Não use a senha da competição.'));
+if(login){
+ const flow=$('pbFlow'),form=$('pbAuthForm'),primary=$('pbEnter'),toggle=$('pbCreate'),message=$('pbAuthMessage');
+ flow?.classList.add('lab-entry-v2');
+ const heading=get('h1',login),desc=get('.pb-desc',login),note=get('.pb-note',login);
+ const progress=el('div','lab-entry-step'),track=el('span','lab-entry-track');
+ track.setAttribute('aria-hidden','true');
+ progress.append(track,el('span','lab-entry-count','1 de 2'));
+ login.prepend(progress);
+ const ns='http://www.w3.org/2000/svg',trio=document.createElementNS(ns,'svg');
+ trio.setAttribute('viewBox','74 126 876 306');
+ trio.setAttribute('class','lab-entry-mascots');
+ trio.setAttribute('role','img');
+ trio.setAttribute('aria-label','Coala lendo, capivara dando oi e dinossauro com um lápis');
+ const illustration=document.createElementNS(ns,'image');
+ illustration.setAttribute('href','./pombuddy-trio-cadastro.webp');
+ illustration.setAttribute('width','1024');illustration.setAttribute('height','1536');
+ trio.append(illustration);
+ const old=get('.pb-art',login);
+ if(old)old.replaceWith(trio);else progress.after(trio);
+ trio.after(el('p','lab-entry-name','PomBuddy'));
+ const nameInput=$('pbName'),passwordInput=$('pbPassword');
+ if(nameInput){
+  const text=[...nameInput.parentElement.childNodes].find(n=>n.nodeType===3&&n.textContent.trim());
+  if(text)text.textContent='Nome';
+  nameInput.placeholder='Como quer ser chamado?';
+ }
+ if(passwordInput)passwordInput.placeholder='Sua senha';
+ if(heading)heading.textContent='Crie sua conta';
+ if(desc)desc.textContent='Organize sua rotina no seu ritmo.';
+ if(message)form?.after(message);
+ const guest=btn('Experimentar sem conta',enterDemo,'lab-entry-guest');
+ toggle?.after(guest);
+ if(note){note.textContent='A conta de demonstração fica neste navegador. Não use sua senha real.';note.id='labEntryLocalNote';form?.setAttribute('aria-describedby',note.id);}
+ function syncEntry(){
+  const signIn=primary?.textContent.trim()==='Entrar';
+  if(heading)heading.textContent=signIn?'Entre na sua conta':'Crie sua conta';
+  if(desc)desc.textContent=signIn?'Continue de onde parou.':'Organize sua rotina no seu ritmo.';
+  if(toggle)toggle.textContent=signIn?'Quero criar uma conta':'Já tenho conta';
+  if(message?.textContent.trim()==='Escolha seu nome, e-mail e senha para criar sua conta.')message.textContent='';
+ }
+ toggle?.addEventListener('click',syncEntry);
+ syncEntry();
+}
 sync();
 })();
 
